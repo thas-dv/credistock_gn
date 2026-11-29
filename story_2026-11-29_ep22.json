@@ -1,0 +1,410 @@
+{
+ "date": "2026-11-29",
+ "style": "disney22",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 22",
+ "episode": 22,
+ "perso": "silhouette lumineuse — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 22 » — « Ton premier projet a échoué ? » : l'histoire vraie de Walt Disney (studio en faillite à 21 ans en 1923, 40 $ en poche, droits de son lapin perdus en 1928, puis la souris, « la folie de Walt » 1937, record de 22 Oscars)",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko",
+ "voice_prompt": "Ton premier projet a échoué ? Lui, à 21 ans, son studio de dessins animés a fait faillite. Ils ont failli abandonner. Épisode 22. L'histoire vraie de Walt Disney. Kansas City, au début des années 1920. Il a un rêve : faire des dessins animés. Il ouvre son petit studio. Un client lui commande six films pour 11 000 dollars… mais ne lui verse que 100 dollars. Puis ce client fait faillite. En 1923, c'est son studio qui ferme. Il mange des haricots. Il est couvert de dettes. Il part pour Los Angeles avec 40 dollars en poche. Avec son frère, il recommence de zéro. Il crée un petit lapin qui devient un succès. Mais en 1928, il perd les droits de son lapin… et une grande partie de son équipe part avec son distributeur. Il aurait pu se dire : le dessin animé, ce n'est pas pour moi. ALORS IL VA DESSINER QUELQUE CHOSE DE NOUVEAU ! Dans le train du retour, il imagine une petite souris. La même année, elle devient une star, dans l'un des premiers dessins animés avec le son. En 1937, on surnomme son projet « la folie de Walt » : un long métrage entièrement dessiné à la main. C'est un triomphe. Aujourd'hui, il détient un record : 22 Oscars, plus que personne dans l'histoire. Le jeune homme ruiné à 21 ans… a construit un empire. Et toi… tu vas laisser un échec décider de ton avenir ? Abonne-toi : demain, l'épisode 23, la journaliste qu'on a retirée du journal télévisé… et qui est devenue la reine de la télévision. Réponds-moi en commentaire : sur 10, ta force pour recommencer est à combien ? Écris le chiffre. Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Ton",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "L'histoire",
+    1
+   ]
+  },
+  {
+   "type": "kansas",
+   "at": [
+    "Kansas",
+    1
+   ]
+  },
+  {
+   "type": "faillite",
+   "at": [
+    "client",
+    1
+   ]
+  },
+  {
+   "type": "lapin",
+   "at": [
+    "part",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "train",
+   "at": [
+    "Dans",
+    1
+   ]
+  },
+  {
+   "type": "folie",
+   "at": [
+    "1937",
+    1
+   ]
+  },
+  {
+   "type": "record",
+   "at": [
+    "Aujourd'hui",
+    1
+   ]
+  },
+  {
+   "type": "regard",
+   "at": [
+    "jeune",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "échoué",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "train",
+   1
+  ],
+  "gate2": [
+   "1937",
+   1
+  ],
+  "sunrise": [
+   "jeune",
+   1
+  ],
+  "arms_up": [
+   "empire",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "Écris",
+   1
+  ],
+  "q_end": [
+   "chiffre",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "echoue": [
+   "échoué",
+   1
+  ],
+  "a21": [
+   "21",
+   1
+  ],
+  "studio0": [
+   "studio",
+   1
+  ],
+  "faillite0": [
+   "faillite",
+   1
+  ],
+  "kansas": [
+   "Kansas",
+   1
+  ],
+  "y1920": [
+   "1920",
+   1
+  ],
+  "reve": [
+   "rêve",
+   1
+  ],
+  "ouvre": [
+   "ouvre",
+   1
+  ],
+  "client": [
+   "client",
+   1
+  ],
+  "c100": [
+   "100",
+   1
+  ],
+  "faillite1": [
+   "faillite",
+   2
+  ],
+  "y1923": [
+   "1923",
+   1
+  ],
+  "ferme": [
+   "ferme",
+   1
+  ],
+  "haricots": [
+   "haricots",
+   1
+  ],
+  "dettes": [
+   "dettes",
+   1
+  ],
+  "angeles": [
+   "Angeles",
+   1
+  ],
+  "d40": [
+   "40",
+   1
+  ],
+  "frere": [
+   "frère",
+   1
+  ],
+  "zero": [
+   "zéro",
+   1
+  ],
+  "lapin1": [
+   "lapin",
+   1
+  ],
+  "succes": [
+   "succès",
+   1
+  ],
+  "y1928": [
+   "1928",
+   1
+  ],
+  "droits": [
+   "droits",
+   1
+  ],
+  "equipe": [
+   "équipe",
+   1
+  ],
+  "aurait": [
+   "aurait",
+   1
+  ],
+  "dessin2": [
+   "dessin",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "nouveau": [
+   "NOUVEAU",
+   1
+  ],
+  "train1": [
+   "train",
+   1
+  ],
+  "imagine": [
+   "imagine",
+   1
+  ],
+  "souris": [
+   "souris",
+   1
+  ],
+  "star": [
+   "star",
+   1
+  ],
+  "premiers": [
+   "premiers",
+   1
+  ],
+  "son2": [
+   "son",
+   8
+  ],
+  "y1937": [
+   "1937",
+   1
+  ],
+  "folie": [
+   "folie",
+   1
+  ],
+  "metrage": [
+   "métrage",
+   1
+  ],
+  "main": [
+   "main",
+   1
+  ],
+  "triomphe": [
+   "triomphe",
+   1
+  ],
+  "aujourdhui": [
+   "Aujourd'hui",
+   1
+  ],
+  "n22": [
+   "22",
+   2
+  ],
+  "personne": [
+   "personne",
+   1
+  ],
+  "ruine": [
+   "ruiné",
+   1
+  ],
+  "empire": [
+   "empire",
+   1
+  ],
+  "echec2": [
+   "échec",
+   1
+  ],
+  "avenir": [
+   "avenir",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "journaliste": [
+   "journaliste",
+   1
+  ],
+  "reine": [
+   "reine",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "triomphe",
+   1
+  ],
+  [
+   "empire",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA FORCE POUR RECOMMENCER",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Ton premier projet a échoué ? Lui, à 21 ans, son studio de dessins animés a fait faillite… Il a tout recommencé et il a construit un empire. ✏️🔥 Comment rebondir après un échec : l'histoire vraie de Walt Disney — ILS ONT FAILLI ABANDONNER, épisode 22. Sur 10, ta force pour recommencer est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #discipline #reussite #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, un échec n'est jamais la fin 💪 Et toi, ton chiffre ? 👇 Ton premier projet a déjà échoué ? Raconte-moi."
+}
