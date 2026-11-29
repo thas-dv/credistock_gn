@@ -1,0 +1,104 @@
+{
+ "style": "film3",
+ "scenes": [
+  {
+   "type": "hook"
+  },
+  {
+   "type": "titre",
+   "at": [
+    "Mindset",
+    1
+   ]
+  },
+  {
+   "type": "liste",
+   "at": "Précédemment"
+  },
+  {
+   "type": "vestiaire",
+   "at": "Mais"
+  },
+  {
+   "type": "banc",
+   "at": [
+    "Premier",
+    2
+   ]
+  },
+  {
+   "type": "observe",
+   "at": "aurait"
+  },
+  {
+   "type": "match",
+   "at": "Quatrième"
+  },
+  {
+   "type": "cri",
+   "at": ["SON", 2]
+  },
+  {
+   "type": "fin",
+   "at": "partout"
+  },
+  {
+   "type": "question",
+   "at": "toi"
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    2
+   ]
+  }
+ ],
+ "roles": {
+  "hook": "dernier",
+  "boom": ["SON", 2],
+  "build_start": "aurait",
+  "build_end": "déplacement",
+  "gate1": "entre",
+  "gate2": "marque",
+  "sunrise": "partout",
+  "arms_up": "main",
+  "q_line1": [
+   "sur",
+   2
+  ],
+  "q_line2": "combien",
+  "q_cta": "Écris",
+  "q_end": "chiffre",
+  "brand": [
+   "Mindset",
+   2
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "words3d": [],
+ "punches": [
+  "regarde",
+  "note",
+  "passe"
+ ],
+ "q_pulses": [],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10, TA PATIENCE",
+   "QUAND TU ES SUR LE BANC ?"
+  ],
+  "highlight": "BANC",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Choisi en dernier ? 40 joueurs, 3 places… et lui, le 3e nom de la liste. Puis le banc, match après match. 🎬 KAÏ — Épisode 3, le film d'animation Mindset 24. Abonne-toi pour la suite dimanche prochain (et demain : Ils ont failli abandonner, ép. 22). Sur 10, ta patience quand tu es sur le banc ? 👇 #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, le banc ne décide pas de mon avenir 💪 Et toi, ton chiffre ? 👇 Tu es déjà resté sur le banc plusieurs matchs de suite ?"
+}
