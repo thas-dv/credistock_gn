@@ -349,3 +349,8 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
   Plus de personnes « célèbres dans leur milieu » mais peu connues du grand public (ex. un fondateur dont on connaît la marque mais pas le visage, un footballeur de second plan).
 - Toujours : vraie vie difficile / échec réel -> refus d'abandonner -> réussite, faits vérifiés par recherche web, CONFORMITE.md (pas de controverse, pas de politicien, rien de privé ou de santé).
 - Test avant de choisir : « est-ce que mon public reconnaîtrait ce nom ou ce visage sans explication ? » Si non, prendre quelqu'un d'autre.
+
+## 30/11/2026 — ép. 22 « oprah22 » (Oprah Winfrey)
+- render_oprah22.py = render_disney22.py jusqu'au bloc ép. 22 (coupé avant « ATE_N = make_atelier ») + bloc final propre à l'épisode : héroïne à queue de cheval (override _PLAYER0 de l'ép. 19 recopié), décors make_newsroom (night/dark/gold) + onair() voyant « EN DIRECT », make_farm (+ old_tv), make_baltimore, make_talkset (dark/gold, hands() public qui applaudit), make_chicago (night/gold, snow()), bars() graphique d'audiences, tvwall() mur de téléviseurs, crown(), calendar_flip(). make_video.sh connaît « oprah22 ».
+- Kaï ép. 3 (29/11) et Disney ép. 22 NON publiés (pas de validation) : aucun TikTok le 29/11.
+- Voix Azure Marc 119 s brut : couper 1–2 phrases (cutmap.py accepte des coupes explicites début:fin) plutôt que dépasser ×1,22.

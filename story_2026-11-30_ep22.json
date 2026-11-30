@@ -1,0 +1,410 @@
+{
+ "date": "2026-11-30",
+ "style": "oprah22",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 22",
+ "episode": 22,
+ "perso": "silhouette lumineuse féminine — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 22 » — « Pas fait pour ce métier ? » : l'histoire vraie d'Oprah Winfrey (retirée du journal télévisé de Baltimore en 1977 à 23 ans, envoyée sur de petits passages le matin, talk-show du matin en 1978, Chicago 1984 en tête des audiences, émission nationale 1986–2011, talk-show le plus regardé de l'histoire)",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko",
+ "voice_prompt": "Pas fait pour ce métier ? Elle, à 23 ans, on l'a retirée du journal télévisé… quelques heures avant le direct. Ils ont failli abandonner. Épisode 22. L'histoire vraie d'Oprah Winfrey. Elle naît en 1954, dans la campagne du Mississippi, dans une famille pauvre. Son rêve : parler aux gens, à la télévision. À 22 ans, une chaîne de Baltimore l'engage pour présenter le journal du soir. Mais moins de huit mois plus tard, le patron de la chaîne la retire du journal. On la trouve trop jeune. Pas assez expérimentée. Trop émotive. On l'envoie faire de petits passages le matin. Elle aurait pu se dire : la télévision, ce n'est pas pour moi. ALORS ELLE VA CRÉER SA PROPRE PLACE ! En 1978, on lui confie une émission du matin où elle parle avec les gens. Là, elle est elle-même… et le public adore. En 1984, à Chicago, on lui donne une émission du matin qui marche mal. Très vite, elle passe en tête des audiences. En 1986, son émission est diffusée dans tout le pays. Elle va durer jusqu'en 2011 : l'émission de discussion la plus regardée de l'histoire de la télévision. Des dizaines de millions de spectateurs chaque semaine. La jeune femme qu'on trouvait trop émotive… est devenue la reine de la télévision. Et toi… tu vas laisser quelqu'un te dire que tu n'es pas fait pour ça ? Abonne-toi : demain, l'épisode 23, le buteur qu'un grand club a renvoyé à 8 ans… et qui est devenu le meilleur buteur de l'histoire de son pays. Réponds-moi en commentaire : sur 10, ta confiance en toi est à combien ? Écris le chiffre. Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Pas",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "L'histoire",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "naît",
+    1
+   ]
+  },
+  {
+   "type": "baltimore",
+   "at": [
+    "22",
+    2
+   ]
+  },
+  {
+   "type": "retrait",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "talk",
+   "at": [
+    "1978",
+    1
+   ]
+  },
+  {
+   "type": "chicago",
+   "at": [
+    "1984",
+    1
+   ]
+  },
+  {
+   "type": "pays",
+   "at": [
+    "1986",
+    1
+   ]
+  },
+  {
+   "type": "regard",
+   "at": [
+    "jeune",
+    2
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "métier",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "1978",
+   1
+  ],
+  "gate2": [
+   "1984",
+   1
+  ],
+  "sunrise": [
+   "jeune",
+   2
+  ],
+  "arms_up": [
+   "reine",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "Écris",
+   1
+  ],
+  "q_end": [
+   "chiffre",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "metier": [
+   "métier",
+   1
+  ],
+  "a23": [
+   "23",
+   1
+  ],
+  "retiree": [
+   "retirée",
+   1
+  ],
+  "heures": [
+   "heures",
+   1
+  ],
+  "direct": [
+   "direct",
+   1
+  ],
+  "y1954": [
+   "1954",
+   1
+  ],
+  "mississippi": [
+   "Mississippi",
+   1
+  ],
+  "pauvre": [
+   "pauvre",
+   1
+  ],
+  "reve": [
+   "rêve",
+   1
+  ],
+  "parler": [
+   "parler",
+   1
+  ],
+  "a22": [
+   "22",
+   2
+  ],
+  "baltimore": [
+   "Baltimore",
+   1
+  ],
+  "journal2": [
+   "journal",
+   2
+  ],
+  "soir": [
+   "soir",
+   1
+  ],
+  "mois": [
+   "mois",
+   1
+  ],
+  "patron": [
+   "patron",
+   1
+  ],
+  "retire": [
+   "retire",
+   1
+  ],
+  "jeune1": [
+   "jeune",
+   1
+  ],
+  "exper": [
+   "expérimentée",
+   1
+  ],
+  "emotive1": [
+   "émotive",
+   1
+  ],
+  "envoie": [
+   "l'envoie",
+   1
+  ],
+  "passages": [
+   "passages",
+   1
+  ],
+  "aurait": [
+   "aurait",
+   1
+  ],
+  "tele2": [
+   "télévision",
+   2
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "place": [
+   "PLACE",
+   1
+  ],
+  "y1978": [
+   "1978",
+   1
+  ],
+  "parle": [
+   "parle",
+   1
+  ],
+  "meme": [
+   "elle-même",
+   1
+  ],
+  "adore": [
+   "adore",
+   1
+  ],
+  "y1984": [
+   "1984",
+   1
+  ],
+  "chicago": [
+   "Chicago",
+   1
+  ],
+  "mal": [
+   "mal",
+   1
+  ],
+  "vite": [
+   "vite",
+   1
+  ],
+  "audiences": [
+   "audiences",
+   1
+  ],
+  "y1986": [
+   "1986",
+   1
+  ],
+  "pays1": [
+   "pays",
+   1
+  ],
+  "y2011": [
+   "2011",
+   1
+  ],
+  "regardee": [
+   "regardée",
+   1
+  ],
+  "millions": [
+   "millions",
+   1
+  ],
+  "semaine": [
+   "semaine",
+   1
+  ],
+  "jeune2": [
+   "jeune",
+   2
+  ],
+  "emotive2": [
+   "émotive",
+   2
+  ],
+  "reine": [
+   "reine",
+   1
+  ],
+  "quelquun": [
+   "quelqu'un",
+   1
+  ],
+  "ca": [
+   "ça",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "renvoye": [
+   "renvoyé",
+   1
+  ],
+  "meilleur": [
+   "meilleur",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "adore",
+   1
+  ],
+  [
+   "reine",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA CONFIANCE EN TOI",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Pas fait pour ce métier ? Elle, à 23 ans, on l'a retirée du journal télévisé quelques heures avant le direct… Elle est devenue la reine de la télévision. 📺🔥 Comment rebondir quand on te met à l'écart : l'histoire vraie d'Oprah Winfrey — ILS ONT FAILLI ABANDONNER, épisode 22. Sur 10, ta confiance en toi est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #reussite #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, personne ne décide à ma place de ce que je vaux 💪 Et toi, ton chiffre ? 👇 On t'a déjà dit que tu n'étais pas fait pour un métier ou un projet ?"
+}
