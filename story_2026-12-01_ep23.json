@@ -1,0 +1,469 @@
+{
+ "date": "2026-12-01",
+ "style": "kane23",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 23",
+ "episode": 23,
+ "perso": "silhouette lumineuse — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 23 » (épisode FOOTBALL de la semaine) — « Pas assez athlétique ? » : l'histoire vraie de Harry Kane (centre de formation d'Arsenal à 8 ans, laissé partir après une saison « pas assez athlétique », essai raté à Tottenham, essai à Watford à 11 ans et brille contre Tottenham qui le prend, 4 prêts dont Norwich 0 but, 21 buts à 21 ans, meilleur buteur de la Coupe du monde 2018, record de buts de l'Angleterre 2023, finales perdues, 1er titre en 2025 avec le Bayern à 31 ans, Ballon d'or 2026 à Londres)",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko",
+ "voice_prompt": "Pas assez athlétique ? Lui, à 8 ans, un grand club de Londres l'a renvoyé de son centre de formation… Et cette année, il a reçu le Ballon d'or. Ils ont failli abandonner. Épisode 23. L'histoire vraie de Harry Kane. Il grandit dans l'est de Londres. À 8 ans, il entre au centre de formation d'Arsenal. Une saison plus tard, on le laisse partir : pas assez athlétique. Un essai à Tottenham : raté. Il retourne dans son petit club de quartier. À 11 ans, il fait un essai à Watford. Et il brille dans un match… contre Tottenham. Cette fois, Tottenham le prend. Mais en équipe première, pas de place pour lui. On le prête. Quatre fois. À 17 ans, en troisième division. Puis à Norwich : pas un seul but. Puis à Leicester : deux buts seulement. Il aurait pu se dire : le haut niveau, ce n'est pas pour moi. ALORS CHAQUE BUT SERA SA RÉPONSE ! À 21 ans, enfin sa chance : 21 buts en championnat. Deux fois meilleur buteur du championnat anglais. En 2018, meilleur buteur de la Coupe du monde. En 2023, meilleur buteur de toute l'histoire de l'équipe d'Angleterre. Mais il lui manque une chose : un trophée. Des finales perdues, encore et encore. On répète qu'il ne gagnera jamais rien. En 2025, à 31 ans, avec le Bayern Munich : enfin son premier grand titre. Et en octobre 2026, à Londres, il reçoit le Ballon d'or. Le gamin pas assez athlétique… est devenu le meilleur joueur de l'année. Et toi… tu vas laisser un seul non décider de ton avenir ? Abonne-toi : demain, l'épisode 24, l'homme qui a dû tout recommencer à 65 ans… et dont le visage est connu dans le monde entier. Réponds-moi en commentaire : sur 10, ta force mentale est à combien ? Écris le chiffre. Mindset 24. Change ton mental. Change ta vie.",
+ "voice_cut": "phrases coupées au montage : « Il grandit dans l'est de Londres. », « Il retourne dans son petit club de quartier. », « Mais en équipe première, pas de place pour lui. », « Puis à Leicester : deux buts seulement. », « Deux fois meilleur buteur du championnat anglais. », « et dont le visage est connu dans le monde entier », « Écris le chiffre. »",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Pas",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "L'histoire",
+    1
+   ]
+  },
+  {
+   "type": "academie",
+   "at": [
+    "8",
+    2
+   ]
+  },
+  {
+   "type": "essai",
+   "at": [
+    "11",
+    1
+   ]
+  },
+  {
+   "type": "prets",
+   "at": [
+    "prête",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "buts",
+   "at": [
+    "21",
+    1
+   ]
+  },
+  {
+   "type": "records",
+   "at": [
+    "2018",
+    1
+   ]
+  },
+  {
+   "type": "trophee",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "bayern",
+   "at": [
+    "2025",
+    1
+   ]
+  },
+  {
+   "type": "ballon",
+   "at": [
+    "octobre",
+    1
+   ]
+  },
+  {
+   "type": "regard",
+   "at": [
+    "gamin",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "athlétique",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "2018",
+   1
+  ],
+  "gate2": [
+   "2023",
+   1
+  ],
+  "sunrise": [
+   "gamin",
+   1
+  ],
+  "arms_up": [
+   "l'année",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "athl1": [
+   "athlétique",
+   1
+  ],
+  "a8": [
+   "8",
+   1
+  ],
+  "renvoye": [
+   "renvoyé",
+   1
+  ],
+  "annee": [
+   "année",
+   1
+  ],
+  "ballon1": [
+   "Ballon",
+   1
+  ],
+  "a8b": [
+   "8",
+   2
+  ],
+  "arsenal": [
+   "d'Arsenal",
+   1
+  ],
+  "saison": [
+   "saison",
+   1
+  ],
+  "partir": [
+   "partir",
+   1
+  ],
+  "athl2": [
+   "athlétique",
+   2
+  ],
+  "essai1": [
+   "essai",
+   1
+  ],
+  "rate": [
+   "raté",
+   1
+  ],
+  "a11": [
+   "11",
+   1
+  ],
+  "watford": [
+   "Watford",
+   1
+  ],
+  "brille": [
+   "brille",
+   1
+  ],
+  "contre": [
+   "contre",
+   1
+  ],
+  "fois1": [
+   "fois",
+   1
+  ],
+  "prend": [
+   "prend",
+   1
+  ],
+  "prete": [
+   "prête",
+   1
+  ],
+  "quatre": [
+   "Quatre",
+   1
+  ],
+  "a17": [
+   "17",
+   1
+  ],
+  "division": [
+   "division",
+   1
+  ],
+  "norwich": [
+   "Norwich",
+   1
+  ],
+  "seul": [
+   "seul",
+   1
+  ],
+  "aurait": [
+   "aurait",
+   1
+  ],
+  "niveau": [
+   "niveau",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "reponse": [
+   "RÉPONSE",
+   1
+  ],
+  "a21": [
+   "21",
+   1
+  ],
+  "chance": [
+   "chance",
+   1
+  ],
+  "b21": [
+   "21",
+   2
+  ],
+  "y2018": [
+   "2018",
+   1
+  ],
+  "monde": [
+   "monde",
+   1
+  ],
+  "y2023": [
+   "2023",
+   1
+  ],
+  "histoire2": [
+   "l'histoire",
+   2
+  ],
+  "angleterre": [
+   "d'Angleterre",
+   1
+  ],
+  "manque": [
+   "manque",
+   1
+  ],
+  "trophee": [
+   "trophée",
+   1
+  ],
+  "finales": [
+   "finales",
+   1
+  ],
+  "encore": [
+   "encore",
+   2
+  ],
+  "repete": [
+   "répète",
+   1
+  ],
+  "jamais": [
+   "jamais",
+   1
+  ],
+  "y2025": [
+   "2025",
+   1
+  ],
+  "a31": [
+   "31",
+   1
+  ],
+  "bayern": [
+   "Bayern",
+   1
+  ],
+  "titre": [
+   "titre",
+   1
+  ],
+  "octobre": [
+   "octobre",
+   1
+  ],
+  "londres3": [
+   "Londres",
+   2
+  ],
+  "recoit": [
+   "reçoit",
+   1
+  ],
+  "ballon2": [
+   "Ballon",
+   2
+  ],
+  "gamin": [
+   "gamin",
+   1
+  ],
+  "athl3": [
+   "athlétique",
+   3
+  ],
+  "devenu": [
+   "devenu",
+   1
+  ],
+  "meilleur_j": [
+   "joueur",
+   1
+  ],
+  "laisser": [
+   "laisser",
+   1
+  ],
+  "non": [
+   "non",
+   1
+  ],
+  "avenir": [
+   "avenir",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "recommencer": [
+   "recommencer",
+   1
+  ],
+  "a65": [
+   "65",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "prend",
+   1
+  ],
+  [
+   "Ballon",
+   2
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA FORCE MENTALE",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Pas assez athlétique ? Lui, à 8 ans, un grand club l'a laissé partir de son centre de formation… Cette année, il a reçu le Ballon d'or. ⚽🔥 Comment réussir au football après un rejet : l'histoire vraie de Harry Kane — ILS ONT FAILLI ABANDONNER, épisode 23. Sur 10, ta force mentale est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, un « non » ne décide pas de mon avenir 💪 Et toi, ton chiffre ? 👇 Tu avais quel âge la première fois qu'on t'a dit que tu n'étais pas assez bon ?"
+}
