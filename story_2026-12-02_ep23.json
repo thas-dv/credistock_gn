@@ -1,0 +1,430 @@
+{
+ "date": "2026-12-02",
+ "style": "sanders23",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 23",
+ "episode": 23,
+ "perso": "silhouette lumineuse — moteur 3D plein écran",
+ "theme": "« Trop vieux pour recommencer ? » : l'histoire vraie du Colonel Sanders (père perdu enfant, cuisine pour son frère et sa sœur, quitte l'école à 12 ans, petits boulots et renvois, station-service au bord d'une route du Kentucky vers 40 ans, poulet frit célèbre, incendie 1939 puis reconstruction, nouvelle autoroute (I-75) qui détourne les clients, tout vendre à 65 ans avec 105 $/mois de pension, sur la route avec sa recette en dormant dans sa voiture, plus de 600 restaurants en 1964, visage connu dans le monde entier — Wikipédia EN + History.com, 02/12)",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko",
+ "voice_prompt": "TROP VIEUX POUR RECOMMENCER ? Lui, à 65 ans, il a dû vendre son restaurant… et il ne lui restait que 105 dollars par mois pour vivre. Aujourd'hui, son visage est connu dans le monde entier. Ils ont failli abandonner. Épisode 23. L'histoire vraie du Colonel Sanders. Enfant, il perd son père. Sa mère part travailler à l'usine : c'est lui qui fait la cuisine pour son frère et sa sœur. À 12 ans, il quitte l'école. Il enchaîne les petits boulots : ouvrier agricole, chauffeur de locomotive, vendeur d'assurances, vendeur de pneus. Renvoyé, plusieurs fois. Vers 40 ans, il tient une station-service au bord d'une route du Kentucky. Il sert des repas aux voyageurs, et son poulet frit devient célèbre. En 1939, un incendie détruit son restaurant. Il reconstruit tout. Puis on construit une nouvelle autoroute… loin de chez lui. Les voitures ne s'arrêtent plus. À 65 ans, il doit tout vendre. Il aurait pu se dire : à mon âge, c'est fini. ALORS IL PREND LA ROUTE AVEC SA RECETTE ! Il dort souvent à l'arrière de sa voiture. Dans chaque restaurant, il propose de cuisiner son poulet devant le patron. Restaurant après restaurant, on lui dit oui. En 1964, plus de 600 restaurants servent sa recette. Et aujourd'hui, son visage est connu dans le monde entier. L'homme qu'on croyait trop vieux… a tout recommencé à 65 ans. Et toi… tu crois vraiment qu'il est trop tard pour toi ? Abonne-toi : demain, l'épisode 24, le footballeur renvoyé de son centre de formation à 8 ans… devenu le meilleur buteur de l'histoire de son pays. Réponds-moi en commentaire : sur 10, ta force pour recommencer est à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "voice_cut": "coupés au montage : « Ensuite, », « Il charge sa voiture. Il roule de ville en ville. »",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "TROP",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "Enfant",
+    1
+   ]
+  },
+  {
+   "type": "boulots",
+   "at": [
+    "enchaîne",
+    1
+   ]
+  },
+  {
+   "type": "station",
+   "at": [
+    "Vers",
+    1
+   ]
+  },
+  {
+   "type": "incendie",
+   "at": [
+    "1939",
+    1
+   ]
+  },
+  {
+   "type": "autoroute",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "route",
+   "at": [
+    "dort",
+    1
+   ]
+  },
+  {
+   "type": "cuisine",
+   "at": [
+    "Dans",
+    2
+   ]
+  },
+  {
+   "type": "oui",
+   "at": [
+    "Restaurant",
+    4
+   ]
+  },
+  {
+   "type": "reseau",
+   "at": [
+    "1964",
+    1
+   ]
+  },
+  {
+   "type": "monde",
+   "at": [
+    "aujourd'hui",
+    2
+   ]
+  },
+  {
+   "type": "regard",
+   "at": [
+    "L'homme",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "RECOMMENCER",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "fini",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "1939",
+   1
+  ],
+  "gate2": [
+   "1964",
+   1
+  ],
+  "sunrise": [
+   "L'homme",
+   1
+  ],
+  "arms_up": [
+   "recommencé",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "recom1": [
+   "RECOMMENCER",
+   1
+  ],
+  "a65": [
+   "65",
+   1
+  ],
+  "vendre1": [
+   "vendre",
+   1
+  ],
+  "d105": [
+   "105",
+   1
+  ],
+  "auj1": [
+   "Aujourd'hui",
+   1
+  ],
+  "visage1": [
+   "visage",
+   1
+  ],
+  "monde1": [
+   "monde",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "pere": [
+   "père",
+   1
+  ],
+  "cuisine1": [
+   "cuisine",
+   1
+  ],
+  "a12": [
+   "12",
+   1
+  ],
+  "ecole": [
+   "l'école",
+   1
+  ],
+  "boulots": [
+   "boulots",
+   1
+  ],
+  "ouvrier": [
+   "ouvrier",
+   1
+  ],
+  "chauffeur": [
+   "chauffeur",
+   1
+  ],
+  "vendeur1": [
+   "vendeur",
+   1
+  ],
+  "vendeur2": [
+   "vendeur",
+   2
+  ],
+  "renvoye": [
+   "Renvoyé",
+   1
+  ],
+  "plusieurs": [
+   "plusieurs",
+   1
+  ],
+  "a40": [
+   "40",
+   1
+  ],
+  "station": [
+   "station-service",
+   1
+  ],
+  "poulet1": [
+   "poulet",
+   1
+  ],
+  "celebre": [
+   "célèbre",
+   1
+  ],
+  "y1939": [
+   "1939",
+   1
+  ],
+  "incendie": [
+   "incendie",
+   1
+  ],
+  "reconstruit": [
+   "reconstruit",
+   1
+  ],
+  "autoroute": [
+   "autoroute",
+   1
+  ],
+  "loin": [
+   "loin",
+   1
+  ],
+  "voitures": [
+   "voitures",
+   1
+  ],
+  "a65b": [
+   "65",
+   2
+  ],
+  "vendre2": [
+   "vendre",
+   2
+  ],
+  "aurait": [
+   "aurait",
+   1
+  ],
+  "age": [
+   "âge",
+   1
+  ],
+  "fini": [
+   "fini",
+   1
+  ],
+  "recette": [
+   "RECETTE",
+   1
+  ],
+  "dort": [
+   "dort",
+   1
+  ],
+  "patron": [
+   "patron",
+   1
+  ],
+  "oui": [
+   "oui",
+   1
+  ],
+  "y1964": [
+   "1964",
+   1
+  ],
+  "r600": [
+   "600",
+   1
+  ],
+  "monde2": [
+   "monde",
+   2
+  ],
+  "homme": [
+   "L'homme",
+   1
+  ],
+  "recommence": [
+   "recommencé",
+   1
+  ],
+  "tard": [
+   "tard",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "footballeur": [
+   "footballeur",
+   1
+  ],
+  "a8": [
+   "8",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "oui",
+   1
+  ],
+  [
+   "600",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA FORCE POUR RECOMMENCER",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Trop vieux pour recommencer ? Lui, à 65 ans, il a dû tout vendre et vivait avec 105 $ par mois… Aujourd'hui, son visage est connu dans le monde entier. 🍗🔥 Il n'est jamais trop tard pour recommencer : l'histoire vraie du Colonel Sanders — ILS ONT FAILLI ABANDONNER, épisode 23. Sur 10, ta force pour recommencer est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #reussite #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, il n'est jamais trop tard 💪 Et toi, ton chiffre ? 👇 Tu as quel âge, et qu'est-ce que tu rêves de (re)commencer ?"
+}
