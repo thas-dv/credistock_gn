@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-05",
+ "style": "rock25",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 25",
+ "episode": 25,
+ "perso": "silhouette lumineuse — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 25 » — « Renvoyé avec 7 dollars en poche ? » : l'histoire vraie de Dwayne Johnson (remplaçant dans l'équipe de Miami championne nationale 1991, derrière un futur champion ; 1995 Calgary (Canada) : équipe d'entraînement à 300 $/semaine, coupé ; rentre chez ses parents en Floride avec 7 $ ; famille de catcheurs ; débuts télé 1996, sifflé ; change tout, devient The Rock ; champion du monde 1998 ; Hollywood 2001, 1er grand rôle principal 2002 ; sa société de production porte le nom de ces 7 dollars)",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 113,3 s brut -> cutmap ×1,20 = 73,6 s (refait le 05/12)",
+ "voice_prompt": "Renvoyé avec 7 dollars en poche ? Lui, à 23 ans, son équipe l'a coupé… et il est rentré chez ses parents avec 7 dollars. Aujourd'hui, c'est l'une des plus grandes stars du cinéma. Ils ont failli abandonner. Épisode 25. L'histoire vraie de Dwayne Johnson. Son rêve : devenir joueur professionnel de football américain. À l'université de Miami, son équipe devient championne nationale… mais lui reste souvent sur le banc, remplaçant derrière un futur champion. En 1995, il part au Canada, à Calgary. Il n'est même pas dans l'équipe : il s'entraîne avec la réserve, pour 300 dollars par semaine. Et un jour, l'entraîneur le convoque : il est coupé. Il rentre chez ses parents, en Floride. Il ouvre son portefeuille : 7 dollars. Il aurait pu se dire : mon rêve est fini, ma chance est passée. ALORS IL VA CHANGER DE RÊVE ! Il vient d'une famille de catcheurs. En 1996, ses débuts à la télévision. Et le public… le siffle. Alors il change tout. On l'appelle The Rock. En 1998, champion du monde. En 2001, Hollywood lui ouvre ses portes. En 2002, son premier grand rôle principal. Et sa société de production ? Il lui a donné le nom de ces 7 dollars. Pour ne jamais oublier d'où il vient. Et toi… tu vas laisser un échec décider de ton avenir ? Abonne-toi : demain, l'épisode 26, le génie que personne ne voulait embaucher… dont le nom veut dire génie dans le monde entier. Réponds-moi en commentaire : sur 10, ta force pour rebondir est à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Renvoyé",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "miami",
+   "at": [
+    "Son",
+    2
+   ]
+  },
+  {
+   "type": "calgary",
+   "at": [
+    "1995",
+    1
+   ]
+  },
+  {
+   "type": "floride",
+   "at": [
+    "rentre",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "catch",
+   "at": [
+    "vient",
+    1
+   ]
+  },
+  {
+   "type": "rock",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "hollywood",
+   "at": [
+    "2001",
+    1
+   ]
+  },
+  {
+   "type": "seven",
+   "at": [
+    "société",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "dollars",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "passée",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "1996",
+   1
+  ],
+  "gate2": [
+   "1998",
+   1
+  ],
+  "sunrise": [
+   "2001",
+   1
+  ],
+  "arms_up": [
+   "vient",
+   2
+  ],
+  "q_line1": [
+   "sur",
+   2
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   2
+  ],
+  "slogan2": [
+   "Change",
+   3
+  ]
+ },
+ "marks": {
+  "d7a": [
+   "7",
+   1
+  ],
+  "a23": [
+   "23",
+   1
+  ],
+  "coupe1": [
+   "coupé",
+   1
+  ],
+  "rentre1": [
+   "rentré",
+   1
+  ],
+  "d7b": [
+   "7",
+   2
+  ],
+  "auj1": [
+   "Aujourd'hui",
+   1
+  ],
+  "stars": [
+   "stars",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "football": [
+   "football",
+   1
+  ],
+  "miami": [
+   "Miami",
+   1
+  ],
+  "championne": [
+   "championne",
+   1
+  ],
+  "banc": [
+   "banc",
+   1
+  ],
+  "remplacant": [
+   "remplaçant",
+   1
+  ],
+  "calgary": [
+   "Calgary",
+   1
+  ],
+  "meme": [
+   "même",
+   1
+  ],
+  "reserve": [
+   "réserve",
+   1
+  ],
+  "d300": [
+   "300",
+   1
+  ],
+  "jour": [
+   "jour",
+   1
+  ],
+  "convoque": [
+   "convoque",
+   1
+  ],
+  "coupe2": [
+   "coupé",
+   2
+  ],
+  "floride": [
+   "Floride",
+   1
+  ],
+  "portefeuille": [
+   "portefeuille",
+   1
+  ],
+  "d7c": [
+   "7",
+   3
+  ],
+  "aurait": [
+   "aurait",
+   1
+  ],
+  "mon": [
+   "mon",
+   1
+  ],
+  "chance": [
+   "chance",
+   1
+  ],
+  "changer": [
+   "CHANGER",
+   1
+  ],
+  "famille": [
+   "famille",
+   1
+  ],
+  "y1996": [
+   "1996",
+   1
+  ],
+  "debuts": [
+   "débuts",
+   1
+  ],
+  "public": [
+   "public",
+   1
+  ],
+  "siffle": [
+   "siffle",
+   1
+  ],
+  "appelle": [
+   "l'appelle",
+   1
+  ],
+  "y1998": [
+   "1998",
+   1
+  ],
+  "champion2": [
+   "champion",
+   2
+  ],
+  "y2001": [
+   "2001",
+   1
+  ],
+  "hollywood": [
+   "Hollywood",
+   1
+  ],
+  "y2002": [
+   "2002",
+   1
+  ],
+  "role": [
+   "rôle",
+   1
+  ],
+  "nom": [
+   "nom",
+   1
+  ],
+  "d7d": [
+   "7",
+   4
+  ],
+  "oublier": [
+   "oublier",
+   1
+  ],
+  "echec": [
+   "échec",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "genie": [
+   "génie",
+   1
+  ],
+  "embaucher": [
+   "embaucher",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "coupé",
+   2
+  ],
+  [
+   "siffle",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA FORCE POUR REBONDIR",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Renvoyé avec 7 dollars en poche ? Lui, à 23 ans, son équipe l'a coupé… Aujourd'hui, c'est l'une des plus grandes stars du cinéma. 🎬🔥 Comment rebondir après un échec : l'histoire vraie de Dwayne Johnson — ILS ONT FAILLI ABANDONNER, épisode 25. Sur 10, ta force pour rebondir est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #discipline #reussite #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, un échec ne décide pas de ma vie 💪 Et toi, ton chiffre ? 👇 Tu as déjà dû abandonner un rêve pour en commencer un autre ?"
+}
