@@ -1,0 +1,382 @@
+{
+ "date": "2026-12-06",
+ "style": "einstein26",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 26",
+ "episode": 26,
+ "perso": "silhouette lumineuse — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 26 » — « Personne ne veut t'embaucher ? » : l'histoire vraie d'Albert Einstein (étudiant moyen à Zurich, sèche des cours ; diplômé en 1900, aucun poste d'assistant malgré ses candidatures ; cours particuliers et remplacements, vit avec presque rien ; 1902 bureau des brevets de Berne, expert technique de 3e classe, promotion refusée (1904) ; 1905, à 26 ans, 4 articles qui changent la physique ; l'université de Berne refuse d'abord sa candidature (1907) ; 1909 professeur à Zurich ; prix Nobel de physique 1921)",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 110,5 s brut -> cutmap ×1,15 = 73,4 s",
+ "voice_prompt": "Personne ne veut t'embaucher ? Lui, à 21 ans, il a son diplôme… et personne ne veut de lui. Aujourd'hui, son nom veut dire génie dans le monde entier. Ils ont failli abandonner. Épisode 26. L'histoire vraie d'Albert Einstein. À Zurich, c'est un étudiant moyen. Il sèche des cours. Ses professeurs ne l'apprécient pas. En 1900, il obtient son diplôme… mais aucun professeur ne le prend comme assistant. Il postule. Encore. Et encore. Refusé. Pour vivre, il donne des cours particuliers. Il fait des remplacements. Il vit avec presque rien. Il aurait pu se dire : la science, ce n'est pas pour moi. ALORS SES IDÉES VONT PARLER POUR LUI ! En 1902, il trouve enfin un travail : employé au bureau des brevets, à Berne. Expert technique de 3e classe. Il demande une promotion : refusée. Mais sur son temps libre, il travaille sur ses idées. En 1905, il a 26 ans. Il publie quatre articles qui vont changer la physique. Et pourtant, l'université de Berne commence par le refuser. En 1909, enfin, il devient professeur. En 1921, le prix Nobel de physique. Aujourd'hui, quand on parle d'un génie… on dit : un Einstein. Et toi… tu vas laisser un refus décider de ton avenir ? Abonne-toi : demain, l'épisode 27, le réalisateur que l'école de cinéma de ses rêves a refusé… devenu l'un des plus grands de l'histoire. Réponds-moi en commentaire : sur 10, tu crois en tes idées à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Personne",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "zurich",
+   "at": [
+    "Zurich",
+    1
+   ]
+  },
+  {
+   "type": "diplome",
+   "at": [
+    "1900",
+    1
+   ]
+  },
+  {
+   "type": "survie",
+   "at": [
+    "Pour",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "brevets",
+   "at": [
+    "1902",
+    1
+   ]
+  },
+  {
+   "type": "annee",
+   "at": [
+    "1905",
+    1
+   ]
+  },
+  {
+   "type": "berne",
+   "at": [
+    "pourtant",
+    1
+   ]
+  },
+  {
+   "type": "nobel",
+   "at": [
+    "1921",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "diplôme",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "1902",
+   1
+  ],
+  "gate2": [
+   "1905",
+   1
+  ],
+  "sunrise": [
+   "1909",
+   1
+  ],
+  "arms_up": [
+   "Einstein",
+   2
+  ],
+  "q_line1": [
+   "sur",
+   3
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "a21": [
+   "21",
+   1
+  ],
+  "diplome1": [
+   "diplôme",
+   1
+  ],
+  "personne2": [
+   "personne",
+   2
+  ],
+  "auj1": [
+   "Aujourd'hui",
+   1
+  ],
+  "genie1": [
+   "génie",
+   1
+  ],
+  "monde": [
+   "monde",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "moyen": [
+   "moyen",
+   1
+  ],
+  "seche": [
+   "sèche",
+   1
+  ],
+  "profs": [
+   "professeurs",
+   1
+  ],
+  "y1900": [
+   "1900",
+   1
+  ],
+  "assistant": [
+   "assistant",
+   1
+  ],
+  "postule": [
+   "postule",
+   1
+  ],
+  "encore1": [
+   "Encore",
+   1
+  ],
+  "refuse1": [
+   "Refusé",
+   1
+  ],
+  "particuliers": [
+   "particuliers",
+   1
+  ],
+  "remplacements": [
+   "remplacements",
+   1
+  ],
+  "rien": [
+   "rien",
+   1
+  ],
+  "aurait": [
+   "aurait",
+   1
+  ],
+  "science": [
+   "science",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "parler": [
+   "PARLER",
+   1
+  ],
+  "brevets": [
+   "brevets",
+   1
+  ],
+  "expert": [
+   "Expert",
+   1
+  ],
+  "promotion": [
+   "promotion",
+   1
+  ],
+  "refusee": [
+   "refusée",
+   1
+  ],
+  "libre": [
+   "libre",
+   1
+  ],
+  "travaille": [
+   "travaille",
+   1
+  ],
+  "a26": [
+   "26",
+   2
+  ],
+  "quatre": [
+   "quatre",
+   1
+  ],
+  "physique1": [
+   "physique",
+   1
+  ],
+  "universite": [
+   "l'université",
+   1
+  ],
+  "refuser": [
+   "refuser",
+   1
+  ],
+  "y1909": [
+   "1909",
+   1
+  ],
+  "devient": [
+   "devient",
+   1
+  ],
+  "nobel": [
+   "Nobel",
+   1
+  ],
+  "auj2": [
+   "Aujourd'hui",
+   2
+  ],
+  "dit": [
+   "dit",
+   1
+  ],
+  "refus": [
+   "refus",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "realisateur": [
+   "réalisateur",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "Refusé",
+   1
+  ],
+  [
+   "refusée",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TU CROIS EN TES IDÉES",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Personne ne veut t'embaucher ? Lui, diplômé à 21 ans, aucun professeur n'a voulu de lui… Aujourd'hui, son nom veut dire génie dans le monde entier. 🧠🔥 Comment ne pas abandonner après un refus : l'histoire vraie d'Albert Einstein — ILS ONT FAILLI ABANDONNER, épisode 26. Sur 10, tu crois en tes idées à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #ambition #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, un refus ne décide pas de ma valeur 💪 Et toi, ton chiffre ? 👇 On t'a déjà refusé un travail, un stage ou une place ? Raconte-moi."
+}

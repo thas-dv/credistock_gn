@@ -354,3 +354,8 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - render_oprah22.py = render_disney22.py jusqu'au bloc ép. 22 (coupé avant « ATE_N = make_atelier ») + bloc final propre à l'épisode : héroïne à queue de cheval (override _PLAYER0 de l'ép. 19 recopié), décors make_newsroom (night/dark/gold) + onair() voyant « EN DIRECT », make_farm (+ old_tv), make_baltimore, make_talkset (dark/gold, hands() public qui applaudit), make_chicago (night/gold, snow()), bars() graphique d'audiences, tvwall() mur de téléviseurs, crown(), calendar_flip(). make_video.sh connaît « oprah22 ».
 - Kaï ép. 3 (29/11) et Disney ép. 22 NON publiés (pas de validation) : aucun TikTok le 29/11.
 - Voix Azure Marc 119 s brut : couper 1–2 phrases (cutmap.py accepte des coupes explicites début:fin) plutôt que dépasser ×1,22.
+
+## 06/12/2026 — ép. 26 « einstein26 » (Albert Einstein)
+- render_einstein26.py = render_rock25.py jusqu'au bloc ép. 25 (head -n 5070) + bloc final : make_zurich (dusk/night), make_amphi (dark/gold), make_garret (night/dark, lucarne masquée), make_patent (day/night/gold), make_bern (night), make_cosmos (gold/blue), make_ceremony ; objets diploma(), letter() (croix rouge animée), sheet(), formulas() (police DejaVu : Poppins n'a pas Δ, λ, ν, ′), medal(), lamppost(). make_video.sh connaît « einstein26 ».
+- Tampons sur fonds CLAIRS (bureau de jour, amphi doré, salle dorée) : jamais ICE ni GOLD (illisibles) -> rouge foncé (190, 30, 40) ou bleu (30, 70, 190) + dim() léger derrière les titres.
+- Voix Azure Marc 110,5 s brut -> cutmap ×1,15 = 73,4 s ; la transcription Speko a encore sauté « Mindset 24 » (ajouté à la main d'après l'énergie du signal).
