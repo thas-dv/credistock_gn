@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-07",
+ "style": "spielberg27",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 27",
+ "episode": 27,
+ "perso": "silhouette lumineuse — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 27 » — « Refusé par l'école de tes rêves ? » : l'histoire vraie de Steven Spielberg (enfant, filme avec la caméra 8 mm familiale ; adolescent, son film de guerre gagne un 1er prix ; refusé DEUX fois par l'école de cinéma de l'USC ; s'inscrit à Cal State Long Beach ; 1968 court métrage -> contrat avec un grand studio ; quitte l'université avant son diplôme ; épisodes de séries télé ; 1975 l'un des plus gros succès de l'histoire du cinéma ; Oscar du meilleur réalisateur 1994 et 1999 ; diplôme obtenu en 2002 à 55 ans)",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 97,1 s brut -> cutmap ×1,15 = 73,0 s",
+ "voice_prompt": "Refusé par l'école de tes rêves ? Lui, la grande école de cinéma de Los Angeles l'a refusé deux fois. Aujourd'hui, c'est l'un des plus grands réalisateurs de l'histoire. Ils ont failli abandonner. Épisode 27. L'histoire vraie de Steven Spielberg. Enfant, il filme tout avec la petite caméra de la famille. Adolescent, son film de guerre gagne un premier prix. Son rêve : l'école de cinéma. Il envoie son dossier. Refusé. Il recommence. Encore refusé. Alors il s'inscrit dans une autre université, à Long Beach. Il aurait pu se dire : le cinéma, ce n'est pas pour moi. ALORS IL VA TOURNER QUAND MÊME ! En 1968, il tourne un court métrage. Un grand studio le voit… et lui propose un contrat. Il quitte l'université avant son diplôme. Il commence par des épisodes de séries télé. En 1975, son film devient l'un des plus gros succès de l'histoire du cinéma. En 1994, l'Oscar du meilleur réalisateur. En 1999, un deuxième. Et en 2002, à 55 ans, il retourne finir son diplôme. Aujourd'hui, son nom est connu dans le monde entier. Et toi… tu vas laisser un refus décider de ton rêve ? Abonne-toi : demain, l'épisode 28, le footballeur que tous les centres de formation trouvaient trop petit… devenu champion du monde. Réponds-moi en commentaire : sur 10, tu crois en ton rêve à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Refusé",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "Enfant",
+    1
+   ]
+  },
+  {
+   "type": "ecole",
+   "at": [
+    "Son",
+    2
+   ]
+  },
+  {
+   "type": "longbeach",
+   "at": [
+    "Alors",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    2
+   ]
+  },
+  {
+   "type": "court",
+   "at": [
+    "1968",
+    1
+   ]
+  },
+  {
+   "type": "tele",
+   "at": [
+    "commence",
+    1
+   ]
+  },
+  {
+   "type": "succes",
+   "at": [
+    "1975",
+    1
+   ]
+  },
+  {
+   "type": "oscars",
+   "at": [
+    "1994",
+    1
+   ]
+  },
+  {
+   "type": "diplome",
+   "at": [
+    "2002",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "deux",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   2
+  ],
+  "gate1": [
+   "1968",
+   1
+  ],
+  "gate2": [
+   "1975",
+   1
+  ],
+  "sunrise": [
+   "1994",
+   1
+  ],
+  "arms_up": [
+   "Aujourd'hui",
+   2
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "refuse0": [
+   "Refusé",
+   1
+  ],
+  "deux1": [
+   "deux",
+   1
+  ],
+  "auj1": [
+   "Aujourd'hui",
+   1
+  ],
+  "realisateurs1": [
+   "réalisateurs",
+   1
+  ],
+  "histoire1": [
+   "l'histoire",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   2
+  ],
+  "camera": [
+   "caméra",
+   1
+  ],
+  "famille": [
+   "famille",
+   1
+  ],
+  "ado": [
+   "Adolescent",
+   1
+  ],
+  "guerre": [
+   "guerre",
+   1
+  ],
+  "prix": [
+   "prix",
+   1
+  ],
+  "ecole2": [
+   "l'école",
+   2
+  ],
+  "dossier": [
+   "dossier",
+   1
+  ],
+  "refuse2": [
+   "Refusé",
+   3
+  ],
+  "recommence": [
+   "recommence",
+   1
+  ],
+  "refuse3": [
+   "refusé",
+   4
+  ],
+  "autre": [
+   "autre",
+   1
+  ],
+  "long": [
+   "Long",
+   1
+  ],
+  "aurait": [
+   "aurait",
+   1
+  ],
+  "cinema3": [
+   "cinéma",
+   3
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "tourner": [
+   "TOURNER",
+   1
+  ],
+  "court": [
+   "court-métrage",
+   1
+  ],
+  "studio": [
+   "studio",
+   1
+  ],
+  "voit": [
+   "voit",
+   1
+  ],
+  "contrat": [
+   "contrat",
+   1
+  ],
+  "quitte": [
+   "quitte",
+   1
+  ],
+  "avant": [
+   "avant",
+   1
+  ],
+  "episodes": [
+   "épisodes",
+   1
+  ],
+  "devient": [
+   "devient",
+   1
+  ],
+  "histoire3": [
+   "l'histoire",
+   3
+  ],
+  "meilleur": [
+   "meilleur",
+   1
+  ],
+  "y1999": [
+   "1999",
+   1
+  ],
+  "deuxieme": [
+   "deuxième",
+   1
+  ],
+  "a55": [
+   "55",
+   1
+  ],
+  "finir": [
+   "finir",
+   1
+  ],
+  "auj2": [
+   "Aujourd'hui",
+   2
+  ],
+  "connu": [
+   "connu",
+   1
+  ],
+  "refus": [
+   "refus",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "footballeur": [
+   "footballeur",
+   1
+  ],
+  "champion": [
+   "champion",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   2
+  ],
+  [
+   "Refusé",
+   3
+  ],
+  [
+   "refusé",
+   4
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TU CROIS EN TON RÊVE",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Refusé par l'école de tes rêves ? Lui, l'école de cinéma l'a refusé deux fois… Aujourd'hui, c'est l'un des plus grands réalisateurs de l'histoire. 🎬🔥 Comment ne pas abandonner son rêve après un refus : l'histoire vraie de Steven Spielberg — ILS ONT FAILLI ABANDONNER, épisode 27. Sur 10, tu crois en ton rêve à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #ambition #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, un refus ne tue pas un rêve 💪 Et toi, ton chiffre ? 👇 Quelle école, quel club ou quel concours t'a déjà dit non ? Raconte-moi."
+}

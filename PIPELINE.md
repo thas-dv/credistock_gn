@@ -359,3 +359,8 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - render_einstein26.py = render_rock25.py jusqu'au bloc ép. 25 (head -n 5070) + bloc final : make_zurich (dusk/night), make_amphi (dark/gold), make_garret (night/dark, lucarne masquée), make_patent (day/night/gold), make_bern (night), make_cosmos (gold/blue), make_ceremony ; objets diploma(), letter() (croix rouge animée), sheet(), formulas() (police DejaVu : Poppins n'a pas Δ, λ, ν, ′), medal(), lamppost(). make_video.sh connaît « einstein26 ».
 - Tampons sur fonds CLAIRS (bureau de jour, amphi doré, salle dorée) : jamais ICE ni GOLD (illisibles) -> rouge foncé (190, 30, 40) ou bleu (30, 70, 190) + dim() léger derrière les titres.
 - Voix Azure Marc 110,5 s brut -> cutmap ×1,15 = 73,4 s ; la transcription Speko a encore sauté « Mindset 24 » (ajouté à la main d'après l'énergie du signal).
+
+## 07/12/2026 — ép. 27 « spielberg27 » (Steven Spielberg)
+- render_spielberg27.py = render_einstein26.py (head -n 5325 : garde les helpers de l'ép. 26 lamppost/diploma/letter/medal/make_ceremony, sans instancier ses décors) + bloc final : make_suburb (désert d'Arizona), make_campus (night/gold) + gate() grille qui se ferme, make_longbeach, make_den (chambre sombre) + projector(), make_lot (plateaux de tournage night/gold) + clap(), camera8() ; réutilise make_cinema/beam/screen_glow (ép. 22), make_studio/screens (ép. 20), make_la. make_video.sh connaît « spielberg27 ».
+- Tampons sur écran de cinéma / cérémonie (fonds clairs) : rouge foncé + dim() 0,25–0,3.
+- Voix Azure Marc 97,1 s brut (texte plus court que l'ép. 26) -> cutmap ×1,15 = 73,0 s ; transcription Speko complète cette fois (slogan inclus).
