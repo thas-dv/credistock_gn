@@ -42,3 +42,10 @@ Relire voice_prompt ligne par ligne avec la grille ci-dessus. Les mots 3D / tamp
 Dans le message de validation, ajouter une ligne « ✅ Conformité TikTok vérifiée : … » qui résume les points contrôlés
 (personnes réelles : aucune ; hashtags : liste blanche ; santé : OK…). En cas de doute sur un point, le signaler
 et proposer une alternative AVANT de lui demander « publie ».
+
+## Incident du 06/12/2026 (2e sanction TikTok)
+- Vidéo ép. 26 (Albert Einstein, « Personne ne veut t'embaucher ? ») SUPPRIMÉE par une mesure AUTOMATISÉE, « Règles de la communauté », sans motif précis.
+- Aucune règle de cette grille n'était enfreinte (personne non controversée, faits vérifiés, hashtags de la liste blanche, animation stylisée).
+  Hypothèse NON confirmée : le vocabulaire d'EMBAUCHE en accroche + légende (« Personne ne veut t'embaucher ? ») peut ressembler pour un filtre automatique aux fausses offres d'emploi (règle « Fraudes et arnaques »).
+- Par prudence, jusqu'au résultat de la contestation : pas de mots d'offre d'emploi / embauche / recrutement / « travail » en accroche ni en légende ; pas de montants d'argent en accroche ; garder les noms de personnes hors des 3 premiers mots de la légende.
+- Ne jamais republier une vidéo supprimée telle quelle (risque de nouvelle sanction) : attendre la contestation.
