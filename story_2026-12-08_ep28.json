@@ -1,0 +1,428 @@
+{
+ "date": "2026-12-08",
+ "style": "griezmann28",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 28",
+ "episode": 28,
+ "perso": "silhouette lumineuse — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 28 » (épisode FOOTBALL de la semaine, promesse de l'ép. 27 tenue) — « Trop petit ? » : l'histoire vraie d'Antoine Griezmann",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 96,6 s brut -> cutmap ×1,10 = 73,1 s",
+ "voice_prompt": "Trop petit ? Lui, un centre de formation après l'autre, lui a dit non. Trop petit. Trop frêle. Aujourd'hui, il est champion du monde. Ils ont failli abandonner. Épisode 28. L'histoire vraie d'Antoine Griezmann. Il grandit à Mâcon, une petite ville de France. Son rêve : le centre de formation de Lyon, son club de cœur. La réponse : non. Trop petit. Il tente sa chance ailleurs. Saint-Étienne, Auxerre, Sochaux, Metz… Partout, la même réponse : trop petit. Il aurait pu se dire : le foot, ce n'est pas pour moi. ALORS IL VA PASSER LA FRONTIÈRE ! En 2005, lors d'un match à Paris, un recruteur de la Real Sociedad, un club espagnol, le remarque. Il quitte sa famille. Il vit à Bayonne, chez le recruteur, et chaque soir il passe la frontière pour s'entraîner en Espagne. À 18 ans, il joue en pro. En 2016, à l'Euro, il est meilleur buteur et meilleur joueur du tournoi… mais la France perd la finale. Deux ans plus tard, en finale de la Coupe du monde, il marque et il est élu homme du match. Champion du monde. Et le joueur trop petit devient le meilleur buteur de l'histoire de l'Atlético de Madrid. Et toi… tu vas laisser quelqu'un te dire que tu es trop petit pour ton rêve ? Abonne-toi : demain, l'épisode 29, le chanteur qui dormait parfois dans le métro de Londres… devenu l'un des artistes les plus écoutés au monde. Réponds-moi en commentaire : sur 10, tu crois en toi à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Trop",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "macon",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "lyon",
+   "at": [
+    "Son",
+    1
+   ]
+  },
+  {
+   "type": "tournee",
+   "at": [
+    "tente",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "paris",
+   "at": [
+    "2005",
+    1
+   ]
+  },
+  {
+   "type": "bayonne",
+   "at": [
+    "quitte",
+    1
+   ]
+  },
+  {
+   "type": "pro",
+   "at": [
+    "18",
+    1
+   ]
+  },
+  {
+   "type": "euro",
+   "at": [
+    "2016",
+    1
+   ]
+  },
+  {
+   "type": "mondial",
+   "at": [
+    "Deux",
+    1
+   ]
+  },
+  {
+   "type": "record",
+   "at": [
+    "joueur",
+    2
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "Et",
+    5
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "petit",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "2005",
+   1
+  ],
+  "gate2": [
+   "2016",
+   1
+  ],
+  "sunrise": [
+   "Deux",
+   1
+  ],
+  "arms_up": [
+   "champion",
+   2
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "auj1": [
+   "Aujourd'hui",
+   1
+  ],
+  "non1": [
+   "non",
+   1
+  ],
+  "petit1": [
+   "petit",
+   1
+  ],
+  "frele1": [
+   "frêle",
+   1
+  ],
+  "champ1": [
+   "champion",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "macon": [
+   "Mâcon",
+   1
+  ],
+  "ville": [
+   "ville",
+   1
+  ],
+  "reponse1": [
+   "réponse",
+   1
+  ],
+  "non2": [
+   "non",
+   2
+  ],
+  "petit3": [
+   "petit",
+   3
+  ],
+  "form2": [
+   "formation",
+   2
+  ],
+  "coeur": [
+   "cœur",
+   1
+  ],
+  "e1": [
+   "Saint-Étienne",
+   1
+  ],
+  "e2": [
+   "Auxerre",
+   1
+  ],
+  "e3": [
+   "Sochaux",
+   1
+  ],
+  "e4": [
+   "Metz",
+   1
+  ],
+  "partout": [
+   "Partout",
+   1
+  ],
+  "petit4": [
+   "petit",
+   4
+  ],
+  "foot": [
+   "foot",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "frontiere1": [
+   "FRONTIÈRE",
+   1
+  ],
+  "paris": [
+   "Paris",
+   1
+  ],
+  "recruteur1": [
+   "recruteur",
+   1
+  ],
+  "remarque": [
+   "remarque",
+   1
+  ],
+  "famille": [
+   "famille",
+   1
+  ],
+  "vit": [
+   "vit",
+   1
+  ],
+  "bayonne": [
+   "Bayonne",
+   1
+  ],
+  "recruteur2": [
+   "recruteur",
+   2
+  ],
+  "soir": [
+   "soir",
+   1
+  ],
+  "frontiere2": [
+   "frontière",
+   2
+  ],
+  "espagne": [
+   "Espagne",
+   1
+  ],
+  "pro": [
+   "pro",
+   1
+  ],
+  "buteur1": [
+   "buteur",
+   1
+  ],
+  "joueur1": [
+   "joueur",
+   1
+  ],
+  "mais": [
+   "mais",
+   1
+  ],
+  "finale1": [
+   "finale",
+   1
+  ],
+  "finale2": [
+   "finale",
+   2
+  ],
+  "marque": [
+   "marque",
+   1
+  ],
+  "homme": [
+   "homme",
+   1
+  ],
+  "champ2": [
+   "champion",
+   2
+  ],
+  "buteur2": [
+   "buteur",
+   2
+  ],
+  "histoire3": [
+   "l'histoire",
+   2
+  ],
+  "madrid": [
+   "Madrid",
+   1
+  ],
+  "petit6": [
+   "petit",
+   6
+  ],
+  "reve": [
+   "rêve",
+   2
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "chanteur": [
+   "chanteur",
+   1
+  ],
+  "devenu": [
+   "devenu",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "non",
+   2
+  ],
+  [
+   "petit",
+   4
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TU CROIS EN TOI",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Trop petit ? Lui, un centre de formation après l'autre lui a dit non… Il est devenu champion du monde. ⚽🔥 Comment réussir au football quand on te dit que tu es trop petit : l'histoire vraie d'Antoine Griezmann — ILS ONT FAILLI ABANDONNER, épisode 28. Sur 10, tu crois en toi à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, ma taille ne décide pas de mon avenir 💪 Et toi, ton chiffre ? 👇 On t'a déjà dit que tu étais trop petit (ou pas assez fort) pour ton rêve ? Raconte-moi."
+}
