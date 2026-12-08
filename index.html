@@ -1,0 +1,411 @@
+<title>Mindset 24 Coach</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, motivation sportive : énergique mais clair
+   IDEA le carnet d'entraînement d'un coach : un plan, une mission du jour cochée, une grille de jours tenus
+   PICTURE la carte « mission du jour » géante + la grille des 28 jours qui se remplit en or, et des démos animées d'exercices (silhouette lumineuse de la chaîne)
+   COLOUR nuit bleu marine #0b1020, ivoire #f4f1e8, or Mindset #f6c03c, orange #ff8a16, rouge refus #ff4a3d
+   TYPE Anton (titres, comme les tampons des vidéos) + Figtree
+   LAYOUT laptop : en-tête, puis mission + grille à gauche, onglets du plan à droite ; téléphone : tout en une colonne, mission d'abord */
+:root{color-scheme:dark;--bg:#0b1020;--bg2:#121a33;--card:#17213f;--line:#2a3766;--ink:#f4f1e8;--mut:#aab3cf;--gold:#f6c03c;--org:#ff8a16;--red:#ff4a3d;--ok:#3ccf8e}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(18px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3,.disp{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}
+h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:10px}
+h3{font-size:21px;margin-bottom:6px}
+.top{background:linear-gradient(180deg,#141d3d,var(--bg));border-bottom:1px solid var(--line);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px)}
+.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{color:var(--gold);font-family:Anton,sans-serif;font-size:22px;border:2px solid var(--gold);border-radius:10px;padding:2px 10px}
+.sub{color:var(--mut);margin:6px 0 0;max-width:62ch}
+.gold{color:var(--gold)}.org{color:var(--org)}
+.btn{font:800 16px Figtree,sans-serif;border:0;border-radius:12px;padding:12px 18px;min-height:46px;cursor:pointer;background:var(--gold);color:#1a1300}
+.btn:hover{filter:brightness(1.08)}.btn:focus-visible,.pick:focus-visible,.tab:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn:disabled{opacity:.5;cursor:default}
+.doms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.pick{all:unset;cursor:pointer;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px;display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:center}
+.pick:hover,.pick[aria-pressed=true]{border-color:var(--gold)}
+.pick svg{width:110px;height:110px}
+.pick b{font-family:Anton,sans-serif;font-size:28px;font-weight:400;display:block}
+.pick span{color:var(--mut)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin-top:18px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:18px}
+label{font-weight:600;display:grid;gap:6px}
+select,input[type=text],textarea{font:16px Figtree,sans-serif;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.full{grid-column:1/-1}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px;align-items:start}
+.mission{background:radial-gradient(120% 90% at 100% 0%,#3a2a08 0%,var(--card) 55%);border:2px solid var(--gold);border-radius:22px;padding:20px;position:relative}
+.mission .day{color:var(--org);font-weight:800}
+.mission .t{font-family:Anton,sans-serif;font-size:clamp(30px,4.5vw,42px);line-height:1.05;margin:6px 0 8px}
+.mission ul{margin:8px 0 14px;padding-left:20px}
+.demo{background:#0d1430;border-radius:14px;height:170px;margin:10px 0;position:relative;overflow:hidden}
+.demo svg{position:absolute;inset:0;width:100%;height:100%}
+.streak{display:flex;align-items:baseline;gap:10px;margin-top:18px}
+.streak .n{font-family:Anton,sans-serif;font-size:56px;color:var(--gold);line-height:1}
+.cal,.cal-l{max-width:420px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}
+.cal i{aspect-ratio:1;border-radius:7px;background:#1d2850;display:block}
+.cal i.on{background:var(--gold);box-shadow:0 0 10px #f6c03c66}
+.cal i.today{outline:2px solid var(--org)}
+.cal-l{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;font-size:13px;color:var(--mut);text-align:center;margin-top:12px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tab{all:unset;cursor:pointer;padding:9px 14px;border-radius:999px;border:2px solid var(--line);font-weight:800;font-size:15px}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
+.steps .k{font-family:Anton,sans-serif;font-size:24px;color:var(--bg);background:var(--gold);border-radius:12px;text-align:center;line-height:44px}
+.warn{border-left:4px solid var(--red);background:#2a1420;padding:10px 12px;border-radius:8px;margin-top:12px}
+.week{display:grid;gap:8px}
+.wrow{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:10px;border-radius:12px;background:#121a36}
+.wrow.now{outline:2px solid var(--org)}
+.wrow .d{font-weight:800;color:var(--gold)}
+.story{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px}
+.story div{background:#121a36;border-radius:14px;padding:14px}
+.story .j{font-family:Anton,sans-serif;font-size:22px;color:var(--red)}
+.chat{display:grid;gap:10px;max-height:420px;overflow:auto;padding-right:4px}
+.msg{padding:10px 12px;border-radius:12px;white-space:pre-wrap}
+.me{background:#24305c;justify-self:end;max-width:85%}
+.bot{background:#121a36;border:1px solid var(--line)}
+.row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.row input{flex:1 1 220px}
+.note{color:var(--mut);font-size:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chip{all:unset;cursor:pointer;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:6px 10px}
+.chip:hover{border-color:var(--gold)}
+footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+@keyframes run{0%{transform:translateX(0)}100%{transform:translateX(230px)}}
+@keyframes zig{0%,100%{transform:translate(0,0)}25%{transform:translate(60px,-22px)}50%{transform:translate(120px,0)}75%{transform:translate(180px,-22px)}}
+@keyframes wall{0%,100%{transform:translateX(0)}50%{transform:translateX(150px)}}
+@keyframes legs{0%,100%{transform:rotate(18deg)}50%{transform:rotate(-18deg)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+.an-run{animation:run 2.4s linear infinite}
+.an-zig{animation:zig 3s ease-in-out infinite}
+.an-wall{animation:wall 1.4s ease-in-out infinite}
+.leg{transform-box:fill-box;transform-origin:top center;animation:legs .4s ease-in-out infinite}
+.leg2{animation-delay:-.2s}
+.glow{animation:pulse 2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.an-run,.an-zig,.an-wall,.leg,.glow{animation:none}}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.doms,form{grid-template-columns:minmax(0,1fr)}.pick{grid-template-columns:80px minmax(0,1fr)}.pick svg{width:80px;height:80px}.wrow{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<header class="top band"><div class="wrap">
+  <div class="brand"><span class="logo">MINDSET 24</span><h1>Ton coach de poche</h1></div>
+  <p class="sub">Dis-moi ce que tu veux devenir. Je t'explique comment ça marche vraiment, je te donne ton plan, et chaque jour une mission. <span class="gold">Change ton mental. Change ta vie.</span></p>
+</div></header>
+
+<main>
+<section class="band" id="setup" aria-labelledby="h-setup"><div class="wrap">
+  <h2 id="h-setup">1. Ton rêve</h2>
+  <div class="doms">
+    <button class="pick" id="d-foot" aria-pressed="false" data-dom="foot">
+      <svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="52" fill="#121a36"/><g fill="#fff6d8" class="glow"><circle cx="48" cy="26" r="9"/><path d="M40 37h16l6 28h-8l-4-16-6 18 8 22h-9l-8-22 4-20z"/></g><circle cx="74" cy="84" r="9" fill="#f6c03c"/></svg>
+      <div><b>FOOTBALL</b><span>Devenir joueur : entraînements, détection, essais, mental.</span></div>
+    </button>
+    <button class="pick" id="d-biz" aria-pressed="false" data-dom="biz">
+      <svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="52" fill="#121a36"/><rect x="22" y="70" width="14" height="20" rx="3" fill="#2a3766"/><rect x="42" y="58" width="14" height="32" rx="3" fill="#2a3766"/><rect x="62" y="44" width="14" height="46" rx="3" fill="#ff8a16"/><path d="M20 62 44 44l14 8 30-26" stroke="#f6c03c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M80 24h10v10" stroke="#f6c03c" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+      <div><b>BUSINESS</b><span>Lancer ton activité : offre, premiers clients, prix, régularité.</span></div>
+    </button>
+  </div>
+
+  <form id="f" hidden>
+    <h2 class="full">2. Qui es-tu aujourd'hui ?</h2>
+    <label>Ton âge<select id="age"><option value="m16">Moins de 16 ans</option><option value="16" selected>16 – 20 ans</option><option value="21">21 – 30 ans</option><option value="30">Plus de 30 ans</option></select></label>
+    <label>Ton niveau<select id="lvl"><option value="0">Je commence</option><option value="1" selected>J'ai des bases</option><option value="2">Je suis déjà bon</option></select></label>
+    <label>Temps par jour<select id="time"><option value="20">20 minutes</option><option value="45" selected>45 minutes</option><option value="90">1 h 30</option></select></label>
+    <label id="l-mat">Ce que tu as<select id="mat"></select></label>
+    <label class="full">Ton objectif dans 3 mois<input type="text" id="goal" maxlength="160"></label>
+    <div class="full"><span class="note">Pas d'idée ? Touche un exemple :</span><div class="chips" id="goal-ex"></div></div>
+    <div class="full row"><button class="btn" type="submit">Voir mon plan</button><span class="note">Tes réponses restent sur ton téléphone (code de sauvegarde pour changer d'appareil).</span></div>
+  </form>
+</div></section>
+
+<section class="band" id="plan" hidden aria-labelledby="h-plan"><div class="wrap grid">
+  <div>
+    <div class="mission" id="mission"></div>
+    <div class="streak"><span class="n" id="streak">0</span><span><b>jours d'affilée</b><br><span class="note">Ne casse pas la chaîne.</span></span></div>
+    <div class="cal-l"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+    <div class="cal" id="cal" aria-label="Tes 28 derniers jours"></div>
+    <div class="row"><button class="btn ghost" id="reset" type="button">Changer mon rêve</button></div>
+    <details class="panel" style="margin-top:14px"><summary><b>Changer de téléphone ?</b> Garde ta progression</summary>
+      <p class="note">Ton code contient ton rêve, ton profil et tes jours tenus. Garde-le (note, message à toi-même) et colle-le sur ton nouveau téléphone.</p>
+      <div class="row"><button class="btn ghost" id="code-show" type="button">Afficher mon code</button><button class="btn ghost" id="code-copy" type="button" hidden>Copier</button></div>
+      <textarea id="code-out" rows="3" readonly hidden style="margin-top:8px"></textarea>
+      <label style="margin-top:10px">Récupérer avec un code<textarea id="code-in" rows="2"></textarea></label>
+      <div class="row"><button class="btn" id="code-load" type="button">Récupérer ma progression</button><span class="note" id="code-note"></span></div>
+    </details>
+  </div>
+  <div>
+    <h2 id="h-plan">Ton plan <span class="gold" id="dom-name"></span></h2>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-t="milieu" aria-selected="true">Comprendre le milieu</button>
+      <button class="tab" role="tab" data-t="semaine" aria-selected="false">Ma semaine</button>
+      <button class="tab" role="tab" data-t="histoires" aria-selected="false">Ils ont failli abandonner</button>
+      <button class="tab" role="tab" data-t="coach" aria-selected="false">Mon coach</button>
+    </div>
+    <div class="panel" id="panel"></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">Mindset 24 Coach — prototype. Conseils généraux de motivation et d'entraînement : ils ne remplacent ni un entraîneur diplômé, ni un médecin, ni un conseiller. Aucune promesse de contrat, de carrière ou de revenu. En cas de douleur, arrête-toi et parle à un adulte de confiance ou à un professionnel de santé.</div></footer>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const DAYS = ["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
+
+const DEMO = {
+  sprint:`<svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid meet"><rect y="132" width="320" height="38" fill="#14402b"/><g fill="#ff8a16"><path d="M30 132l8-16 8 16z"/><path d="M270 132l8-16 8 16z"/></g><g class="an-run"><g fill="#fff6d8" class="glow"><circle cx="40" cy="62" r="9"/><path d="M33 72h14l4 30h-22z"/><rect class="leg" x="33" y="100" width="6" height="30" rx="3"/><rect class="leg leg2" x="41" y="100" width="6" height="30" rx="3"/></g></g><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Sprint entre deux plots</text></svg>`,
+  dribble:`<svg viewBox="0 0 320 170"><rect y="132" width="320" height="38" fill="#14402b"/><g fill="#ff8a16">${[70,130,190,250].map(x=>`<path d="M${x} 132l7-14 7 14z"/>`).join("")}</g><g class="an-zig"><circle cx="40" cy="124" r="8" fill="#f6c03c"/></g><g fill="#fff6d8" class="glow"><circle cx="30" cy="70" r="9"/><path d="M23 80h14l4 26h-22z"/><rect class="leg" x="23" y="104" width="6" height="26" rx="3"/><rect class="leg leg2" x="31" y="104" width="6" height="26" rx="3"/></g><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Conduite de balle en slalom</text></svg>`,
+  mur:`<svg viewBox="0 0 320 170"><rect y="132" width="320" height="38" fill="#14402b"/><rect x="270" y="40" width="34" height="92" fill="#6b5a4a"/><g fill="#fff6d8" class="glow"><circle cx="70" cy="70" r="9"/><path d="M63 80h14l4 26h-22z"/><rect x="63" y="104" width="6" height="26" rx="3"/><rect class="leg" x="71" y="104" width="6" height="26" rx="3"/></g><g class="an-wall"><circle cx="100" cy="124" r="8" fill="#f6c03c"/></g><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Passes contre un mur</text></svg>`,
+  endu:`<svg viewBox="0 0 320 170"><ellipse cx="160" cy="110" rx="140" ry="44" fill="none" stroke="#2a3766" stroke-width="16"/><g class="an-run"><circle cx="40" cy="150" r="7" fill="#f6c03c"/></g><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Footing régulier, tu peux parler en courant</text></svg>`,
+  repos:`<svg viewBox="0 0 320 170"><circle cx="250" cy="50" r="22" fill="#f6c03c" class="glow"/><g fill="#fff6d8"><circle cx="110" cy="104" r="9"/><path d="M100 114h60v14h-60z"/></g><text x="150" y="160" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Récupérer fait partie de l'entraînement</text></svg>`,
+  biz:`<svg viewBox="0 0 320 170"><rect x="40" y="40" width="80" height="110" rx="14" fill="#24305c"/><rect x="50" y="54" width="60" height="70" rx="6" fill="#0b1020"/><g class="glow"><rect x="58" y="64" width="44" height="8" rx="4" fill="#f6c03c"/><rect x="58" y="80" width="30" height="8" rx="4" fill="#aab3cf"/></g><path d="M160 130 200 96l30 16 50-56" stroke="#f6c03c" stroke-width="6" fill="none" stroke-linecap="round"/><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Une petite action par jour</text></svg>`
+};
+
+const DATA = {
+  foot:{
+    name:"FOOTBALL", mat:[["ballon","Un ballon"],["plots","Ballon + plots ou bouteilles"],["mur","Ballon + un mur"],["terrain","Accès à un terrain"]],
+    milieu:{
+      steps:[["1","Le quartier et le club amateur","Tout commence là : jouer souvent, en vrai match, et se faire remarquer par un coach."],["2","La détection","Tournois, matchs de sélection, détections de clubs. Les recruteurs regardent la régularité, pas un seul beau geste."],["3","L'essai","Quelques jours pour montrer ton niveau. Un refus n'est pas une fin : beaucoup de grands joueurs ont été recalés plusieurs fois."],["4","Le centre de formation ou le premier contrat","Le travail commence vraiment : entraînement tous les jours, école, discipline."],["5","Durer","Prêts, petits clubs, retour au niveau supérieur. Les carrières montent rarement en ligne droite."]],
+      look:["Vitesse et réaction sur les 10 premiers mètres","Technique sous pression : contrôle orienté, passe des deux pieds","Intelligence de jeu : être au bon endroit, lever la tête","Mental : réagir après une erreur, écouter le coach","Régularité : le même niveau à chaque match"],
+      warn:"Méfie-toi des faux agents : un vrai club ou un vrai agent ne demande jamais d'argent pour un essai ou un « voyage en Europe ». Parles-en toujours à ta famille avant."
+    },
+    week:[["Technique","dribble",["Échauffement 10 min : footing léger + mobilité","Slalom entre 6 plots : 8 allers, pied droit puis pied gauche","Contrôle orienté : 30 fois de chaque côté"]],
+          ["Vitesse","sprint",["Échauffement 10 min","Sprints de 20 m : 6 à 8 fois, récupération 90 s en marchant","Départs arrêtés : 5 fois, réagis au signal d'un ami"]],
+          ["Repos actif","repos",["Marche 20 min ou étirements doux","Regarde un match : note 3 choses que fait un joueur à ton poste"]],
+          ["Passes","mur",["Échauffement 10 min","Passes contre un mur : 100 pied droit, 100 pied gauche","Contrôle + passe en une touche : 3 séries de 20"]],
+          ["Endurance","endu",["Footing 20 à 30 min à allure où tu peux parler","Gainage : 3 fois 30 s (planche), au sol, sans charge"]],
+          ["Jeu","dribble",["Match ou petit jeu avec des amis","Objectif du jour : 3 passes vers l'avant et parler à tes coéquipiers"]],
+          ["Repos","repos",["Repos complet, dors bien, bois de l'eau","Écris ton bilan : ce qui a progressé, ce que tu travailles la semaine prochaine"]]],
+    stories:[["Trop petit ?","N'Golo Kanté","Écarté par les grands centres, il a gravi toutes les divisions jusqu'au titre de champion du monde."],["Recalé aux essais ?","Antoine Semenyo","Recalé par plusieurs clubs, il a arrêté un an… puis il a remis les crampons."],["Pas assez athlétique ?","Harry Kane","Laissé partir à 8 ans, 4 prêts : il est devenu le meilleur buteur de l'histoire de son pays."],["Trop frêle ?","Riyad Mahrez","Jugé trop fragile, il a commencé en bas de l'échelle avant de briller au sommet."]]
+  },
+  biz:{
+    name:"BUSINESS", mat:[["tel","Un téléphone"],["budget","Un petit budget de départ"],["rien","Presque rien pour l'instant"]],
+    milieu:{
+      steps:[["1","Une offre claire","Que vends-tu, à qui, et quel problème tu résous ? En une phrase."],["2","Tester petit","Vends à 5 ou 10 personnes avant d'acheter du stock ou du matériel."],["3","Les premiers clients","Ils viennent par le bouche-à-oreille et la confiance : service rapide, qualité constante."],["4","Réinvestir","Remets une partie de ce que tu gagnes dans l'activité. Note tout : ventes, dépenses."],["5","Structurer","Quand ça marche : organisation, aide, statut officiel."]],
+      look:["La confiance : tenir ses promesses et ses délais","Un prix juste : couvrir ses coûts + une marge","La qualité, la même à chaque fois","Le service : répondre vite, être poli, réparer une erreur","La différence : pourquoi toi plutôt qu'un autre ?"],
+      warn:"Fuis l'« argent facile » : systèmes où il faut recruter des gens, placements qui promettent de doubler ton argent, crypto miracle. Une vraie activité se construit client par client."
+    },
+    week:[["Ton offre","biz",["Écris en une phrase : je vends ___ à ___ pour ___","Montre-la à 2 personnes et demande ce qu'elles comprennent"]],
+          ["Écouter","biz",["Parle à 5 clients possibles","Pose 3 questions : quel est ton problème ? comment tu fais aujourd'hui ? combien tu paierais ?"]],
+          ["Les chiffres","biz",["Calcule ton coût pour 1 produit ou 1 service","Fixe ton prix : coût + marge, compare avec 3 concurrents"]],
+          ["Tester","biz",["Fais une première vente, même petite","Note la réaction du client"]],
+          ["Se montrer","biz",["Publie ton offre sur ton statut ou dans un groupe","Une photo claire + le prix + comment te contacter"]],
+          ["Améliorer","biz",["Demande un avis à tes clients","Change une seule chose grâce à leurs réponses"]],
+          ["Bilan","repos",["Compte : ventes, dépenses, ce qui reste","Choisis l'objectif de la semaine prochaine"]]],
+    stories:[["Trop vieux pour recommencer ?","Colonel Sanders","À 65 ans, il a tout perdu… et il est reparti de zéro avec sa recette."],["Viré de ta propre entreprise ?","Steve Jobs","Mis à la porte à 30 ans, il est revenu et a changé le monde."],["On t'a claqué la porte au nez ?","Sara Blakely","Des refus en série, puis une entreprise connue partout."],["Ton premier projet a échoué ?","Walt Disney","Faillite à ses débuts, puis l'un des plus grands studios de l'histoire."]]
+  }
+};
+
+const EX = {
+  foot:["Être titulaire dans mon équipe","Réussir une détection dans un club de Conakry","Rendre mon pied gauche aussi fort que le droit","Courir 30 minutes sans m'arrêter","Marquer 10 buts en championnat de quartier"],
+  biz:["Avoir mes 10 premiers clients","Vendre 50 jus de bissap par semaine","Lancer ma petite boutique de vêtements sur WhatsApp","Gagner ma première commande de couture","Ouvrir mon salon de coiffure à la maison"]
+};
+let S = {dom:null, prof:null, done:{}, ai:null};
+try { S = Object.assign(S, JSON.parse(localStorage.getItem("m24coach") || "{}")); } catch(e) {}
+const save = () => { try { localStorage.setItem("m24coach", JSON.stringify(S)); } catch(e) {} };
+const dkey = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+const todayIdx = () => (new Date().getDay() + 6) % 7;
+
+function pickDom(dom){
+  S.dom = dom;
+  document.querySelectorAll(".pick").forEach(b => b.setAttribute("aria-pressed", b.dataset.dom === dom));
+  $("#mat").innerHTML = DATA[dom].mat.map(([v,l]) => `<option value="${v}">${esc(l)}</option>`).join("");
+  const ex = EX[dom]; $("#goal").placeholder = "Ex. : " + ex[Math.floor(Math.random()*ex.length)];
+  $("#goal-ex").innerHTML = ex.map(x => `<button class="chip" type="button">${esc(x)}</button>`).join("");
+  $("#goal-ex").querySelectorAll(".chip").forEach(c => c.onclick = () => { $("#goal").value = c.textContent; });
+  $("#f").hidden = false; $("#goal").focus();
+}
+document.querySelectorAll(".pick").forEach(b => b.onclick = () => pickDom(b.dataset.dom));
+
+$("#f").addEventListener("submit", e => {
+  e.preventDefault();
+  S.prof = {age:$("#age").value, lvl:+$("#lvl").value, time:+$("#time").value, mat:$("#mat").value, goal:$("#goal").value.trim()};
+  S.ai = null; save(); showPlan();
+});
+$("#reset").onclick = () => { $("#plan").hidden = true; $("#setup").hidden = false; window.scrollTo(0,0); };
+
+function week(){
+  if (S.ai && S.ai.dom === S.dom && Array.isArray(S.ai.semaine) && S.ai.semaine.length === 7)
+    return S.ai.semaine.map((j,i) => [String(j.titre||DATA[S.dom].week[i][0]), DATA[S.dom].week[i][1], (Array.isArray(j.actions)?j.actions:[]).map(String).slice(0,4)]);
+  const p = S.prof || {}, base = DATA[S.dom].week;
+  return base.map(([t,demo,acts]) => {
+    let a = acts.slice();
+    if (S.dom === "foot") {
+      if (p.lvl === 0) a = a.map(x => x.replace("8 allers","5 allers").replace("6 à 8 fois","4 à 5 fois").replace("100 pied","50 pied"));
+      if (p.lvl === 2) a = a.map(x => x.replace("8 allers","12 allers").replace("6 à 8 fois","8 à 10 fois"));
+      if (p.time === 20) a = a.slice(0,2);
+      if (p.mat === "ballon") a = a.map(x => x.replace("plots","bouteilles ou cailloux"));
+      if (p.age === "m16") a = a.map(x => x.replace("(planche), au sol, sans charge","(planche) au sol — pas de musculation avec des poids à ton âge"));
+    } else if (p.time === 20) a = a.slice(0,1);
+    return [t,demo,a];
+  });
+}
+
+function missionHTML(){
+  const i = todayIdx(), [t,demo,acts] = week()[i], done = !!S.done[dkey(new Date())];
+  return `<div class="day">${DAYS[i]} · mission du jour</div><div class="t">${esc(t)}</div>
+    <div class="demo">${DEMO[demo] || DEMO.biz}</div>
+    <ul>${acts.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>
+    <button class="btn" id="donebtn" type="button" ${done?"disabled":""}>${done?"Mission accomplie ✔":"J'ai fait ma mission"}</button>`;
+}
+
+function streak(){
+  let n = 0, d = new Date();
+  if (!S.done[dkey(d)]) d.setDate(d.getDate()-1);
+  while (S.done[dkey(d)]) { n++; d.setDate(d.getDate()-1); }
+  return n;
+}
+
+function drawCal(){
+  const now = new Date(), start = new Date(now); start.setDate(now.getDate() - todayIdx() - 21);
+  let h = "";
+  for (let k = 0; k < 28; k++) { const d = new Date(start); d.setDate(start.getDate()+k);
+    const key = dkey(d); h += `<i class="${S.done[key]?"on":""} ${key===dkey(now)?"today":""}" title="${key}"></i>`; }
+  $("#cal").innerHTML = h; $("#streak").textContent = streak();
+}
+
+function drawMission(){
+  $("#mission").innerHTML = missionHTML();
+  const b = $("#donebtn");
+  if (b) b.onclick = () => { S.done[dkey(new Date())] = 1; save(); drawMission(); drawCal(); };
+}
+
+let tab = "milieu";
+function drawPanel(){
+  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.t === tab));
+  const D = DATA[S.dom], P = $("#panel");
+  if (tab === "milieu") {
+    P.innerHTML = `<h3>Comment ça marche vraiment</h3><ol class="steps">${D.milieu.steps.map(([k,t,x])=>`<li><span class="k">${k}</span><div><b>${esc(t)}</b><br>${esc(x)}</div></li>`).join("")}</ol>
+      <h3 style="margin-top:18px">Ce qui fait la différence</h3><ul>${D.milieu.look.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+      <div class="warn"><b>Attention.</b> ${esc(D.milieu.warn)}</div>`;
+  } else if (tab === "semaine") {
+    const i = todayIdx(), w = week();
+    P.innerHTML = `<h3>${S.ai && S.ai.dom === S.dom ? "Ta semaine personnalisée" : "Ta semaine type"}</h3>
+      <p class="note">${S.dom==="foot"?"Toujours 10 minutes d'échauffement. Douleur = tu t'arrêtes.":"Une petite action par jour vaut mieux qu'un grand plan jamais commencé."}</p>
+      <div class="week">${w.map(([t,,a],k)=>`<div class="wrow ${k===i?"now":""}"><span class="d">${DAYS[k]}</span><div><b>${esc(t)}</b><br>${a.map(esc).join(" · ")}</div></div>`).join("")}</div>
+      <div class="row" id="ai-row" hidden><button class="btn" id="ai-btn" type="button">Personnaliser avec le coach IA</button><span class="note" id="ai-note"></span></div>
+      ${S.ai && S.ai.dom === S.dom && Array.isArray(S.ai.conseils) ? `<h3 style="margin-top:16px">Les conseils de ton coach</h3><ul>${S.ai.conseils.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>` : ""}`;
+    wireAI();
+  } else if (tab === "histoires") {
+    P.innerHTML = `<h3>Ils étaient là où tu es</h3><div class="story">${D.stories.map(([j,n,x])=>`<div><div class="j">${esc(j)}</div><b>${esc(n)}</b><br><span class="note">${esc(x)}</span></div>`).join("")}</div>
+      <p class="note" style="margin-top:12px">Retrouve leurs histoires complètes dans la série « Ils ont failli abandonner » sur Mindset 24.</p>`;
+  } else {
+    P.innerHTML = `<h3>Pose ta question au coach</h3><div class="chat" id="chat"></div>
+      <div class="chips" id="chips">${(S.dom==="foot"?["J'ai raté mon essai, je fais quoi ?","Comment devenir plus rapide ?","Je stresse avant les matchs"]:["Comment trouver mes premiers clients ?","Comment fixer mon prix ?","Je n'ai pas d'argent pour commencer"]).map(q=>`<button class="chip" type="button">${esc(q)}</button>`).join("")}</div>
+      <form id="cf" style="display:flex;padding:0;border:0;background:none;margin-top:10px;gap:8px;flex-wrap:wrap"><input type="text" id="q" maxlength="400" placeholder="Écris ta question…" style="flex:1 1 220px"><button class="btn" type="submit" id="send">Envoyer</button></form>
+      <p class="note" id="cnote"></p>`;
+    wireChat();
+  }
+}
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.dataset.t; drawPanel(); });
+
+function showPlan(){
+  if (!S.dom || !S.prof) return;
+  $("#setup").hidden = true; $("#plan").hidden = false;
+  $("#dom-name").textContent = DATA[S.dom].name;
+  drawMission(); drawCal(); drawPanel(); window.scrollTo(0,0);
+}
+
+// ---------- coach IA (Claude) ----------
+let sample = null;
+const ready = (window.claude && window.claude.use) ? window.claude.use("sample").then(s => { sample = s; if (tab==="semaine"||tab==="coach") drawPanel(); }).catch(()=>{}) : null;
+const ERR = {not_granted:"Le coach IA n'est pas autorisé sur cette page.",rate_limited:"Trop de questions d'un coup : réessaie dans un moment.",refused:"Je ne peux pas répondre à ça. Pose une autre question.",session_expired:"Reconnecte-toi pour utiliser le coach.",sampling_disabled:"Le coach IA n'est pas disponible sur ce compte."};
+const errMsg = e => ERR[e && e.code] || "Le coach n'a pas pu répondre. Réessaie.";
+
+function profileText(){
+  const p = S.prof, ages = {m16:"moins de 16 ans","16":"16-20 ans","21":"21-30 ans","30":"plus de 30 ans"};
+  const mat = (DATA[S.dom].mat.find(m=>m[0]===p.mat)||["",""])[1];
+  return `Domaine : ${DATA[S.dom].name}. Âge : ${ages[p.age]}. Niveau : ${["débutant","intermédiaire","avancé"][p.lvl]}. Temps par jour : ${p.time} min. Matériel/ressources : ${mat}. Objectif à 3 mois : ${p.goal || "non précisé"}.`;
+}
+const RULES = `Tu es le coach de « Mindset 24 », une chaîne de motivation suivie par des jeunes d'Afrique francophone (Guinée surtout). Réponds en français simple, direct, chaleureux et motivant, avec des actions concrètes adaptées à peu de moyens. Règles strictes : aucun conseil médical ni régime ni complément ; entraînement progressif avec échauffement, et arrêt en cas de douleur ; pas de musculation avec charges pour les moins de 16 ans ; jamais de promesse de contrat, de carrière ou de revenu ; aucune promesse d'argent facile, crypto, paris ou système de recrutement ; rappelle de se méfier des faux agents qui demandent de l'argent ; pour un mineur, encourage à en parler à ses parents ou à son coach. Si la question sort de ces limites, redirige gentiment.`;
+
+function wireAI(){
+  const row = $("#ai-row"); if (!row || !sample) return;
+  row.hidden = false;
+  $("#ai-btn").onclick = async () => {
+    const b = $("#ai-btn"); b.disabled = true; $("#ai-note").textContent = "Le coach prépare ta semaine… (30 s à 1 min)";
+    try {
+      const r = await sample.json(`${RULES}\n\nProfil : ${profileText()}\n\nCrée la semaine d'entraînement/d'actions de cette personne, du lundi au dimanche, adaptée à son profil et à son objectif. Réponds UNIQUEMENT avec un objet JSON : {"semaine":[{"titre":"2-3 mots","actions":["action courte et concrète", "..."]} x7 exactement], "conseils":["3 à 5 conseils courts"]}. 2 à 4 actions par jour, chacune moins de 110 caractères, avec les quantités (répétitions, minutes, nombre de personnes à contacter…).`, {cache:false});
+      if (!r || !Array.isArray(r.semaine) || r.semaine.length !== 7) throw {code:"invalid_json"};
+      S.ai = {dom:S.dom, semaine:r.semaine, conseils:Array.isArray(r.conseils)?r.conseils.map(String).slice(0,5):[]}; save();
+      drawMission(); drawPanel();
+    } catch(e) { $("#ai-note").textContent = errMsg(e); b.disabled = false; }
+  };
+}
+
+const norm = t => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const LIB = {
+  foot:[
+    [["douleur","mal ","blesse","blessure","entorse","genou","cheville"],p=>"Ta santé passe avant tout. Si tu as mal, arrête l'entraînement tout de suite et ne force pas. Parles-en à un adulte de confiance et fais-toi examiner par un professionnel de santé. Je ne peux pas te donner de conseil médical. Quand tu auras le feu vert, on reprendra doucement : un champion sait aussi se reposer."],
+    [["essai","rate","recale","refus","pas pris","pas retenu"],p=>"Un essai raté, ce n'est pas la fin : c'est une information. Semenyo a été recalé par plusieurs clubs, Kane a été laissé partir à 8 ans.\n1. Demande au coach ce qui t'a manqué (vitesse ? placement ? pied faible ?).\n2. Fais-en ton objectif des 4 prochaines semaines dans « Ma semaine ».\n3. Continue à jouer des matchs chaque semaine pour te faire voir.\n4. Repasse une détection dès que tu peux.\nEt garde la tête haute : on recrute aussi des joueurs qui savent se relever."],
+    [["vite","rapide","vitesse","sprint","explosi"],p=>`La vitesse se travaille, même sans matériel.\n• 2 fois par semaine : ${p.lvl===0?"5":"8"} sprints de 20 m, récupération 90 s en marchant. Toujours 10 minutes d'échauffement avant.\n• Départs : allongé ou assis, tu te lèves et tu sprintes 10 m au signal d'un ami (5 fois).\n• Montées de genoux et petites foulées : 2 fois 20 m.\nLa qualité compte plus que la quantité : chaque sprint à fond, puis bien récupérer. Et dors bien : la vitesse se construit aussi au repos.`],
+    [["stress","peur","trac","confiance","pression","nerveux"],p=>"Le stress avant un match, tous les grands le connaissent. Il montre que c'est important pour toi.\n• Prépare-toi : sac prêt la veille, échauffement complet.\n• Respire : 4 secondes pour inspirer, 4 pour expirer, 5 fois.\n• Fixe-toi une petite mission : « ma première passe sera simple et réussie ». Ensuite, la confiance vient.\n• Après une erreur, dis-toi « suivant ! » et joue l'action d'après.\nLa confiance ne tombe pas du ciel : elle vient de tes entraînements. Coche ta mission chaque jour."],
+    [["gauche","pied faible","mauvais pied","droit"],p=>`Le pied faible, c'est ce qui fait la différence aux détections.\n• Chaque jour : ${p.time===20?"50":"100"} passes contre un mur avec ton pied faible.\n• Conduite de balle uniquement avec ce pied : 5 allers-retours.\n• En petit match, oblige-toi à faire tes passes avec lui.\nEn 6 à 8 semaines, la progression se voit. La régularité bat le talent.`],
+    [["endurance","souffle","fatigue","cardio","courir"],p=>"Pour tenir tout le match :\n• 2 footings par semaine de 20 à 30 minutes, à une allure où tu peux parler.\n• 1 fois par semaine : 6 fois (1 min rapide + 1 min en marchant).\n• Bois de l'eau, dors 8 à 9 heures.\nAugmente petit à petit : 5 minutes de plus par semaine, pas plus."],
+    [["dribble","technique","controle","jongl","passe"],p=>"Technique : la répétition fait le joueur.\n• Slalom entre 6 plots ou bouteilles : pied droit, pied gauche, puis les deux.\n• Contrôle orienté contre un mur : la balle revient, tu la contrôles vers le côté puis tu repasses.\n• Jonglages : bats ton record chaque semaine.\n20 minutes par jour suffisent si tu es concentré."],
+    [["club","detection","recruteur","agent","europe","contrat","pro"],p=>"Pour te faire repérer :\n• Joue des vrais matchs chaque semaine, dans un club ou un championnat organisé.\n• Renseigne-toi sur les détections des clubs et académies de ta ville.\n• Sois régulier : un recruteur revient voir un joueur plusieurs fois.\n⚠️ Un vrai club ou un vrai agent ne te demande JAMAIS d'argent pour un essai ou un voyage. Si quelqu'un te le demande, c'est une arnaque : parles-en à ta famille."],
+  ],
+  biz:[
+    [["arnaque","crypto","pari","rapide","facile","doubler","recruter des gens"],p=>"Méfie-toi de tout ce qui promet de l'argent rapide : placements qui « doublent » ton argent, crypto miracle, paris, systèmes où il faut recruter des gens. Ce sont souvent des arnaques. Une vraie activité se construit client par client : tu vends quelque chose d'utile, tu le fais bien, tu recommences."],
+    [["client","vendre","vente","acheteur"],p=>"Tes premiers clients sont souvent près de toi.\n1. Fais la liste de 20 personnes de ton entourage qui pourraient avoir besoin de ton produit.\n2. Présente ton offre en une phrase, avec une photo et un prix.\n3. Propose un premier essai ou une petite quantité.\n4. Demande à chaque client satisfait de te recommander à 2 personnes.\nObjectif de la semaine : parler à 5 personnes par jour."],
+    [["prix","tarif","marge","cher","combien vendre"],p=>"Pour fixer ton prix :\n1. Calcule ton coût pour UN produit : matières, transport, emballage, ton temps.\n2. Ajoute ta marge (souvent 30 à 50 % au départ, selon ton activité).\n3. Compare avec 3 concurrents : tu peux être un peu plus cher si ton service est meilleur.\n4. Teste ce prix sur tes 10 premiers clients, puis ajuste.\nNe vends jamais à perte pour « faire du volume »."],
+    [["argent","capital","budget","rien","financ","pret","commencer sans"],p=>"Tu peux commencer avec très peu.\n• Commence par un SERVICE (ce que tu sais faire) ou par de petites quantités.\n• Fais-toi payer avant d'acheter : une commande, puis l'achat.\n• Réinvestis une partie de chaque vente.\n• Évite les dettes au début.\nTon premier capital, c'est ton temps, tes compétences et la confiance de tes clients."],
+    [["peur","echec","confiance","honte","ose"],p=>"La peur de rater, tout le monde l'a. Sanders a recommencé à 65 ans, Jobs a été viré de sa propre entreprise.\n• Commence petit : une petite vente aujourd'hui vaut mieux qu'un grand projet demain.\n• Chaque « non » t'apprend quelque chose : demande pourquoi.\n• Coche ta mission chaque jour, la confiance vient de l'action."],
+    [["whatsapp","statut","facebook","instagram","tiktok","reseau","pub","montrer"],p=>"Pour te montrer en ligne :\n• Une belle photo nette de ton produit, à la lumière du jour.\n• Le prix, comment commander et le délai de livraison.\n• Publie régulièrement : 3 à 5 fois par semaine sur ton statut.\n• Montre les avis de vrais clients (avec leur accord)."],
+    [["concurren","copier","different"],p=>"Face à la concurrence, ne cherche pas à être le moins cher. Cherche à être différent : plus rapide, plus propre, plus aimable, livré à domicile, un emballage soigné. Demande à 5 clients ce qui les énerve chez les autres vendeurs, puis fais l'inverse."],
+    [["temps","organis","ecole","travail","fatigue"],p=>`Avec ${p.time} minutes par jour, tu peux avancer :\n• Choisis UNE action par jour (c'est ta mission du jour).\n• Note tes ventes et tes dépenses chaque soir (5 minutes).\n• Fais ton bilan le dimanche.\nLa régularité bat l'intensité.`],
+  ]
+};
+function localCoach(q){
+  const t = norm(" " + q + " "), p = S.prof || {};
+  for (const [keys,fn] of LIB[S.dom]) if (keys.some(k => t.includes(k))) return fn(p);
+  return S.dom === "foot"
+    ? `Voici ce que je te conseille cette semaine${p.goal?` pour ton objectif « ${p.goal} »`:""} :\n• Fais ta mission du jour, sans en sauter.\n• Travaille ton point faible 3 fois dans la semaine.\n• Joue au moins un vrai match.\n• Note chaque dimanche ce qui a progressé.\nTu peux aussi me poser une question précise : vitesse, pied faible, stress, essai raté, détection, endurance…`
+    : `Voici ce que je te conseille cette semaine${p.goal?` pour ton objectif « ${p.goal} »`:""} :\n• Fais ta mission du jour, sans en sauter.\n• Parle à 5 clients possibles.\n• Note toutes tes ventes et dépenses.\n• Fais ton bilan dimanche.\nTu peux aussi me poser une question précise : premiers clients, prix, petit budget, peur de se lancer, WhatsApp, concurrence…`;
+}
+let turns = [];
+function wireChat(){
+  const chat = $("#chat"), note = $("#cnote");
+  const add = (cls, txt) => { const d = document.createElement("div"); d.className = "msg " + cls; d.textContent = txt; chat.appendChild(d); chat.scrollTop = chat.scrollHeight; return d; };
+  turns.forEach(t => add(t.role === "user" ? "me" : "bot", t.content));
+  if (!turns.length) add("bot", S.dom === "foot" ? "Salut champion. Dis-moi ce qui te bloque, ou choisis une question ci-dessous." : "Salut entrepreneur. Dis-moi où tu en es, ou choisis une question ci-dessous.");
+  const ask = async q => {
+    if (!q.trim()) return;
+    $("#send").disabled = true; add("me", q); turns.push({role:"user", content:q});
+    const bub = add("bot", "Le coach réfléchit…");
+    if (!sample) { await new Promise(r => setTimeout(r, 500)); const a = localCoach(q); bub.textContent = a; turns.push({role:"assistant", content:a}); chat.scrollTop = chat.scrollHeight; $("#send").disabled = false; return; }
+    try {
+      const {text} = await sample([{role:"user", content:`${RULES}\n\nProfil de la personne : ${profileText()}\nRéponds en moins de 180 mots.`}, ...turns.slice(-8)], {cache:false, onText:({text}) => { bub.textContent = text; chat.scrollTop = chat.scrollHeight; }});
+      bub.textContent = text; turns.push({role:"assistant", content:text});
+    } catch(e) { const a = (e && e.text) || localCoach(q); bub.textContent = a; turns.push({role:"assistant", content:a}); }
+    $("#send").disabled = false;
+  };
+  $("#cf").addEventListener("submit", e => { e.preventDefault(); const q = $("#q").value; $("#q").value = ""; ask(q); });
+  document.querySelectorAll(".chip").forEach(c => c.onclick = () => ask(c.textContent));
+}
+
+$("#code-show").onclick = () => {
+  try { const c = "M24-" + btoa(unescape(encodeURIComponent(JSON.stringify({dom:S.dom, prof:S.prof, done:S.done}))));
+    $("#code-out").value = c; $("#code-out").hidden = false; $("#code-copy").hidden = false; $("#code-out").select(); } catch(e) {}
+};
+$("#code-copy").onclick = async () => { try { await navigator.clipboard.writeText($("#code-out").value); $("#code-note").textContent = "Code copié."; } catch(e) { $("#code-note").textContent = "Sélectionne le code et copie-le à la main."; } };
+$("#code-load").onclick = () => {
+  try { const v = $("#code-in").value.trim().replace(/^M24-/, "");
+    const o = JSON.parse(decodeURIComponent(escape(atob(v))));
+    if (!DATA[o.dom] || !o.prof || typeof o.done !== "object") throw 0;
+    S.dom = o.dom; S.prof = o.prof; S.done = Object.assign({}, S.done, o.done); S.ai = null; save();
+    $("#code-note").textContent = "Progression récupérée !"; $("#code-in").value = ""; pickDom(S.dom); showPlan();
+  } catch(e) { $("#code-note").textContent = "Ce code n'est pas valide. Vérifie qu'il est complet."; }
+};
+if (S.dom && S.prof) { pickDom(S.dom); showPlan(); }
+}
+</script>
