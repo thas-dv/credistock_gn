@@ -54,6 +54,46 @@ select,input[type=text],textarea{font:16px Figtree,sans-serif;background:var(--b
 .seebtn{all:unset;cursor:pointer;font-weight:800;color:var(--gold);font-size:14px;margin-top:4px;display:inline-block}
 .seebtn:focus-visible{outline:3px solid var(--org)}
 .msg svg{display:block;width:100%;max-width:340px;margin-top:8px;border-radius:10px;background:#0d1430}
+h4{font:800 17px Figtree,sans-serif;margin:4px 0 6px}
+.how{margin:0 12px 10px;font-size:15px}.how summary{cursor:pointer;color:var(--gold);font-weight:800}.how ol{margin:6px 0;padding-left:20px}
+.err{color:#ffb3ad;font-size:14px;margin:6px 0 0}
+.why{margin:0;padding:0 12px 10px;font-size:14px;color:var(--mut)}
+.chaps{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chap{all:unset;cursor:pointer;font-size:14px;font-weight:600;border:2px solid var(--line);border-radius:12px;padding:6px 10px}
+.chap b{color:var(--gold);font-family:Anton,sans-serif;font-weight:400;margin-right:4px}
+.chap[aria-pressed=true]{border-color:var(--gold);background:#2b2208}
+.chap:focus-visible{outline:3px solid var(--org)}
+.ctitle{font-size:26px;margin:4px 0 12px}
+.sec{border-top:1px solid var(--line);padding:14px 0;display:grid;gap:12px}
+.sec ul{margin:6px 0;padding-left:20px}
+.withfig{grid-template-columns:minmax(0,220px) minmax(0,1fr);align-items:start}
+.secfig svg{display:block;width:100%;height:auto;aspect-ratio:320/170;background:#0d1430;border-radius:12px}
+.exbox{background:#2b2208;border-left:4px solid var(--gold);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:15px}
+.exbox b{color:var(--gold);margin-right:6px}
+.todo{background:#121a36;border-radius:12px;padding:10px 12px;margin-top:8px;display:grid;gap:6px}
+.ck{font-weight:600;display:flex;gap:8px;align-items:center}.ck input{width:20px;height:20px;accent-color:var(--gold)}
+.exos{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:12px;margin-top:10px}
+.exo{background:#121a36;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.exo svg{display:block;width:100%;height:auto;aspect-ratio:320/170;background:#0d1430}
+.exo-b{padding:10px 12px}.exo-b ol{margin:4px 0 8px;padding-left:20px;font-size:15px}
+.tag{font-size:13px;color:var(--org);font-weight:800}
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;font-size:13px}
+.lv span{background:#0d1430;border-radius:8px;padding:5px 6px}.lv b{display:block;color:var(--mut);font-weight:600}
+.lv .me{outline:2px solid var(--gold)}.lv .me b{color:var(--gold)}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tests{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:10px}
+.test{background:#121a36;border-radius:12px;padding:10px 12px;display:grid;gap:4px}
+input[type=number]{font:16px Figtree,sans-serif;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13em),1fr));gap:10px 14px;margin:12px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11em),1fr));gap:10px}
+.kpis div{background:#121a36;border-radius:12px;padding:10px 12px}.kpis span{display:block;color:var(--mut);font-size:14px}
+.kpis b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(24px,3vw,32px);color:var(--gold);white-space:nowrap}.kpis b.bad{color:var(--red)}
+.kpis small{display:block;color:var(--mut);font-size:13px}
+.bar{position:relative;height:18px;background:#121a36;border-radius:9px;margin:28px 0 10px}
+.fill{height:100%;background:var(--gold);border-radius:9px}
+.mark{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--red)}.mark span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:13px;color:#ffb3ad;white-space:nowrap}
+.coachsays{background:#121a36;border-left:4px solid var(--org);border-radius:8px;padding:10px 12px}
+@media(max-width:600px){.withfig{grid-template-columns:minmax(0,1fr)}}
 .cal,.cal-l{max-width:420px}
 .testbar{background:#2b1a05;border:2px dashed var(--org);border-radius:14px;padding:10px 12px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .testbar b{color:var(--org)}
@@ -165,8 +205,10 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   <div>
     <h2 id="h-plan">Ton plan <span class="gold" id="dom-name"></span></h2>
     <div class="tabs" role="tablist">
-      <button class="tab" role="tab" data-t="milieu" aria-selected="true">Comprendre le milieu</button>
-      <button class="tab" role="tab" data-t="semaine" aria-selected="false">Ma semaine</button>
+      <button class="tab" role="tab" data-t="semaine" aria-selected="true">Ma semaine</button>
+      <button class="tab" role="tab" data-t="livre" aria-selected="false">Le livre</button>
+      <button class="tab" role="tab" data-t="outils" aria-selected="false" id="tab-outils">Exercices &amp; tests</button>
+      <button class="tab" role="tab" data-t="milieu" aria-selected="false">Comprendre le milieu</button>
       <button class="tab" role="tab" data-t="histoires" aria-selected="false">Ils ont failli abandonner</button>
       <button class="tab" role="tab" data-t="coach" aria-selected="false">Mon coach</button>
     </div>
@@ -210,7 +252,7 @@ const ground = (c = "#14402b") => `<rect y="140" width="320" height="30" fill="$
 const cone = x => `<path d="M${x - 7} 140l7-15 7 15z" fill="${ORG}"/>`;
 const abs = (mv, x, y) => mv.split(";").map(q => { const [a, b] = q.trim().split(/\s+/).map(Number); return `${x + a} ${y + (b || 0)}`; }).join(";");
 const ball = (x, y, mv, dur) => `<g transform="translate(${x} ${y})">${mv ? `<animateTransform attributeName="transform" type="translate" values="${abs(mv, x, y)}" dur="${dur}s" repeatCount="indefinite"/>` : ""}<circle r="7" fill="${GOLDC}"/></g>`;
-const cap = t => `<text x="160" y="22" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree,sans-serif">${t}</text>`;
+const cap = t => `<text x="160" y="22" fill="#aab3cf" font-size="${t.length > 40 ? 11 : t.length > 32 ? 12.5 : 14}" text-anchor="middle" font-family="Figtree,sans-serif">${t}</text>`;
 const big = (t, x, y, c = GOLDC, sz = 22) => `<text x="${x}" y="${y}" fill="${c}" font-size="${sz}" text-anchor="middle" font-family="Anton,Impact,sans-serif">${t}</text>`;
 const pop = (vals, dur) => `<animate attributeName="opacity" values="${vals}" dur="${dur}s" repeatCount="indefinite"/>`;
 
@@ -299,11 +341,207 @@ function animFor(text, dom){
   return null;
 }
 const svgOf = k => `<svg viewBox="0 0 320 170" role="img" aria-label="Démonstration animée">${ANIM[k]()}</svg>`;
+// ---- nouvelles animations (livre complet) ----
+Object.assign(ANIM, {
+  squat: () => cap("Squat : fesses en arrière, dos droit, talons au sol") + ground() +
+    FIG({x: 160, y: 104, d: 2, lean: "0;28;0", lt: "0;-80;0", lk: "0;100;0", rt: "0;-80;0", rk: "0;100;0", la: "-90", ra: "-90", bob: "0 0;0 15;0 0"}),
+  fente: () => cap("Fente avant : genou arrière vers le sol, buste droit") + ground() +
+    FIG({x: 160, y: 104, d: 2, rt: "-10;-70;-10", rk: "0;75;0", lt: "10;45;10", lk: "0;85;0", la: "10", ra: "-10", bob: "0 0;0 14;0 0"}),
+  pompe: () => cap("Pompes : corps gainé, descends la poitrine") + ground() +
+    `<g stroke="${CREAM}" stroke-linecap="round"><line x1="236" y1="136" x2="112" y2="104" stroke-width="11"><animate attributeName="y2" values="104;122;104" dur="1.6s" repeatCount="indefinite"/></line>` +
+    `<line x1="112" y1="104" x2="114" y2="139" stroke-width="8"><animate attributeName="y1" values="104;122;104" dur="1.6s" repeatCount="indefinite"/></line></g>` +
+    `<circle cx="98" cy="98" r="9" fill="${CREAM}"><animate attributeName="cy" values="98;116;98" dur="1.6s" repeatCount="indefinite"/></circle>`,
+  chaise: () => cap("Chaise contre le mur : cuisses à l'horizontale") + ground() + `<rect x="96" y="30" width="18" height="110" fill="#6b5a4a"/>` +
+    FIG({x: 128, y: 104, lt: "-90", lk: "90", rt: "-90", rk: "90", la: "-80", ra: "-80"}) +
+    big("40 s", 250, 70, GOLDC, 32) + `<circle cx="250" cy="58" r="30" fill="none" stroke="${GOLDC}" stroke-width="4" stroke-dasharray="188" stroke-dashoffset="188"><animate attributeName="stroke-dashoffset" values="188;0" dur="4s" repeatCount="indefinite"/></circle>`,
+  saut: () => cap("Sauts pieds joints : rebondis sur la pointe des pieds") + ground() +
+    FIG({x: 160, y: 104, d: .55, lt: "4;-8;4", lk: "20;0;20", rt: "4;-8;4", rk: "20;0;20", la: "30;-30;30", ra: "30;-30;30", bob: "0 0;0 -24;0 0"}),
+  talons: () => cap("Talons-fesses sur place, rythme rapide") + ground() +
+    FIG({x: 160, y: 104, d: .4, lt: "8;12;8", lk: "150;0;150", rt: "12;8;12", rk: "0;150;0", la: "30;-30;30", le: "-80", ra: "-30;30;-30", re: "-80", bob: "0 0;0 -3;0 0"}),
+  echelle: () => cap("Pas rapides entre les repères : un appui dans chaque case") + ground() +
+    [70, 100, 130, 160, 190, 220, 250].map(x => `<rect x="${x}" y="139" width="4" height="10" fill="${ORG}"/>`).join("") +
+    FIG({x: 0, y: 104, d: .2, lean: 10, lt: "-25;15;-25", lk: "30;50;30", rt: "15;-25;15", rk: "50;30;50", la: "20;-25;20", le: "-80", ra: "-25;20;-25", re: "-80", mv: "50 0;270 0", md: 2.6}),
+  carre: () => cap("Changements de direction entre deux plots") + ground() + cone(70) + cone(250) +
+    FIG({x: 0, y: 104, ...RUN(.3), lean: 20, mv: "80 0;240 0;80 0", md: 2.2}),
+  tictac: () => cap("Touches « tic-tac » : intérieur droit, intérieur gauche") + ground() +
+    FIG({x: 160, y: 104, d: .5, lean: 8, rt: "-6;-22;-6", rk: "0;10;0", lt: "6;22;6", lk: "0;10;0", la: "25", ra: "-25"}) + ball(160, 133, "-10 0;12 0;-10 0", .5),
+  frappe: () => cap("Frappe : pied d'appui à côté du ballon, regarde la cible") + ground() +
+    `<g stroke="#f4f1e8" stroke-width="5" fill="none"><path d="M272 140V70h40"/><path d="M276 76h34M276 92h34M276 108h34M276 124h34" stroke-width="1.5" opacity=".5"/></g>` +
+    FIG({x: 100, y: 104, d: 1.6, lean: "0;-8;12;0", rt: "10;40;-70;10", rk: "10;80;15;10", la: "-40", ra: "30"}) +
+    `<g><animateTransform attributeName="transform" type="translate" values="124 133;124 133;290 95;290 95" keyTimes="0;.5;.75;1" dur="1.6s" repeatCount="indefinite"/><circle r="7" fill="${GOLDC}"/></g>`,
+  fraction: () => cap("Fractionné : 30 s vite, 30 s en marchant") + ground() + FIG({x: 160, y: 104, ...RUN(.35)}) +
+    `<g>${big("30 s VITE", 70, 70, ORG, 22).replace("</text>", pop("1;1;0;0", 4) + "</text>")}${big("30 s MARCHE", 250, 70, "#aab3cf", 22).replace("</text>", pop("0;0;1;1", 4) + "</text>")}</g>`,
+  idee: () => cap("Pars d'un problème que tu vois autour de toi") + ground("#1b2547") + FIG({x: 160, y: 104, la: "10", ra: "-160", re: "-20"}) +
+    `<g><circle cx="200" cy="46" r="16" fill="${GOLDC}"><animate attributeName="opacity" values=".25;1;1;.25" dur="2.4s" repeatCount="indefinite"/></circle><rect x="194" y="62" width="12" height="9" rx="2" fill="#aab3cf"/></g>`,
+  caisse: () => cap("Cahier de caisse : chaque entrée, chaque sortie") + ground("#1b2547") + `<rect x="60" y="36" width="150" height="102" rx="6" fill="#f4f1e8"/>` +
+    [["+ 5 000", "#1f8a5a"], ["− 2 000", "#c0392b"], ["+ 7 000", "#1f8a5a"]].map(([t, c], i) => `<text x="80" y="${62 + i * 26}" fill="${c}" font-size="16" font-family="Figtree" font-weight="800" opacity="0">${t}<animate attributeName="opacity" values="0;1;1" keyTimes="0;.15;1" dur="3s" begin="${i * .8}s" repeatCount="indefinite"/></text>`).join("") +
+    [0, 1, 2, 3].map(i => `<ellipse cx="255" cy="${132 - i * 7}" rx="16" ry="5" fill="${GOLDC}" stroke="#a87b10"/>`).join(""),
+  stock: () => cap("Suis ton stock pour ne jamais manquer") + ground("#1b2547") +
+    [0, 1, 2].map(i => `<g><animateTransform attributeName="transform" type="translate" values="${110 + (i % 2) * 44} -60;${110 + (i % 2) * 44} ${98 - Math.floor(i / 2) * 40};${110 + (i % 2) * 44} ${98 - Math.floor(i / 2) * 40}" keyTimes="0;.3;1" dur="3s" begin="${i * .5}s" repeatCount="indefinite"/><rect width="40" height="40" rx="3" fill="#c48a4a" stroke="#7a5229"/><line x1="0" y1="14" x2="40" y2="14" stroke="#7a5229"/></g>`).join("") +
+    FIG({x: 240, y: 104, flip: true, la: "-60", ra: "-50"}),
+  objection: () => cap("« C'est cher ! » : explique la valeur, propose une option") + ground("#1b2547") +
+    FIG({x: 90, y: 104, d: 2, ra: "-60;-80;-60", la: "15"}) + FIG({x: 230, y: 104, flip: true, la: "15", ra: "-15"}) +
+    `<g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.45;.5;1" dur="5s" repeatCount="indefinite"/><rect x="178" y="28" width="104" height="26" rx="9" fill="#f4f1e8"/><text x="230" y="46" text-anchor="middle" font-size="14" fill="#c0392b" font-family="Figtree" font-weight="800">C'est cher !</text></g>` +
+    `<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.5;.55;.95;1" dur="5s" repeatCount="indefinite"/><rect x="30" y="28" width="150" height="26" rx="9" fill="${GOLDC}"/><text x="105" y="46" text-anchor="middle" font-size="13" fill="#0b1020" font-family="Figtree" font-weight="800">Regarde la qualité…</text></g>`,
+  fideliser: () => cap("Un client content revient… et en amène d'autres") + ground("#1b2547") +
+    FIG({x: 100, y: 104, ra: "-60", la: "15"}) + `<path d="M190 60a36 36 0 1 1 -8 40" fill="none" stroke="${GOLDC}" stroke-width="5"/><path d="M178 92l4 14 12-8z" fill="${GOLDC}"/>` +
+    `<text x="222" y="84" text-anchor="middle" font-size="30" fill="#ff4a3d">♥<animateTransform attributeName="transform" type="scale" values="1;1.15;1" dur="1.2s" repeatCount="indefinite" additive="sum"/></text>`,
+  separer: () => cap("Sépare l'argent du business de ton argent perso") + ground("#1b2547") +
+    `<rect x="70" y="84" width="70" height="56" rx="8" fill="#24305c"/><rect x="190" y="84" width="70" height="56" rx="8" fill="#3a2a08" stroke="${GOLDC}" stroke-width="3"/>` +
+    big("PERSO", 105, 120, "#aab3cf", 16) + big("BUSINESS", 225, 120, GOLDC, 16) +
+    `<g><animateTransform attributeName="transform" type="translate" values="160 30;160 30;225 92;225 92" keyTimes="0;.2;.7;1" dur="2.4s" repeatCount="indefinite"/><circle r="10" fill="${GOLDC}" stroke="#a87b10"/></g>`,
+  equipe: () => cap("Fais-toi aider : partenaires, fournisseurs, équipe") + ground("#1b2547") +
+    `<g><animateTransform attributeName="transform" type="translate" values="-40 0;60 0" dur="4s" repeatCount="indefinite"/>${FIG({x: 100, y: 104, ...RUN(.6), lean: 6, la: "-80", ra: "-80"})}${FIG({x: 190, y: 104, ...RUN(.6), lean: 6, la: "-80", ra: "-80"})}<rect x="116" y="64" width="58" height="26" rx="3" fill="#c48a4a"/></g>`
+});
+KEYS.unshift(["squat", ["squat"]], ["fente", ["fente"]], ["pompe", ["pompe"]], ["chaise", ["chaise"]], ["talons", ["talons"]], ["echelle", ["pas rapides","echelle"]],
+  ["carre", ["changement de direction","changements de direction"]], ["tictac", ["tic-tac","semelle"]], ["frappe", ["frappe","tir "]], ["fraction", ["fractionne","30/30"]],
+  ["saut", ["sauts","saute"]], ["idee", ["probleme","idee"]], ["caisse", ["cahier de caisse","caisse"]], ["stock", ["stock","fournisseur"]],
+  ["objection", ["c'est cher","objection"]], ["fideliser", ["fidel","reviennent","revient"]], ["separer", ["separe"]], ["equipe", ["partenaire","equipe","deleg"]]);
+
+// ================= CONTENU : le « livre » du coach =================
+// Exercices de foot : k = animation, r = [débutant, intermédiaire, avancé], how = comment faire, err = erreurs fréquentes, alt = remplaçant si petit espace
+const EXO = {
+  echauf:{k:"echauf",cat:"Échauffement",n:"Échauffement complet",r:["10 min","10 min","12 min"],how:["3 min de petites foulées (ou sur place)","Cercles de bras, de hanches, de chevilles : 10 chacun","Montées de genoux et talons-fesses : 2 × 20 s","2 ou 3 accélérations progressives"],err:["Commencer à fond « à froid » : c'est comme ça qu'on se blesse"]},
+  jongle_fort:{k:"jongle",cat:"Maîtrise du ballon",n:"Jonglages pied fort",r:["5 essais, objectif 20 d'affilée","5 essais, objectif 50","5 essais, objectif 100"],how:["Le ballon tombe, tu frappes avec le coup de pied (lacets), cheville bloquée","Le ballon ne monte pas plus haut que ta taille","Compte et note ton record dans « Mes tests »"],err:["Pied mou : le ballon part dans tous les sens","Regarder ses pieds au lieu du ballon"]},
+  jongle_alt:{k:"jongle",cat:"Maîtrise du ballon",n:"Jonglages alternés droit-gauche",r:["5 essais, objectif 10","5 essais, objectif 30","5 essais, objectif 60 + cuisses"],how:["Un coup pied droit, un coup pied gauche","Petites touches, le ballon reste devant toi","Niveau avancé : ajoute cuisses et tête"],err:["Abandonner le pied faible dès que ça rate : c'est lui qu'on travaille"]},
+  tictac:{k:"tictac",cat:"Maîtrise du ballon",n:"Touches « tic-tac » (intérieur-intérieur)",r:["3 × 30 s","4 × 45 s","5 × 60 s"],how:["Le ballon passe d'un pied à l'autre avec l'intérieur","Reste sur la pointe des pieds, genoux un peu fléchis","Accélère quand tu maîtrises"],err:["Talons au sol : tu deviens lent"]},
+  semelle:{k:"tictac",cat:"Maîtrise du ballon",n:"Semelle : tirer-pousser + roulés",r:["3 × 30 s","4 × 40 s","5 × 50 s"],how:["Tire le ballon vers toi avec la semelle, repousse-le","Roule-le de côté sous la semelle, change de pied","Lève la tête une fois sur deux"],err:["Appuyer trop fort : tu marches sur le ballon"]},
+  slalom:{k:"slalom",cat:"Plots & appuis",n:"Slalom entre plots (ou bouteilles)",r:["6 plots, 5 allers","6 plots, 8 allers","8 plots, 10 allers chronométrés"],how:["Plots espacés d'1 mètre","Petites touches, le ballon reste collé","Aller pied droit, retour pied gauche, puis les deux"],err:["Grandes touches : le ballon s'échappe"]},
+  echelle:{k:"echelle",cat:"Plots & appuis",n:"Pas rapides entre repères (échelle)",r:["4 passages","6 passages","8 passages + retour en arrière"],how:["Trace 8 cases au sol (bâtons, ficelle, craie) espacées de 40 cm","Un pied dans chaque case, le plus vite possible","Bras qui accompagnent, regard devant"],err:["Marcher sur les repères : vise le milieu des cases"]},
+  carre:{k:"carre",cat:"Plots & appuis",n:"Changements de direction",r:["2 plots à 5 m : 4 × 4 allers-retours","5 m : 6 × 4","10 m : 6 × 4 avec ballon"],how:["Sprint jusqu'au plot, touche-le de la main, repars","Freine en abaissant le bassin, appuis courts","Récupère 45 s entre les séries"],err:["Freiner jambes tendues : mauvais pour les genoux"]},
+  controle:{k:"controle",cat:"Passe & frappe",n:"Contrôle orienté contre un mur",r:["20 de chaque côté","30 de chaque côté","40, en une touche"],how:["Passe contre le mur, la balle revient","Ton premier contact pousse la balle sur le côté, pas sous ton pied","Puis repasse vers le mur"],err:["Bloquer le ballon sous la semelle : trop lent en match"]},
+  mur:{k:"mur",cat:"Passe & frappe",n:"Passes contre un mur",r:["50 pied droit, 50 pied gauche","100 + 100","150 + 150 en une touche"],how:["Intérieur du pied, cheville bloquée","Pied d'appui à côté du ballon, pointé vers le mur","Varie la distance : 3 m puis 6 m"],err:["Frapper avec la pointe : la passe n'est pas précise"]},
+  frappe:{k:"frappe",cat:"Passe & frappe",n:"Frappes sur cible",r:["10 frappes de chaque pied","15 + 15","20 + 20, cible plus petite"],how:["Cible : un but, ou un carré dessiné sur un mur","Pied d'appui à côté du ballon, genou au-dessus","Frappe avec les lacets, regarde la cible puis le ballon"],err:["Se pencher en arrière : le ballon s'envole"]},
+  squat:{k:"squat",cat:"Physique",n:"Squats",r:["3 × 10","3 × 15","4 × 20"],how:["Pieds largeur d'épaules","Fesses en arrière comme pour s'asseoir, dos droit","Descends jusqu'à cuisses à l'horizontale, talons au sol"],err:["Genoux qui rentrent vers l'intérieur"]},
+  fente:{k:"fente",cat:"Physique",n:"Fentes avant",r:["3 × 8 par jambe","3 × 12","4 × 15"],how:["Grand pas en avant","Le genou arrière descend vers le sol sans le toucher","Repousse et reviens, change de jambe"],err:["Genou avant qui dépasse beaucoup la pointe du pied"]},
+  pompe:{k:"pompe",cat:"Physique",n:"Pompes",r:["3 × 6 (sur les genoux)","3 × 12","4 × 20"],how:["Mains un peu plus larges que les épaules","Corps droit de la tête aux pieds","Descends la poitrine, remonte en soufflant"],err:["Fesses en l'air ou ventre qui tombe"]},
+  gainage:{k:"gainage",cat:"Physique",n:"Gainage (planche)",r:["3 × 20 s","3 × 40 s","4 × 60 s"],how:["Avant-bras au sol, coudes sous les épaules","Corps droit, ventre serré, respire normalement"],err:["Bloquer sa respiration"]},
+  gainage_lat:{k:"gainage",cat:"Physique",n:"Gainage latéral",r:["2 × 15 s par côté","3 × 30 s","3 × 45 s"],how:["Sur le côté, un avant-bras au sol","Bassin levé, corps aligné"],err:["Laisser tomber la hanche"]},
+  chaise:{k:"chaise",cat:"Physique",n:"Chaise contre le mur",r:["3 × 20 s","3 × 40 s","4 × 60 s"],how:["Dos collé au mur, cuisses à l'horizontale","Genoux au-dessus des chevilles"],err:["Descendre trop bas au début"]},
+  saut:{k:"saut",cat:"Physique",n:"Sauts pieds joints",r:["3 × 15","3 × 25","4 × 30"],how:["Rebondis sur la pointe des pieds, sans plier beaucoup les genoux","Atterris en douceur, sur sol plat"],err:["Atterrir sur les talons"]},
+  genoux:{k:"genoux",cat:"Vitesse & endurance",n:"Montées de genoux",r:["3 × 20 s","4 × 30 s","5 × 30 s"],how:["Genoux à hauteur de hanches","Bras qui accompagnent, sur la pointe des pieds"],err:["Se pencher en arrière"]},
+  talons:{k:"talons",cat:"Vitesse & endurance",n:"Talons-fesses",r:["3 × 20 s","4 × 30 s","5 × 30 s"],how:["Les talons viennent toucher les fesses","Rythme rapide, buste droit"],err:["Pieds à plat"]},
+  sprint:{k:"sprint",cat:"Vitesse & endurance",n:"Sprints de 20 m",r:["5 sprints, 90 s de repos","8 sprints, 90 s","10 sprints, 75 s"],how:["Chaque sprint à 100 %","Retour en marchant = récupération","Pousse fort avec les bras"],err:["Récupérer trop peu : tu ne travailles plus la vitesse"]},
+  depart:{k:"depart",cat:"Vitesse & endurance",n:"Départs réactifs",r:["5 départs","8 départs","10 départs, positions variées"],how:["Assis, allongé ou dos tourné","Au signal d'un ami (clap, cri), sprint 10 m"],err:["Partir avant le signal"]},
+  fraction:{k:"fraction",cat:"Vitesse & endurance",n:"Fractionné 30/30",r:["6 répétitions","10 répétitions","15 répétitions"],how:["30 s de course rapide (ou sur place), 30 s de marche","Garde la même vitesse à chaque répétition"],err:["Partir trop vite et ne plus tenir"]},
+  footing:{k:"footing",cat:"Vitesse & endurance",n:"Footing",r:["15 à 20 min","25 à 30 min","35 à 40 min"],how:["Allure où tu peux parler","Respire par le nez et la bouche, régulièrement"],err:["Courir trop vite : ce n'est plus de l'endurance"]},
+  match:{k:"match",cat:"Jeu",n:"Petit match / jeu réduit",r:["30 min","45 min","60 min"],how:["2 contre 2 ou 3 contre 3 si possible","Objectif du jour : jouer vers l'avant, parler à tes coéquipiers"],err:["Garder le ballon trop longtemps"]},
+  stretch:{k:"stretch",cat:"Récupération",n:"Étirements doux (retour au calme)",r:["5 min","8 min","10 min"],how:["Cuisses, mollets, hanches : 20 à 30 s chacun","Respire lentement, jamais de douleur"],err:["Tirer fort jusqu'à avoir mal"]},
+  respire:{k:"respire",cat:"Récupération",n:"Respiration avant le match",r:["5 respirations","5 respirations","5 respirations"],how:["Inspire 4 s, expire 4 s","Pense à ta première action simple"],err:[]},
+  repos:{k:"repos",cat:"Récupération",n:"Repos complet",r:["Toute la journée","Toute la journée","Toute la journée"],how:["Dors 8 à 9 heures","Bois de l'eau tout au long de la journée"],err:["Penser que le repos fait perdre du temps : c'est là que le corps progresse"]},
+  bilan_foot:{k:"carnet",cat:"Récupération",n:"Bilan de la semaine",r:["10 min","10 min","10 min"],how:["Note ce qui a progressé et ce qui reste dur","Note tes records dans « Mes tests »","Choisis ton point à travailler la semaine prochaine"],err:[]}
+};
+const SMALL = {sprint:"genoux", depart:"saut", footing:"fraction", frappe:"mur", carre:"talons"};   // petit espace / maison
+const FOOT_WEEK = [
+  ["Technique & maîtrise", ["echauf","jongle_fort","tictac","semelle","slalom","controle","stretch"]],
+  ["Vitesse & appuis", ["echauf","echelle","carre","sprint","depart","stretch"]],
+  ["Physique au poids du corps", ["echauf","squat","fente","pompe","gainage","chaise","stretch"]],
+  ["Passe & frappe", ["echauf","mur","controle","frappe","jongle_alt","stretch"]],
+  ["Endurance", ["echauf","fraction","footing","gainage_lat","talons","stretch"]],
+  ["Match", ["echauf","match","respire","stretch"]],
+  ["Repos & bilan", ["repos","bilan_foot"]]
+];
+const TESTS = [["sprint20","Sprint 20 m","secondes",true],["jongle","Record de jonglages","jonglages",false],["slalom","Slalom 6 plots aller-retour","secondes",true],["gainage","Gainage (planche) max","secondes",false]];
+
+// Business : 4 semaines qui avancent, une action par jour (k = animation, t = action, w = pourquoi)
+const BIZ_WEEKS = [
+  ["Trouver et préciser ton idée", [
+    {k:"idee",t:"Liste 10 problèmes que tu vois autour de toi (quartier, marché, école, travail)",w:"Un bon business résout un problème que les gens ont déjà."},
+    {k:"idee",t:"Choisis l'idée qui coche les 3 cases : les gens en ont besoin, tu sais le faire, tu peux commencer petit",w:"Commencer petit, c'est limiter le risque."},
+    {k:"offre",t:"Écris ton offre en une phrase : je vends ___ à ___ pour ___",w:"Si tu ne peux pas l'expliquer en une phrase, le client ne comprendra pas."},
+    {k:"parler",t:"Fais la liste de 20 personnes de ton entourage à qui la proposer",w:"Tes premiers clients sont souvent tout près de toi."},
+    {k:"calcul",t:"Calcule ton coût pour 1 produit ou 1 service (onglet « Calculateur »)",w:"Sans connaître ton coût, tu peux vendre à perte sans le savoir."},
+    {k:"stock",t:"Prépare un petit échantillon ou une démonstration",w:"Les gens achètent ce qu'ils voient et goûtent."},
+    {k:"bilan",t:"Bilan : ton idée finale, ton offre en une phrase, ton coût",w:"Écrire t'oblige à être clair."}]],
+  ["Valider avant d'investir", [
+    {k:"parler",t:"Parle à 5 personnes : quel est ton problème ? comment tu fais aujourd'hui ? combien tu paierais ?",w:"Écouter avant de vendre évite de fabriquer ce que personne ne veut."},
+    {k:"parler",t:"Parle à 5 autres personnes et note leurs réponses mot pour mot",w:"Les mots des clients deviendront tes arguments de vente."},
+    {k:"offre",t:"Ajuste ton offre avec ce que tu as entendu",w:"Ton idée de départ n'est jamais la version finale."},
+    {k:"vente",t:"Propose une précommande ou un premier petit lot (5 à 10 unités)",w:"Quelqu'un qui paie, c'est la seule vraie preuve."},
+    {k:"avis",t:"Livre, puis demande un avis tout de suite",w:"Un avis à chaud est honnête et utile."},
+    {k:"caisse",t:"Ouvre ton cahier de caisse : note chaque vente et chaque dépense",w:"Ce qui n'est pas noté est perdu."},
+    {k:"bilan",t:"Bilan : des gens ont payé ? Continue. Sinon, change UNE chose et reteste",w:"On avance par petits tests."}]],
+  ["Fixer tes chiffres et vendre", [
+    {k:"calcul",t:"Fixe ton prix avec le calculateur : coût + marge, et compare avec 3 concurrents",w:"Le bon prix couvre tes coûts et reste acceptable pour le client."},
+    {k:"offre",t:"Prépare ton argumentaire en 3 phrases : le problème, ta solution, le prix",w:"Court et clair, ça se retient."},
+    {k:"objection",t:"Prépare ta réponse à « c'est cher » : qualité, quantité, petit format",w:"Une objection est une question, pas un refus."},
+    {k:"vente",t:"Objectif de la semaine : 10 ventes. Commence aujourd'hui",w:"Un objectif chiffré te dit si tu avances."},
+    {k:"parler",t:"Relance gentiment ceux qui ont dit « plus tard »",w:"Beaucoup de ventes se font à la deuxième ou troisième fois."},
+    {k:"separer",t:"Sépare l'argent du business de ton argent personnel",w:"Sinon tu manges ton capital sans t'en rendre compte."},
+    {k:"bilan",t:"Bilan : ventes, dépenses, ce qui reste, ce que tu réinvestis",w:"Ton bénéfice, c'est ce qui reste, pas ce que tu as encaissé."}]],
+  ["Te faire connaître et fidéliser", [
+    {k:"publier",t:"Prends 5 belles photos de ton produit, à la lumière du jour",w:"Une photo nette vend mieux qu'un long texte."},
+    {k:"publier",t:"Publie ton offre sur ton statut : photo, prix, comment commander",w:"Les gens ne peuvent pas acheter ce qu'ils ne connaissent pas."},
+    {k:"avis",t:"Demande 3 témoignages à des clients contents (avec leur accord)",w:"Les clients croient d'autres clients."},
+    {k:"fideliser",t:"Offre un petit plus aux clients qui reviennent",w:"Garder un client coûte moins cher qu'en trouver un nouveau."},
+    {k:"equipe",t:"Trouve un partenaire (boutique, voisin, ami) qui peut parler de toi",w:"Seul on va vite, ensemble on va loin."},
+    {k:"stock",t:"Fais le point sur ton stock et tes fournisseurs",w:"Une rupture de stock, c'est un client qui part chez le concurrent."},
+    {k:"cible",t:"Bilan du mois : ventes, bénéfice, et ton objectif du mois prochain",w:"Un nouveau cycle commence, avec un objectif plus grand."}]]
+];
+
+// Le livre : chapitres. Foot : sections avec exercices (e) ; business : sections avec animation (k), texte, exemple (ex) et à faire (todo)
+const LIVRE = {
+  foot:[
+    {t:"S'entraîner seul, à la maison ou au quartier",s:[
+      {h:"Les 5 règles d'or",p:["Toujours s'échauffer 10 minutes et finir par un retour au calme.","Augmenter petit à petit : la semaine suivante, un peu plus, jamais d'un coup.","La régularité bat l'intensité : 45 minutes chaque jour valent mieux que 4 heures une fois.","Le corps progresse pendant le repos : dors 8 à 9 heures, bois de l'eau.","Douleur = on s'arrête. Une gêne qui dure, on en parle à un adulte et à un professionnel de santé."],e:["echauf"]},
+      {h:"Le matériel qui ne coûte rien",p:["Des bouteilles ou des cailloux = des plots.","Un mur = un partenaire de passes infini.","Une craie ou des bâtons = une échelle d'appuis.","Un téléphone = un chrono pour tes tests."]},
+      {h:"Une séance type de 45 minutes",p:["10 min d'échauffement","15 min de technique (ballon)","15 min de physique ou de vitesse","5 min de retour au calme et d'étirements"]}]},
+    {t:"Maîtrise du ballon",s:[
+      {h:"Le ballon doit devenir ton ami",p:["Plus tu touches le ballon, plus il t'obéit. Les meilleurs joueurs ont fait des milliers de touches seuls.","Travaille toujours les deux pieds : en détection, le pied faible fait la différence."],e:["jongle_fort","jongle_alt","tictac","semelle"]}]},
+    {t:"Plots & appuis",s:[
+      {h:"Des appuis rapides, c'est des duels gagnés",p:["Petits pas, centre de gravité bas, regard devant.","Commence lentement et propre, puis accélère."],e:["slalom","echelle","carre"]}]},
+    {t:"Le physique au poids du corps",s:[
+      {h:"Un corps solide se blesse moins",p:["Pas besoin de salle : ton poids suffit.","Moins de 16 ans : uniquement le poids du corps, pas de charges.","Qualité du mouvement avant le nombre de répétitions."],e:["squat","fente","pompe","gainage","gainage_lat","chaise","saut"]}]},
+    {t:"Vitesse & endurance",s:[
+      {h:"Tenir 90 minutes et gagner les sprints",p:["La vitesse se travaille reposé, en début de séance.","L'endurance se construit avec du footing tranquille et du fractionné.","Petit espace ? Montées de genoux, talons-fesses et fractionné sur place."],e:["genoux","talons","sprint","depart","fraction","footing"]}]},
+    {t:"Passe, contrôle & frappe",s:[
+      {h:"Le mur est ton meilleur coéquipier",p:["Un bon premier contact te fait gagner une seconde, et une seconde change un match.","Frappe : pied d'appui à côté du ballon, regard sur la cible."],e:["mur","controle","frappe"]}]},
+    {t:"Le mental et la vie d'athlète",s:[
+      {h:"Avant le match",p:["Sac prêt la veille, échauffement complet, une première action simple.","Respiration : inspire 4 s, expire 4 s, 5 fois."],e:["respire"]},
+      {h:"Après une erreur",p:["Dis-toi « suivant ! » et joue l'action d'après.","Les recruteurs regardent aussi comment tu réagis."]},
+      {h:"Hygiène de vie",p:["Sommeil, eau, repas variés à heures régulières.","Pas d'alcool, pas de drogue, pas de produits « miracles »."],e:["repos"]},
+      {h:"Attention aux faux agents",p:["Un vrai club ou un vrai agent ne demande jamais d'argent pour un essai ou un voyage.","Si quelqu'un te le demande, parles-en à ta famille avant tout."]}]},
+    {t:"Mesurer tes progrès",s:[
+      {h:"Ce qui se mesure progresse",p:["Toutes les 4 semaines, refais les 4 tests et note-les dans l'onglet « Exercices > Mes tests ».","Compare avec toi-même, pas avec les autres."],e:["sprint","jongle_fort","slalom","gainage"]}]}
+  ],
+  biz:[
+    {t:"Trouver une bonne idée",s:[
+      {k:"idee",h:"Pars d'un problème, pas d'un rêve d'argent",p:["Regarde autour de toi : qu'est-ce qui manque, qu'est-ce qui est cher, lent, loin, mal fait ?","Les meilleures idées croisent 3 choses : un besoin réel, une compétence que tu as, un démarrage possible avec peu."],ex:"Exemples de petits business : jus et petite restauration, couture et retouches, coiffure et tresses, revente de vêtements, livraison de quartier, cours de soutien, photo pour les fêtes.",todo:["Liste 10 problèmes autour de toi","Entoure les 3 que tu sais résoudre","Choisis celui que tu peux commencer cette semaine"]}]},
+    {t:"Tester avant d'investir",s:[
+      {k:"parler",h:"Écouter 10 personnes avant de dépenser",p:["Ne demande pas « tu achèterais ? » (tout le monde dit oui pour être gentil).","Demande : comment tu fais aujourd'hui ? qu'est-ce qui t'embête ? combien tu paies ?"],todo:["10 conversations","Note les mots exacts des gens"]},
+      {k:"vente",h:"La seule vraie preuve : quelqu'un paie",p:["Précommande, petit lot de 5 à 10 unités, ou service rendu à un premier client.","Si personne ne paie, change UNE chose (prix, produit, cible) et reteste."]}]},
+    {t:"Les chiffres : coût, prix, marge",s:[
+      {k:"calcul",h:"Le coût de revient",p:["Additionne tout ce que coûte UN produit : matières, emballage, transport, électricité, et une part de ton temps."],ex:"Exemple (chiffres à remplacer par les tiens) : 1 bouteille de jus = fleurs + sucre + eau + bouteille + glace ≈ 3 000 GNF."},
+      {k:"calcul",h:"Le prix et la marge",p:["Prix = coût + marge. La marge paie ton travail et fait grandir le business.","Compare avec 3 concurrents. Tu peux être plus cher si tu es meilleur (propre, rapide, livré)."]},
+      {k:"caisse",h:"Le seuil de rentabilité",p:["Tes frais fixes (loyer, glacière, transport…) doivent être couverts chaque mois.","Combien dois-tu vendre pour les couvrir ? Le calculateur te le dit."]}]},
+    {t:"Vendre",s:[
+      {k:"offre",h:"L'argumentaire en 3 phrases",p:["1. Le problème du client. 2. Ta solution. 3. Le prix et comment commander."],ex:"« Tu n'as pas le temps de cuisiner à midi ? Je livre des plats maison chauds au bureau. 15 000 GNF, commande avant 10 h. »"},
+      {k:"objection",h:"Répondre à « c'est cher »",p:["Montre la valeur : qualité, quantité, service.","Propose une option : petit format, prix pour 3, livraison offerte dès 2."]},
+      {k:"parler",h:"Relancer sans déranger",p:["Une relance polie 2 ou 3 jours après. Beaucoup de ventes se font à la 2e ou 3e fois."]},
+      {k:"fideliser",h:"Fidéliser",p:["Un client content revient et en amène d'autres.","Petit plus pour les fidèles, merci après chaque achat, qualité toujours la même."]}]},
+    {t:"Te faire connaître",s:[
+      {k:"publier",h:"WhatsApp, statut, réseaux",p:["Photo nette à la lumière du jour, prix, comment commander, délai.","3 à 5 publications par semaine, régulièrement."]},
+      {k:"avis",h:"La preuve sociale",p:["Montre les avis et photos de vrais clients, avec leur accord. Jamais de faux avis."]},
+      {k:"equipe",h:"Les partenaires",p:["Une boutique, un voisin, un ami influent peut parler de toi. Propose-leur un échange gagnant-gagnant."]}]},
+    {t:"Gérer l'argent",s:[
+      {k:"separer",h:"Deux poches séparées",p:["L'argent du business n'est pas ton argent de poche. Verse-toi un « salaire » fixe, le reste reste dans le business."]},
+      {k:"caisse",h:"Le cahier de caisse",p:["Chaque jour : ventes (entrées) et dépenses (sorties). Chaque semaine : le total."]},
+      {k:"stock",h:"Réinvestir et prévoir",p:["Réinvestis une partie des bénéfices (stock, matériel).","Garde une petite réserve pour les imprévus.","Évite les dettes au début, surtout pour du matériel dont tu n'as pas encore prouvé l'utilité."]}]},
+    {t:"S'organiser et grandir",s:[
+      {k:"cible",h:"Objectifs chiffrés",p:["Un objectif par semaine et par mois : ventes, clients, bénéfice.","Bilan chaque dimanche : garde ce qui marche, change ce qui ne marche pas."]},
+      {k:"stock",h:"Stock et fournisseurs",p:["Connais ton stock minimum. Aie 2 fournisseurs si possible."]},
+      {k:"equipe",h:"Déléguer et se formaliser",p:["Quand tu n'arrives plus à tout faire, fais-toi aider pour les tâches simples.","Quand l'activité devient régulière, renseigne-toi auprès du guichet officiel de création d'entreprise de ton pays."]}]},
+    {t:"Les pièges à éviter",s:[
+      {k:"objection",h:"Ce qui fait couler les petits business",p:["Dépenser avant d'avoir vendu.","Mélanger argent perso et argent du business.","Copier sans être meilleur ou différent.","Vendre à crédit à tout le monde.","Tout faire seul trop longtemps."]},
+      {k:"separer",h:"Les arnaques",p:["Fuis l'« argent facile » : placements qui doublent ton argent, crypto miracle, paris, systèmes où il faut recruter des gens.","Une vraie activité se construit client par client."]}]}
+  ]
+};
+
 
 
 const DATA = {
   foot:{
-    name:"FOOTBALL", mat:[["ballon","Un ballon"],["plots","Ballon + plots ou bouteilles"],["mur","Ballon + un mur"],["terrain","Accès à un terrain"]],
+    name:"FOOTBALL", mat:[["ballon","À la maison, petit espace + un ballon"],["plots","Cour ou rue + ballon + plots/bouteilles"],["mur","Ballon + un mur"],["terrain","Accès à un terrain"]],
     milieu:{
       steps:[["1","Le quartier et le club amateur","Tout commence là : jouer souvent, en vrai match, et se faire remarquer par un coach."],["2","La détection","Tournois, matchs de sélection, détections de clubs. Les recruteurs regardent la régularité, pas un seul beau geste."],["3","L'essai","Quelques jours pour montrer ton niveau. Un refus n'est pas une fin : beaucoup de grands joueurs ont été recalés plusieurs fois."],["4","Le centre de formation ou le premier contrat","Le travail commence vraiment : entraînement tous les jours, école, discipline."],["5","Durer","Prêts, petits clubs, retour au niveau supérieur. Les carrières montent rarement en ligne droite."]],
       look:["Vitesse et réaction sur les 10 premiers mètres","Technique sous pression : contrôle orienté, passe des deux pieds","Intelligence de jeu : être au bon endroit, lever la tête","Mental : réagir après une erreur, écouter le coach","Régularité : le même niveau à chaque match"],
@@ -336,137 +574,206 @@ const DATA = {
   }
 };
 
+const FOOTK = new Set(["echauf","sprint","depart","slalom","controle","mur","footing","gainage","genoux","jongle","match","stretch","respire","repos","carnet","squat","fente","pompe","chaise","saut","talons","echelle","carre","tictac","frappe","fraction","cible"]);
+const BIZK = new Set(["offre","parler","calcul","vente","publier","avis","bilan","cible","idee","caisse","stock","objection","fideliser","separer","equipe"]);
+function animFor(text, dom){
+  const t = text.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""), ok = dom === "biz" ? BIZK : FOOTK;
+  for (const [k, ws] of KEYS) if (ok.has(k) && ws.some(w => t.includes(w))) return k;
+  return null;
+}
 const EX = {
-  foot:["Être titulaire dans mon équipe","Réussir une détection dans un club de Conakry","Rendre mon pied gauche aussi fort que le droit","Courir 30 minutes sans m'arrêter","Marquer 10 buts en championnat de quartier"],
-  biz:["Avoir mes 10 premiers clients","Vendre 50 jus de bissap par semaine","Lancer ma petite boutique de vêtements sur WhatsApp","Gagner ma première commande de couture","Ouvrir mon salon de coiffure à la maison"]
+  foot:["Tenir 100 jonglages d'affilée","Gagner une place de titulaire dans mon équipe","Réussir la détection d'un club de ma ville","Rendre mon pied gauche aussi fort que le droit","Tenir 60 secondes de gainage et courir 30 minutes sans m'arrêter"],
+  biz:["Faire mes 30 premières ventes ce mois-ci","Avoir 15 clients réguliers","Vendre avec au moins 30 % de marge","Racheter mon stock avec mes bénéfices, sans emprunter","Lancer mon catalogue WhatsApp avec 20 produits"]
 };
 const TEST_MODE = true;   // false en production : plus de barre de test, le programme suit le vrai calendrier
-let S = {dom:null, prof:null, done:{}, ai:null, off:0, start:null};
+let S = {dom:null, prof:null, done:{}, ai:null, off:0, start:null, tests:{}, todo:{}};
 try { S = Object.assign(S, JSON.parse(localStorage.getItem("m24coach") || "{}")); } catch(e) {}
+S.tests = S.tests || {}; S.todo = S.todo || {};
 const save = () => { try { localStorage.setItem("m24coach", JSON.stringify(S)); } catch(e) {} };
 const dkey = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
 const NOW = () => { const d = new Date(); if (TEST_MODE) d.setDate(d.getDate() + (S.off || 0)); return d; };
 const todayIdx = () => (NOW().getDay() + 6) % 7;
 const dayNum = () => { if (!S.start) return 1; const [y,m,d] = S.start.split("-").map(Number); const a = new Date(y, m-1, d), b = NOW(); a.setHours(12); b.setHours(12); return Math.max(1, Math.round((b - a) / 864e5) + 1); };
-const PHASES = {
-  foot:[["Les bases","Apprends les gestes, sans te presser. La qualité avant la quantité."],["Plus de volume","+20 % de répétitions sur chaque exercice, même temps de repos."],["Plus d'intensité","Chaque sprint et chaque passe à 100 %, récupération complète."],["Test et bilan","Refais tes tests (sprint 20 m, jonglages, passes du pied faible) et compare avec la semaine 1."]],
-  biz:[["Ton offre","Clarifie ce que tu vends et à qui."],["Premiers clients","Objectif : 5 conversations par jour et une première vente."],["Améliorer","Écoute les avis, ajuste ton prix et ton service."],["Bilan et cap","Compte ce que tu as vendu et fixe l'objectif du mois suivant."]]
-};
-const phase = () => { const w = Math.ceil(dayNum() / 7), i = (w - 1) % 4; return {w, cycle: Math.floor((w - 1) / 4) + 1, t: PHASES[S.dom][i][0], x: PHASES[S.dom][i][1]}; };
+const FOOT_PH = [["Les bases","Apprends les gestes proprement. La qualité avant la quantité."],["Plus de volume","+20 % de répétitions, même temps de repos."],["Plus d'intensité","Chaque sprint, chaque frappe à 100 %, récupération complète."],["Tests et bilan","Refais les 4 tests (onglet « Exercices & tests ») et compare avec ta semaine 1."]];
+const phase = () => { const w = Math.ceil(dayNum() / 7), i = (w - 1) % 4;
+  return S.dom === "biz" ? {w, i, t: BIZ_WEEKS[i][0], x: "Semaine " + (i + 1) + " sur 4 du parcours « monter son petit business »."} : {w, i, t: FOOT_PH[i][0], x: FOOT_PH[i][1]}; };
 
 function pickDom(dom){
   S.dom = dom;
   document.querySelectorAll(".pick").forEach(b => b.setAttribute("aria-pressed", b.dataset.dom === dom));
   $("#mat").innerHTML = DATA[dom].mat.map(([v,l]) => `<option value="${v}">${esc(l)}</option>`).join("");
+  $("#l-mat").firstChild.textContent = dom === "foot" ? "Où tu t'entraînes / ton matériel" : "Tes moyens de départ";
   const ex = EX[dom]; $("#goal").placeholder = "Ex. : " + ex[Math.floor(Math.random()*ex.length)];
   $("#goal-ex").innerHTML = ex.map(x => `<button class="chip" type="button">${esc(x)}</button>`).join("");
   $("#goal-ex").querySelectorAll(".chip").forEach(c => c.onclick = () => { $("#goal").value = c.textContent; });
   $("#f").hidden = false; $("#goal").focus();
 }
 document.querySelectorAll(".pick").forEach(b => b.onclick = () => pickDom(b.dataset.dom));
-
 $("#f").addEventListener("submit", e => {
   e.preventDefault();
   S.prof = {age:$("#age").value, lvl:+$("#lvl").value, time:+$("#time").value, mat:$("#mat").value, goal:$("#goal").value.trim()};
-  S.ai = null; S.start = dkey(NOW()); save(); showPlan();
+  S.ai = null; S.start = dkey(NOW()); save(); tab = "semaine"; showPlan();
 });
 $("#reset").onclick = () => { $("#plan").hidden = true; $("#setup").hidden = false; window.scrollTo(0,0); };
 
+// ---------- le programme ----------
+function scale(txt, f){ return f === 1 ? txt : txt.replace(/(\d+) × (\d+)/g, (m, a, b) => `${a} × ${Math.round(b * f)}`).replace(/(\d+)( allers| sprints| départs| répétitions| frappes| passages| de chaque| pied| \+ )/g, (m, n, u) => Math.round(n * f) + u); }
+function footDay(k){
+  const p = S.prof || {}, ph = phase(), small = p.mat === "ballon";
+  let [title, ids] = FOOT_WEEK[k];
+  ids = ids.map(id => small && SMALL[id] ? SMALL[id] : id);
+  const core = ids.filter(id => id !== "echauf" && id !== "stretch"), n = {20:2, 45:4, 90:99}[p.time] || 4;
+  let pick = ids.includes("echauf") ? ["echauf"] : [];
+  pick = pick.concat(core.slice(0, n)); if (ids.includes("stretch")) pick.push("stretch");
+  const f = [1, 1.2, 1.2, 1][ph.i];
+  const items = pick.map(id => { const e = EXO[id]; let t = `${e.n} : ${scale(e.r[p.lvl ?? 1], f)}`;
+    if (ph.i === 2 && e.cat === "Vitesse & endurance" && id !== "footing") t += " — à 100 %";
+    return {t, k: e.k, exo: id}; });
+  if (ph.i === 3 && k === 0) items.splice(1, 0, {t: "Tests du mois : sprint 20 m, jonglages, slalom, gainage (onglet « Exercices & tests »)", k: "sprint"});
+  if (p.time === 90 && k < 6) items.splice(items.length - 1, 0, {t: "Séance longue : refais le bloc principal une 2e fois après 3 min de pause", k: "respire"});
+  return [title, items];
+}
+function bizDay(k){
+  const p = S.prof || {}, ph = phase(), a = BIZ_WEEKS[ph.i][1][k], items = [{t: a.t, k: a.k, w: a.w}];
+  if (p.time >= 45 && k < 6) items.push(ph.i === 0 ? {t: "Habitude : parle de ton projet à 1 nouvelle personne", k: "parler", w: "Chaque conversation t'apprend quelque chose."} : {t: "Habitude du soir : note tes ventes et dépenses du jour", k: "caisse", w: "5 minutes par jour pour savoir où tu en es."});
+  if (p.time === 90 && k < 6) items.push({t: "Lis le chapitre du livre lié à cette semaine (onglet « Le livre »)", k: "carnet", w: "Comprendre pourquoi, c'est mieux appliquer."});
+  return [BIZ_WEEKS[ph.i][0], items];
+}
 function week(){
   if (S.ai && S.ai.dom === S.dom && Array.isArray(S.ai.semaine) && S.ai.semaine.length === 7)
-    return S.ai.semaine.map((j,i) => [String(j.titre||DATA[S.dom].week[i][0]), DATA[S.dom].week[i][1], (Array.isArray(j.actions)?j.actions:[]).map(String).slice(0,4)]);
-  const p = S.prof || {}, base = DATA[S.dom].week;
-  return base.map(([t,demo,acts]) => {
-    let a = acts.slice();
-    if (S.dom === "foot") {
-      if (p.lvl === 0) a = a.map(x => x.replace("8 allers","5 allers").replace("6 à 8 fois","4 à 5 fois").replace("100 pied","50 pied"));
-      if (p.lvl === 2) a = a.map(x => x.replace("8 allers","12 allers").replace("6 à 8 fois","8 à 10 fois"));
-      if (p.time === 20) a = a.slice(0,2);
-      if (p.mat === "ballon") a = a.map(x => x.replace("plots","bouteilles ou cailloux"));
-      if (p.age === "m16") a = a.map(x => x.replace("(planche), au sol, sans charge","(planche) au sol — pas de musculation avec des poids à ton âge"));
-      const pw = (Math.ceil(dayNum() / 7) - 1) % 4, f = [1, 1.2, 1.2, 1][pw];
-      if (f !== 1) a = a.map(x => x.replace(/(\d+)( allers| pied| fois| séries)/g, (m, n, u) => Math.round(n * f) + u));
-      if (pw === 2 && demo === "sprint") a.push("Semaine intensité : chaque sprint à 100 %, récupère complètement");
-      if (pw === 3 && demo === "dribble" && t === "Technique") a.push("Test : chronomètre un slalom et compare avec la semaine 1");
-      if (pw === 3 && demo === "sprint") a.push("Test : chronomètre ton sprint de 20 m et note le temps");
-    } else if (p.time === 20) a = a.slice(0,1);
-    return [t,demo,a];
-  });
+    return S.ai.semaine.map(j => [String(j.titre || ""), (Array.isArray(j.actions) ? j.actions : []).map(String).slice(0, 5).map(t => ({t, k: animFor(t, S.dom) || (S.dom === "foot" ? "echauf" : "parler")}))]);
+  return [0,1,2,3,4,5,6].map(k => S.dom === "foot" ? footDay(k) : bizDay(k));
 }
-
-function actCards(acts, demo){
-  const fb = ANIM[demo] ? demo : (S.dom === "foot" ? "echauf" : "parler");
-  return acts.map(a => { const k = animFor(a, S.dom) || fb; return `<div class="act">${svgOf(k)}<p>${esc(a)}</p></div>`; }).join("");
+function howHTML(id){
+  const e = EXO[id]; if (!e) return "";
+  return `<details class="how"><summary>Comment faire</summary><ol>${e.how.map(x => `<li>${esc(x)}</li>`).join("")}</ol>${e.err.length ? `<p class="err"><b>Erreur fréquente :</b> ${esc(e.err[0])}</p>` : ""}</details>`;
+}
+function actCards(items){
+  return items.map(it => `<div class="act">${svgOf(ANIM[it.k] ? it.k : "echauf")}<p>${esc(it.t)}</p>${it.exo ? howHTML(it.exo) : ""}${it.w ? `<p class="why"><b>Pourquoi :</b> ${esc(it.w)}</p>` : ""}</div>`).join("");
 }
 function missionHTML(){
-  const i = todayIdx(), [t,demo,acts] = week()[i], done = !!S.done[dkey(NOW())], ph = phase();
+  const i = todayIdx(), [t, items] = week()[i], done = !!S.done[dkey(NOW())], ph = phase();
   return `<div class="phase">Jour ${dayNum()} · Semaine ${ph.w} : ${esc(ph.t)}</div><div class="day">${DAYS[i]} · mission du jour</div><div class="t">${esc(t)}</div>
     <p class="note" style="margin:0 0 6px">${esc(ph.x)}</p>
-    <div class="acts">${actCards(acts, demo)}</div>
+    <div class="acts">${actCards(items)}</div>
     <button class="btn" id="donebtn" type="button" ${done?"disabled":""}>${done?"Mission accomplie ✔":"J'ai fait ma mission"}</button>`;
 }
-
-function streak(){
-  let n = 0, d = NOW();
-  if (!S.done[dkey(d)]) d.setDate(d.getDate()-1);
-  while (S.done[dkey(d)]) { n++; d.setDate(d.getDate()-1); }
-  return n;
-}
-
+function streak(){ let n = 0, d = NOW(); if (!S.done[dkey(d)]) d.setDate(d.getDate()-1); while (S.done[dkey(d)]) { n++; d.setDate(d.getDate()-1); } return n; }
 function drawCal(){
   const now = NOW(), start = new Date(now); start.setDate(now.getDate() - todayIdx() - 21);
   let h = "";
-  for (let k = 0; k < 28; k++) { const d = new Date(start); d.setDate(start.getDate()+k);
-    const key = dkey(d); h += `<i class="${S.done[key]?"on":""} ${key===dkey(now)?"today":""}" title="${key}"></i>`; }
+  for (let k = 0; k < 28; k++) { const d = new Date(start); d.setDate(start.getDate()+k); const key = dkey(d); h += `<i class="${S.done[key]?"on":""} ${key===dkey(now)?"today":""}" title="${key}"></i>`; }
   $("#cal").innerHTML = h; $("#streak").textContent = streak();
 }
-
 function drawMission(){
   $("#mission").innerHTML = missionHTML();
-  const b = $("#donebtn");
-  if (b) b.onclick = () => { S.done[dkey(NOW())] = 1; save(); drawMission(); drawCal(); };
-  const sd = $("#simday"); if (sd) { const n = NOW(); sd.textContent = (S.off ? "Jour simulé : " : "Aujourd'hui : ") + DAYS[todayIdx()] + " " + n.toLocaleDateString("fr-FR") + " · jour " + dayNum() + " du programme"; }
+  const b = $("#donebtn"); if (b) b.onclick = () => { S.done[dkey(NOW())] = 1; save(); drawMission(); drawCal(); };
+  const sd = $("#simday"); if (sd) sd.textContent = (S.off ? "Jour simulé : " : "Aujourd'hui : ") + DAYS[todayIdx()] + " " + NOW().toLocaleDateString("fr-FR") + " · jour " + dayNum() + " du programme";
 }
 
-let tab = "milieu";
+// ---------- panneaux ----------
+let tab = "semaine", chap = 0, cat = "Maîtrise du ballon";
+function exoCard(id){
+  const e = EXO[id], lv = (S.prof && S.prof.lvl) ?? 1;
+  return `<div class="exo">${svgOf(e.k)}<div class="exo-b"><span class="tag">${esc(e.cat)}</span><h4>${esc(e.n)}</h4>
+    <ol>${e.how.map(x => `<li>${esc(x)}</li>`).join("")}</ol>
+    <div class="lv">${["Débutant","Moyen","Avancé"].map((l, i) => `<span class="${i === lv ? "me" : ""}"><b>${l}</b>${esc(e.r[i])}</span>`).join("")}</div>
+    ${e.err.length ? `<p class="err"><b>Erreur fréquente :</b> ${esc(e.err.join(" · "))}</p>` : ""}</div></div>`;
+}
+function livreHTML(){
+  const L = LIVRE[S.dom], c = L[chap];
+  const nav = `<div class="chaps">${L.map((x, i) => `<button class="chap" type="button" data-c="${i}" aria-pressed="${i === chap}"><b>${i + 1}</b> ${esc(x.t)}</button>`).join("")}</div>`;
+  const body = c.s.map((s, si) => {
+    const todo = s.todo ? `<div class="todo"><b>À faire</b>${s.todo.map((t, ti) => { const id = `td-${chap}-${si}-${ti}`; return `<label class="ck"><input type="checkbox" id="${id}" ${S.todo[id] ? "checked" : ""}> ${esc(t)}</label>`; }).join("")}</div>` : "";
+    const fig = s.k ? `<div class="secfig">${svgOf(s.k)}</div>` : "";
+    return `<section class="sec ${s.k ? "withfig" : ""}">${fig}<div><h3>${esc(s.h)}</h3><ul>${s.p.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+      ${s.ex ? `<div class="exbox"><b>Exemple</b> ${esc(s.ex)}</div>` : ""}${todo}</div>
+      ${s.e ? `<div class="exos">${s.e.map(exoCard).join("")}</div>` : ""}</section>`;
+  }).join("");
+  return `${nav}<h3 class="ctitle">Chapitre ${chap + 1} · ${esc(c.t)}</h3>${body}
+    <div class="row"><button class="btn ghost" id="cprev" type="button" ${chap === 0 ? "disabled" : ""}>◀ Chapitre précédent</button><button class="btn" id="cnext" type="button" ${chap === L.length - 1 ? "disabled" : ""}>Chapitre suivant ▶</button></div>`;
+}
+function testsHTML(){
+  return `<h3 style="margin-top:22px">Mes tests</h3><p class="note">Fais ces 4 tests au début, puis toutes les 4 semaines. Compare-toi à toi-même.</p>
+    <div class="tests">${TESTS.map(([id, n, u, low]) => { const v = S.tests[id] || [], best = v.length ? (low ? Math.min(...v.map(x => x.v)) : Math.max(...v.map(x => x.v))) : null;
+      return `<div class="test"><b>${esc(n)}</b><span class="note">${v.length ? `1er : ${v[0].v} ${u} · record : ${best} ${u} · ${v.length} mesure(s)` : "Pas encore de mesure"}</span>
+        <div class="row"><input type="number" inputmode="decimal" step="0.1" min="0" id="tv-${id}" placeholder="${u}" style="max-width:130px"><button class="btn ghost" type="button" data-test="${id}">Enregistrer</button></div></div>`; }).join("")}</div>`;
+}
+function calcHTML(){
+  const c = S.calc || {cout: 3000, prix: 5000, fixes: 300000, ventes: 200, dev: "GNF"};
+  return `<h3>Calculateur : prix, marge, rentabilité</h3><p class="note">Exemple pré-rempli (un petit commerce de jus) : remplace par tes vrais chiffres.</p>
+    <div class="calc">
+      <label>Coût pour 1 produit<input type="number" id="c-cout" min="0" value="${c.cout}"></label>
+      <label>Prix de vente<input type="number" id="c-prix" min="0" value="${c.prix}"></label>
+      <label>Frais fixes du mois (loyer, transport, matériel…)<input type="number" id="c-fixes" min="0" value="${c.fixes}"></label>
+      <label>Ventes prévues par mois<input type="number" id="c-ventes" min="0" value="${c.ventes}"></label>
+      <label>Monnaie<select id="c-dev">${["GNF","FCFA","€","$"].map(d => `<option ${d === c.dev ? "selected" : ""}>${d}</option>`).join("")}</select></label>
+    </div><div class="res" id="c-res"></div>`;
+}
+function drawCalc(){
+  const g = id => Math.max(0, +$(id).value || 0), c = {cout: g("#c-cout"), prix: g("#c-prix"), fixes: g("#c-fixes"), ventes: g("#c-ventes"), dev: $("#c-dev").value};
+  S.calc = c; save();
+  const f = n => Math.round(n).toLocaleString("fr-FR") + " " + c.dev, m = c.prix - c.cout, tx = c.prix ? m / c.prix * 100 : 0, ben = m * c.ventes - c.fixes, seuil = m > 0 ? Math.ceil(c.fixes / m) : null;
+  const max = Math.max(c.ventes, seuil || 0, 1), w = x => Math.min(100, x / max * 100);
+  $("#c-res").innerHTML = `<div class="kpis"><div><span>Marge par produit</span><b class="${m > 0 ? "" : "bad"}">${f(m)}</b><small>${tx.toFixed(0)} % du prix</small></div>
+    <div><span>Bénéfice du mois</span><b class="${ben >= 0 ? "" : "bad"}">${f(ben)}</b><small>${c.ventes} ventes − frais fixes</small></div>
+    <div><span>Ventes pour couvrir tes frais</span><b>${seuil === null ? "—" : seuil}</b><small>par mois (seuil de rentabilité)</small></div></div>
+    ${seuil !== null ? `<div class="bar"><div class="fill" style="width:${w(c.ventes)}%"></div><div class="mark" style="left:${w(seuil)}%"><span>seuil ${seuil}</span></div></div>` : ""}
+    <p class="coachsays">${m <= 0 ? "⚠️ Tu vends à perte : ton prix est inférieur ou égal à ton coût. Augmente le prix ou baisse le coût." : seuil > c.ventes ? `Avec ${c.ventes} ventes, tu ne couvres pas encore tes frais : il t'en faut au moins ${seuil}. Vends plus, augmente un peu le prix, ou réduis les frais fixes.` : tx < 20 ? "Ta marge est faible (moins de 20 %). Le moindre imprévu peut te mettre en perte : vois si tu peux réduire le coût ou monter le prix." : "Bon équilibre. Garde une partie du bénéfice pour réinvestir (stock, matériel) et une petite réserve."}</p>`;
+}
 function drawPanel(){
   document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.t === tab));
+  $("#tab-outils").textContent = S.dom === "foot" ? "Exercices & tests" : "Calculateur";
   const D = DATA[S.dom], P = $("#panel");
   if (tab === "milieu") {
     P.innerHTML = `<h3>Comment ça marche vraiment</h3><ol class="steps">${D.milieu.steps.map(([k,t,x])=>`<li><span class="k">${k}</span><div><b>${esc(t)}</b><br>${esc(x)}</div></li>`).join("")}</ol>
       <h3 style="margin-top:18px">Ce qui fait la différence</h3><ul>${D.milieu.look.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
       <div class="warn"><b>Attention.</b> ${esc(D.milieu.warn)}</div>`;
   } else if (tab === "semaine") {
-    const i = todayIdx(), w = week();
-    P.innerHTML = `<h3>${S.ai && S.ai.dom === S.dom ? "Ta semaine personnalisée" : "Ta semaine type"}</h3>
-      <p class="note">${S.dom==="foot"?"Toujours 10 minutes d'échauffement. Douleur = tu t'arrêtes.":"Une petite action par jour vaut mieux qu'un grand plan jamais commencé."}</p>
-      <div class="week">${w.map(([t,demo,a],k)=>`<div class="wrow ${k===i?"now":""}"><span class="d">${DAYS[k]}</span><div><b>${esc(t)}</b><br>${a.map(esc).join(" · ")}<br><button class="seebtn" type="button" data-k="${k}">▶ Voir les gestes</button></div><div class="dayacts" id="da-${k}" hidden></div></div>`).join("")}</div>
+    const i = todayIdx(), w = week(), ph = phase();
+    P.innerHTML = `<h3>Semaine ${ph.w} : ${esc(ph.t)}</h3><p class="note">${esc(ph.x)} ${S.dom === "foot" ? "Toujours l'échauffement. Douleur = tu t'arrêtes." : "Une action par jour, et tu avances."}</p>
+      <div class="week">${w.map(([t, items], k) => `<div class="wrow ${k === i ? "now" : ""}"><span class="d">${DAYS[k]}</span><div><b>${esc(t)}</b><br>${items.map(x => esc(x.t)).join(" · ")}<br><button class="seebtn" type="button" data-k="${k}">▶ Voir les gestes</button></div><div class="dayacts" id="da-${k}" hidden></div></div>`).join("")}</div>
       <div class="row" id="ai-row" hidden><button class="btn" id="ai-btn" type="button">Personnaliser avec le coach IA</button><span class="note" id="ai-note"></span></div>
-      ${S.ai && S.ai.dom === S.dom && Array.isArray(S.ai.conseils) ? `<h3 style="margin-top:16px">Les conseils de ton coach</h3><ul>${S.ai.conseils.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>` : ""}`;
-    P.querySelectorAll(".seebtn").forEach(b => b.onclick = () => { const k = +b.dataset.k, box = $("#da-" + k), [, demo, a] = week()[k];
-      if (box.hidden) { box.innerHTML = actCards(a, demo); box.hidden = false; b.textContent = "▼ Masquer les gestes"; } else { box.hidden = true; box.innerHTML = ""; b.textContent = "▶ Voir les gestes"; } });
+      ${S.ai && S.ai.dom === S.dom ? `<div class="row"><button class="btn ghost" id="ai-off" type="button">Revenir au programme du livre</button></div>${Array.isArray(S.ai.conseils) ? `<h3 style="margin-top:16px">Les conseils de ton coach</h3><ul>${S.ai.conseils.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>` : ""}` : ""}`;
+    P.querySelectorAll(".seebtn").forEach(b => b.onclick = () => { const k = +b.dataset.k, box = $("#da-" + k);
+      if (box.hidden) { box.innerHTML = actCards(week()[k][1]); box.hidden = false; b.textContent = "▼ Masquer les gestes"; } else { box.hidden = true; box.innerHTML = ""; b.textContent = "▶ Voir les gestes"; } });
+    const off = $("#ai-off"); if (off) off.onclick = () => { S.ai = null; save(); drawMission(); drawPanel(); };
     wireAI();
+  } else if (tab === "livre") {
+    P.innerHTML = livreHTML();
+    P.querySelectorAll(".chap").forEach(b => b.onclick = () => { chap = +b.dataset.c; drawPanel(); P.scrollIntoView({block: "start"}); });
+    $("#cprev").onclick = () => { chap--; drawPanel(); P.scrollIntoView({block: "start"}); };
+    $("#cnext").onclick = () => { chap++; drawPanel(); P.scrollIntoView({block: "start"}); };
+    P.querySelectorAll(".todo input").forEach(c => c.onchange = () => { S.todo[c.id] = c.checked; save(); });
+  } else if (tab === "outils") {
+    if (S.dom === "foot") {
+      const cats = [...new Set(Object.values(EXO).map(e => e.cat))];
+      P.innerHTML = `<h3>Tous les exercices (${Object.keys(EXO).length})</h3><div class="chips">${cats.map(c => `<button class="chip ${c === cat ? "on" : ""}" type="button" data-cat="${esc(c)}">${esc(c)}</button>`).join("")}</div>
+        <div class="exos">${Object.keys(EXO).filter(id => EXO[id].cat === cat).map(exoCard).join("")}</div>${testsHTML()}`;
+      P.querySelectorAll("[data-cat]").forEach(b => b.onclick = () => { cat = b.dataset.cat; drawPanel(); });
+      P.querySelectorAll("[data-test]").forEach(b => b.onclick = () => { const id = b.dataset.test, v = parseFloat($("#tv-" + id).value); if (!(v > 0)) return; (S.tests[id] = S.tests[id] || []).push({v, d: dkey(NOW())}); save(); drawPanel(); });
+    } else {
+      P.innerHTML = calcHTML(); P.querySelectorAll(".calc input, .calc select").forEach(x => x.oninput = drawCalc); drawCalc();
+    }
   } else if (tab === "histoires") {
     P.innerHTML = `<h3>Ils étaient là où tu es</h3><div class="story">${D.stories.map(([j,n,x])=>`<div><div class="j">${esc(j)}</div><b>${esc(n)}</b><br><span class="note">${esc(x)}</span></div>`).join("")}</div>
       <p class="note" style="margin-top:12px">Retrouve leurs histoires complètes dans la série « Ils ont failli abandonner » sur Mindset 24.</p>`;
   } else {
-    P.innerHTML = `<h3>Pose ta question au coach</h3><div class="chat" id="chat"></div>
-      <div class="chips" id="chips">${(S.dom==="foot"?["J'ai raté mon essai, je fais quoi ?","Comment devenir plus rapide ?","Je stresse avant les matchs"]:["Comment trouver mes premiers clients ?","Comment fixer mon prix ?","Je n'ai pas d'argent pour commencer"]).map(q=>`<button class="chip" type="button">${esc(q)}</button>`).join("")}</div>
+    P.innerHTML = `<h3>Pose ta question au coach</h3><p class="note">Presque tout est dans « Le livre ». Le coach est là pour confirmer ou t'aider sur un cas précis.</p><div class="chat" id="chat"></div>
+      <div class="chips" id="chips">${(S.dom==="foot"?["J'ai raté mon essai, je fais quoi ?","Comment devenir plus rapide ?","Je stresse avant les matchs","Comment améliorer mon pied gauche ?"]:["Comment trouver mes premiers clients ?","Comment fixer mon prix ?","Je n'ai pas d'argent pour commencer","Un client dit que c'est cher"]).map(q=>`<button class="chip" type="button">${esc(q)}</button>`).join("")}</div>
       <form id="cf" style="display:flex;padding:0;border:0;background:none;margin-top:10px;gap:8px;flex-wrap:wrap"><input type="text" id="q" maxlength="400" placeholder="Écris ta question…" style="flex:1 1 220px"><button class="btn" type="submit" id="send">Envoyer</button></form>
       <p class="note" id="cnote"></p>`;
     wireChat();
   }
 }
 document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.dataset.t; drawPanel(); });
-
 function showPlan(){
   if (!S.dom || !S.prof) return;
   $("#setup").hidden = true; $("#plan").hidden = false;
-  $("#dom-name").textContent = DATA[S.dom].name;
+  $("#dom-name").textContent = DATA[S.dom].name; chap = 0;
   drawMission(); drawCal(); drawPanel(); window.scrollTo(0,0);
 }
 
-// ---------- coach IA (Claude) ----------
 let sample = null;
 const ready = (window.claude && window.claude.use) ? window.claude.use("sample").then(s => { sample = s; if (tab==="semaine"||tab==="coach") drawPanel(); }).catch(()=>{}) : null;
 const ERR = {not_granted:"Le coach IA n'est pas autorisé sur cette page.",rate_limited:"Trop de questions d'un coup : réessaie dans un moment.",refused:"Je ne peux pas répondre à ça. Pose une autre question.",session_expired:"Reconnecte-toi pour utiliser le coach.",sampling_disabled:"Le coach IA n'est pas disponible sur ce compte."};
@@ -485,7 +792,7 @@ function wireAI(){
   $("#ai-btn").onclick = async () => {
     const b = $("#ai-btn"); b.disabled = true; $("#ai-note").textContent = "Le coach prépare ta semaine… (30 s à 1 min)";
     try {
-      const r = await sample.json(`${RULES}\n\nProfil : ${profileText()}\n\nCrée la semaine d'entraînement/d'actions de cette personne, du lundi au dimanche, adaptée à son profil et à son objectif. Réponds UNIQUEMENT avec un objet JSON : {"semaine":[{"titre":"2-3 mots","actions":["action courte et concrète", "..."]} x7 exactement], "conseils":["3 à 5 conseils courts"]}. 2 à 4 actions par jour, chacune moins de 110 caractères, avec les quantités (répétitions, minutes, nombre de personnes à contacter…).`, {cache:false});
+      const r = await sample.json(`${RULES}\n\nProfil : ${profileText()}\n\nCrée la semaine d'entraînement/d'actions de cette personne (foot : échauffement, technique, plots, physique au poids du corps, vitesse/endurance, retour au calme ; business : une action concrète de coach par jour), du lundi au dimanche, adaptée à son profil et à son objectif. Réponds UNIQUEMENT avec un objet JSON : {"semaine":[{"titre":"2-3 mots","actions":["action courte et concrète", "..."]} x7 exactement], "conseils":["3 à 5 conseils courts"]}. 2 à 4 actions par jour, chacune moins de 110 caractères, avec les quantités (répétitions, minutes, nombre de personnes à contacter…).`, {cache:false});
       if (!r || !Array.isArray(r.semaine) || r.semaine.length !== 7) throw {code:"invalid_json"};
       S.ai = {dom:S.dom, semaine:r.semaine, conseils:Array.isArray(r.conseils)?r.conseils.map(String).slice(0,5):[]}; save();
       drawMission(); drawPanel();
@@ -545,7 +852,7 @@ function wireChat(){
 }
 
 $("#code-show").onclick = () => {
-  try { const c = "M24-" + btoa(unescape(encodeURIComponent(JSON.stringify({dom:S.dom, prof:S.prof, done:S.done, start:S.start}))));
+  try { const c = "M24-" + btoa(unescape(encodeURIComponent(JSON.stringify({dom:S.dom, prof:S.prof, done:S.done, start:S.start, tests:S.tests, todo:S.todo}))));
     $("#code-out").value = c; $("#code-out").hidden = false; $("#code-copy").hidden = false; $("#code-out").select(); } catch(e) {}
 };
 $("#code-copy").onclick = async () => { try { await navigator.clipboard.writeText($("#code-out").value); $("#code-note").textContent = "Code copié."; } catch(e) { $("#code-note").textContent = "Sélectionne le code et copie-le à la main."; } };
@@ -553,7 +860,7 @@ $("#code-load").onclick = () => {
   try { const v = $("#code-in").value.trim().replace(/^M24-/, "");
     const o = JSON.parse(decodeURIComponent(escape(atob(v))));
     if (!DATA[o.dom] || !o.prof || typeof o.done !== "object") throw 0;
-    S.dom = o.dom; S.prof = o.prof; S.start = o.start || S.start || dkey(NOW()); S.done = Object.assign({}, S.done, o.done); S.ai = null; save();
+    S.dom = o.dom; S.prof = o.prof; S.start = o.start || S.start || dkey(NOW()); S.tests = o.tests || S.tests; S.todo = o.todo || S.todo; S.done = Object.assign({}, S.done, o.done); S.ai = null; save();
     $("#code-note").textContent = "Progression récupérée !"; $("#code-in").value = ""; pickDom(S.dom); showPlan();
   } catch(e) { $("#code-note").textContent = "Ce code n'est pas valide. Vérifie qu'il est complet."; }
 };
@@ -563,7 +870,7 @@ $("#t-next").onclick = () => shift(1);
 $("#t-prev").onclick = () => shift(-1);
 $("#t-week").onclick = () => shift(7);
 $("#t-real").onclick = () => { S.off = 0; save(); drawMission(); drawCal(); drawPanel(); };
-$("#t-wipe").onclick = () => { const b = $("#t-wipe"); if (b.dataset.ok) { try { localStorage.removeItem("m24coach"); } catch(e) {} S = {dom:null, prof:null, done:{}, ai:null, off:0, start:null}; turns = []; b.dataset.ok = ""; b.textContent = "Tout effacer"; $("#plan").hidden = true; $("#setup").hidden = false; $("#f").hidden = true; document.querySelectorAll(".pick").forEach(x => x.setAttribute("aria-pressed","false")); window.scrollTo(0,0); } else { b.dataset.ok = "1"; b.textContent = "Sûr ? Clique encore"; } };
+$("#t-wipe").onclick = () => { const b = $("#t-wipe"); if (b.dataset.ok) { try { localStorage.removeItem("m24coach"); } catch(e) {} S = {dom:null, prof:null, done:{}, ai:null, off:0, start:null, tests:{}, todo:{}}; turns = []; b.dataset.ok = ""; b.textContent = "Tout effacer"; $("#plan").hidden = true; $("#setup").hidden = false; $("#f").hidden = true; document.querySelectorAll(".pick").forEach(x => x.setAttribute("aria-pressed","false")); window.scrollTo(0,0); } else { b.dataset.ok = "1"; b.textContent = "Sûr ? Clique encore"; } };
 if (S.dom && S.prof) { if (!S.start) { S.start = dkey(NOW()); save(); } pickDom(S.dom); showPlan(); }
 }
 </script>

@@ -29,3 +29,10 @@ Le programme avance par cycles de 4 semaines (foot : bases → volume +20 % → 
 
 ## Animations des gestes
 Chaque action du programme est illustrée par une animation SVG de la silhouette lumineuse Mindset 24 (bibliothèque `ANIM` : échauffement, sprint, départ, slalom, contrôle orienté, passes contre un mur, footing, gainage, montées de genoux, jonglage, petit match, étirements, respiration, repos, carnet ; business : offre, parler aux clients, calcul du prix, vente, publier, avis, bilan, objectif). `animFor(texte, domaine)` choisit l'animation d'après les mots de l'action (fonctionne aussi pour les semaines générées par l'IA et les réponses du coach).
+
+## Version « livre du coach » (08/12/2026)
+- `EXO` : 30 exercices de foot (catégorie, consignes, répétitions par niveau, erreur fréquente, animation). `SMALL` : remplaçants pour s'entraîner à la maison.
+- `FOOT_WEEK` : semaine type (technique, vitesse & appuis, physique, passe & frappe, endurance, match, repos & bilan), adaptée au temps (20/45/90 min), au niveau et au lieu ; cycle de 4 semaines (bases, volume, intensité, tests).
+- `BIZ_WEEKS` : parcours de 4 semaines « monter son petit business » (idée → valider → chiffres & vente → se faire connaître & fidéliser), une action par jour avec « pourquoi ».
+- `LIVRE` : 8 chapitres foot + 8 chapitres business, chaque section illustrée (animations, exemples, cases « à faire »).
+- Onglet foot « Exercices & tests » (bibliothèque filtrable + 4 tests suivis dans le temps) ; onglet business « Calculateur » (marge, bénéfice, seuil de rentabilité).
