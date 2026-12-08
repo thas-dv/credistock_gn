@@ -26,3 +26,6 @@ Pas de conseil médical, pas de promesse de contrat, de carrière ou d'argent, a
 ## Mode test
 `TEST_MODE = true` (en haut du script) affiche une barre pour simuler les jours (jour précédent / suivant / +7 jours / retour à aujourd'hui / tout effacer). En production : `TEST_MODE = false`, le programme suit le vrai calendrier, un jour à la fois.
 Le programme avance par cycles de 4 semaines (foot : bases → volume +20 % → intensité → tests ; business : offre → premiers clients → améliorer → bilan).
+
+## Animations des gestes
+Chaque action du programme est illustrée par une animation SVG de la silhouette lumineuse Mindset 24 (bibliothèque `ANIM` : échauffement, sprint, départ, slalom, contrôle orienté, passes contre un mur, footing, gainage, montées de genoux, jonglage, petit match, étirements, respiration, repos, carnet ; business : offre, parler aux clients, calcul du prix, vente, publier, avis, bilan, objectif). `animFor(texte, domaine)` choisit l'animation d'après les mots de l'action (fonctionne aussi pour les semaines générées par l'IA et les réponses du coach).

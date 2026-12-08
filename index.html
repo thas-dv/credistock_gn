@@ -46,6 +46,14 @@ select,input[type=text],textarea{font:16px Figtree,sans-serif;background:var(--b
 .demo svg{position:absolute;inset:0;width:100%;height:100%}
 .streak{display:flex;align-items:baseline;gap:10px;margin-top:18px}
 .streak .n{font-family:Anton,sans-serif;font-size:56px;color:var(--gold);line-height:1}
+.acts{display:grid;gap:10px;margin:10px 0 14px}
+.act{background:#0d1430;border-radius:14px;overflow:hidden}
+.act svg{display:block;width:100%;height:auto;aspect-ratio:320/170}
+.act p{margin:0;padding:8px 12px 10px;font-weight:600}
+.dayacts{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:10px;margin-top:8px}
+.seebtn{all:unset;cursor:pointer;font-weight:800;color:var(--gold);font-size:14px;margin-top:4px;display:inline-block}
+.seebtn:focus-visible{outline:3px solid var(--org)}
+.msg svg{display:block;width:100%;max-width:340px;margin-top:8px;border-radius:10px;background:#0d1430}
 .cal,.cal-l{max-width:420px}
 .testbar{background:#2b1a05;border:2px dashed var(--org);border-radius:14px;padding:10px 12px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .testbar b{color:var(--org)}
@@ -175,14 +183,123 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const DAYS = ["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
 
-const DEMO = {
-  sprint:`<svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid meet"><rect y="132" width="320" height="38" fill="#14402b"/><g fill="#ff8a16"><path d="M30 132l8-16 8 16z"/><path d="M270 132l8-16 8 16z"/></g><g class="an-run"><g fill="#fff6d8" class="glow"><circle cx="40" cy="62" r="9"/><path d="M33 72h14l4 30h-22z"/><rect class="leg" x="33" y="100" width="6" height="30" rx="3"/><rect class="leg leg2" x="41" y="100" width="6" height="30" rx="3"/></g></g><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Sprint entre deux plots</text></svg>`,
-  dribble:`<svg viewBox="0 0 320 170"><rect y="132" width="320" height="38" fill="#14402b"/><g fill="#ff8a16">${[70,130,190,250].map(x=>`<path d="M${x} 132l7-14 7 14z"/>`).join("")}</g><g class="an-zig"><circle cx="40" cy="124" r="8" fill="#f6c03c"/></g><g fill="#fff6d8" class="glow"><circle cx="30" cy="70" r="9"/><path d="M23 80h14l4 26h-22z"/><rect class="leg" x="23" y="104" width="6" height="26" rx="3"/><rect class="leg leg2" x="31" y="104" width="6" height="26" rx="3"/></g><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Conduite de balle en slalom</text></svg>`,
-  mur:`<svg viewBox="0 0 320 170"><rect y="132" width="320" height="38" fill="#14402b"/><rect x="270" y="40" width="34" height="92" fill="#6b5a4a"/><g fill="#fff6d8" class="glow"><circle cx="70" cy="70" r="9"/><path d="M63 80h14l4 26h-22z"/><rect x="63" y="104" width="6" height="26" rx="3"/><rect class="leg" x="71" y="104" width="6" height="26" rx="3"/></g><g class="an-wall"><circle cx="100" cy="124" r="8" fill="#f6c03c"/></g><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Passes contre un mur</text></svg>`,
-  endu:`<svg viewBox="0 0 320 170"><ellipse cx="160" cy="110" rx="140" ry="44" fill="none" stroke="#2a3766" stroke-width="16"/><g class="an-run"><circle cx="40" cy="150" r="7" fill="#f6c03c"/></g><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Footing régulier, tu peux parler en courant</text></svg>`,
-  repos:`<svg viewBox="0 0 320 170"><circle cx="250" cy="50" r="22" fill="#f6c03c" class="glow"/><g fill="#fff6d8"><circle cx="110" cy="104" r="9"/><path d="M100 114h60v14h-60z"/></g><text x="150" y="160" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Récupérer fait partie de l'entraînement</text></svg>`,
-  biz:`<svg viewBox="0 0 320 170"><rect x="40" y="40" width="80" height="110" rx="14" fill="#24305c"/><rect x="50" y="54" width="60" height="70" rx="6" fill="#0b1020"/><g class="glow"><rect x="58" y="64" width="44" height="8" rx="4" fill="#f6c03c"/><rect x="58" y="80" width="30" height="8" rx="4" fill="#aab3cf"/></g><path d="M160 130 200 96l30 16 50-56" stroke="#f6c03c" stroke-width="6" fill="none" stroke-linecap="round"/><text x="160" y="24" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree">Une petite action par jour</text></svg>`
+// ---------- animations : la silhouette lumineuse montre chaque action ----------
+const CREAM = "#fff6d8", GOLDC = "#f6c03c", ORG = "#ff8a16";
+const rv = (v, d) => v && v.includes(";") ? `<animateTransform attributeName="transform" type="rotate" values="${v}" dur="${d}s" repeatCount="indefinite"/>` : "";
+const r0 = v => String(v).split(";")[0];
+function limb(px, py, v, len, d, child, w){
+  return `<g transform="translate(${px} ${py})"><g transform="rotate(${r0(v)})">${rv(v, d)}<line x2="0" y2="${len}" stroke-width="${w||9}"/>${child||""}</g></g>`;
+}
+// silhouette de profil (face à droite). Angles : 0 = vers le bas, négatif = vers l'avant. o.mv = "x0,y0;x1,y1" déplacement
+function FIG(o){
+  const d = o.d || 0.6, L = o.lean ?? 0;
+  const leg = (th, kn) => limb(0, 0, th, 19, d, limb(0, 19, kn, 19, d));
+  const arm = (a, e) => limb(0, -32, a, 15, d, limb(0, 15, e || "0", 14, d, "", 8), 8);
+  const body = `<g transform="rotate(${r0(L)})">${rv(String(L), d)}
+      <g opacity=".55">${arm(o.la || "20", o.le)}</g>
+      <line y2="-36" stroke-width="11"/><circle cy="-47" r="9" fill="${CREAM}" stroke="none"/>
+      ${arm(o.ra || "-20", o.re)}</g>`;
+  const inner = `<g stroke="${CREAM}" stroke-linecap="round" fill="none"><g opacity=".55">${leg(o.lt || "6", o.lk || "0")}</g>${body}${leg(o.rt || "-6", o.rk || "0")}</g>`;
+  const bob = o.bob ? `<animateTransform attributeName="transform" type="translate" values="${o.bob}" dur="${d}s" repeatCount="indefinite"/>` : "";
+  const mv = o.mv ? `<animateTransform attributeName="transform" type="translate" values="${abs(o.mv, o.x, o.y)}" dur="${o.md || 3}s" repeatCount="indefinite"/>` : "";
+  const flip = o.flip ? " scale(-1 1)" : "";
+  return `<g transform="translate(${o.x} ${o.y})">${mv}<g transform="scale(${o.s || 1})${flip}"><g>${bob}${inner}</g></g></g>`;
+}
+const RUN = d => ({d, lean: 14, lt: "-40;35;-40", lk: "15;75;15", rt: "35;-40;35", rk: "75;15;75", la: "40;-45;40", le: "-70", ra: "-45;40;-45", re: "-70", bob: "0 0;0 -4;0 0;0 -4;0 0"});
+const ground = (c = "#14402b") => `<rect y="140" width="320" height="30" fill="${c}"/>`;
+const cone = x => `<path d="M${x - 7} 140l7-15 7 15z" fill="${ORG}"/>`;
+const abs = (mv, x, y) => mv.split(";").map(q => { const [a, b] = q.trim().split(/\s+/).map(Number); return `${x + a} ${y + (b || 0)}`; }).join(";");
+const ball = (x, y, mv, dur) => `<g transform="translate(${x} ${y})">${mv ? `<animateTransform attributeName="transform" type="translate" values="${abs(mv, x, y)}" dur="${dur}s" repeatCount="indefinite"/>` : ""}<circle r="7" fill="${GOLDC}"/></g>`;
+const cap = t => `<text x="160" y="22" fill="#aab3cf" font-size="14" text-anchor="middle" font-family="Figtree,sans-serif">${t}</text>`;
+const big = (t, x, y, c = GOLDC, sz = 22) => `<text x="${x}" y="${y}" fill="${c}" font-size="${sz}" text-anchor="middle" font-family="Anton,Impact,sans-serif">${t}</text>`;
+const pop = (vals, dur) => `<animate attributeName="opacity" values="${vals}" dur="${dur}s" repeatCount="indefinite"/>`;
+
+const ANIM = {
+  echauf: () => cap("Échauffement : petites foulées + cercles de bras") + ground() +
+    FIG({x: 160, y: 104, d: .5, lt: "-25;10;-25", lk: "20;60;20", rt: "10;-25;10", rk: "60;20;60", la: "0;180;360", ra: "180;360;540", bob: "0 0;0 -5;0 0"}),
+  sprint: () => cap("Sprint de 20 m à fond, retour en marchant") + ground() + cone(40) + cone(280) +
+    FIG({x: 0, y: 104, ...RUN(.34), mv: "45 0;270 0;270 0", md: 2.2}) + big("20 m", 160, 160, "#cfe8d8", 16),
+  depart: () => cap("Départ : au signal, tu te lèves et tu pars") + ground() + cone(270) +
+    FIG({x: 0, y: 104, d: .34, lean: "55;14;14", lt: "-80;35;-40", lk: "120;75;15", rt: "30;-40;35", rk: "100;15;75", la: "60;-45;40", ra: "-30;40;-45", mv: "50 14;50 0;250 0;250 0", md: 2.4}),
+  slalom: () => cap("Conduite de balle en slalom entre les plots") + ground() + [80, 130, 180, 230].map(cone).join("") +
+    FIG({x: 0, y: 104, ...RUN(.5), lean: 18, mv: "30 0;260 0", md: 4}) + ball(0, 133, "52 0;84 -8;105 0;134 -8;155 0;184 -8;205 0;234 -8;282 0", 4),
+  controle: () => cap("Contrôle orienté : la balle arrive, tu la pousses de côté") + ground() +
+    FIG({x: 120, y: 104, d: 1.6, lean: "0;0;10;0", rt: "0;0;-55;0", rk: "0;0;15;0", la: "15", ra: "-15"}) +
+    ball(0, 133, "300 0;140 0;135 0;60 0;60 0", 1.6),
+  mur: () => cap("Passes contre un mur, pied droit puis pied gauche") + ground() + `<rect x="276" y="44" width="30" height="96" fill="#6b5a4a"/>` +
+    FIG({x: 90, y: 104, d: 1.2, lean: "0;8;0;0", rt: "10;-55;10;10", rk: "40;10;40;40", la: "20", ra: "-30"}) + ball(0, 133, "112 0;270 0;112 0", 1.2),
+  footing: () => cap("Footing : allure tranquille, tu peux parler") + `<g>${[0, 1, 2, 3].map(i => `<g transform="translate(${i * 110} 0)"><animateTransform attributeName="transform" type="translate" values="${i * 110} 0;${i * 110 - 110} 0" dur="1.6s" repeatCount="indefinite"/><circle cx="40" cy="96" r="18" fill="#1f5a3a"/><rect x="37" y="110" width="6" height="30" fill="#3a2a1a"/></g>`).join("")}</g>` + ground() +
+    FIG({x: 150, y: 104, ...RUN(.6), lean: 8}),
+  gainage: () => cap("Gainage (planche) : corps droit, ventre serré") + ground() +
+    `<g stroke="${CREAM}" stroke-linecap="round"><line x1="98" y1="116" x2="236" y2="134" stroke-width="11"/><line x1="98" y1="116" x2="104" y2="139" stroke-width="8"/><line x1="104" y1="139" x2="130" y2="139" stroke-width="8"/><line x1="236" y1="134" x2="244" y2="139" stroke-width="9"/></g><circle cx="88" cy="108" r="9" fill="${CREAM}"/>` +
+    big("30 s", 260, 70, GOLDC, 34) + `<circle cx="260" cy="58" r="30" fill="none" stroke="${GOLDC}" stroke-width="4" stroke-dasharray="188" stroke-dashoffset="188"><animate attributeName="stroke-dashoffset" values="188;0" dur="3s" repeatCount="indefinite"/></circle>`,
+  genoux: () => cap("Montées de genoux sur place") + ground() +
+    FIG({x: 160, y: 104, d: .4, lt: "-85;5;-85", lk: "90;5;90", rt: "5;-85;5", rk: "5;90;5", la: "40;-50;40", le: "-80", ra: "-50;40;-50", re: "-80", bob: "0 0;0 -4;0 0"}),
+  jongle: () => cap("Jonglages : bats ton record chaque semaine") + ground() +
+    FIG({x: 150, y: 104, d: .8, rt: "-6;-45;-6", rk: "0;10;0", la: "30", ra: "-30"}) + ball(0, 0, "174 118;178 60;174 118", .8),
+  match: () => cap("Petit match : passe, déplace-toi, parle") + ground() +
+    FIG({x: 80, y: 104, d: 1.4, rt: "-6;-50;-6;-6", la: "20", ra: "-20"}) + FIG({x: 240, y: 104, d: 1.4, flip: true, rt: "-6;-6;-6;-50", la: "20", ra: "-20"}) +
+    ball(0, 133, "100 0;220 0;220 0;100 0", 1.4),
+  stretch: () => cap("Étirements doux, respiration lente") + ground() +
+    FIG({x: 160, y: 104, d: 3, lean: "0;-20;0;20;0", la: "180;200;180;160;180", ra: "180;200;180;160;180", lt: "8", rt: "-8"}),
+  respire: () => cap("Inspire 4 s… expire 4 s") + ground() + `<circle cx="160" cy="70" r="30" fill="none" stroke="${GOLDC}" stroke-width="4"><animate attributeName="r" values="22;48;22" dur="8s" repeatCount="indefinite"/></circle>` +
+    FIG({x: 160, y: 104, d: 8, la: "15;30;15", ra: "-15;-30;-15"}),
+  repos: () => cap("Repos : dors bien, bois de l'eau") + ground("#1b2547") +
+    `<rect x="80" y="122" width="130" height="16" rx="6" fill="#24305c"/><g stroke="${CREAM}" stroke-linecap="round"><line x1="98" y1="116" x2="190" y2="116" stroke-width="11"/></g><circle cx="88" cy="112" r="9" fill="${CREAM}"/>` +
+    big("z", 120, 92, GOLDC, 18).replace("<text", `<text opacity="0"`).replace("</text>", pop("0;1;0", 2) + "</text>") + big("Z", 136, 74, GOLDC, 26).replace("</text>", pop("0;0;1;0", 2) + "</text>") +
+    `<rect x="250" y="96" width="22" height="44" rx="6" fill="#5aa7ff"/><rect x="255" y="88" width="12" height="10" fill="#cfe2ff"/>`,
+  carnet: () => cap("Écris ton bilan dans un carnet") + ground("#1b2547") +
+    FIG({x: 120, y: 112, d: 1, lt: "-80", lk: "80", rt: "-80", rk: "80", la: "-40", le: "-60", ra: "-50;-40;-50", re: "-70"}) +
+    `<rect x="160" y="90" width="70" height="50" rx="4" fill="#f4f1e8"/>` + [0, 1, 2].map(i => `<rect x="168" y="${100 + i * 12}" height="5" rx="2" fill="#24305c" width="0"><animate attributeName="width" values="0;50;50" dur="3s" begin="${i}s" repeatCount="indefinite"/></rect>`).join(""),
+  // ---- business ----
+  offre: () => cap("Écris ton offre en une phrase") + phone(`<text x="0" y="0" fill="${GOLDC}" font-size="11" font-family="Figtree"><tspan x="-34" y="-14">Je vends…</tspan><tspan x="-34" y="2">à qui…</tspan><tspan x="-34" y="18">pour quoi…</tspan></text>`) +
+    FIG({x: 230, y: 104, d: 1, flip: true, la: "-60", le: "-40", ra: "-70;-60;-70", re: "-50"}) + ground("#1b2547"),
+  parler: () => cap("Parle à 5 clients possibles chaque jour") + ground("#1b2547") +
+    FIG({x: 70, y: 104, d: 1.2, ra: "-60;-80;-60", re: "-20", la: "20"}) +
+    [150, 200, 250].map((x, i) => FIG({x, y: 104, flip: true, la: "15", ra: "-15"}) + `<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;${i * .25};${i * .25 + .05};.95;1" dur="4s" repeatCount="indefinite"/><rect x="${x - 27}" y="30" width="54" height="22" rx="8" fill="#f4f1e8"/><text x="${x}" y="46" text-anchor="middle" font-size="13" fill="#0b1020" font-family="Figtree">${["Oui !", "Combien ?", "OK"][i]}</text></g>`).join(""),
+  calcul: () => cap("Coût + marge = ton prix") + ground("#1b2547") +
+    `<rect x="40" y="50" width="70" height="88" rx="8" fill="#24305c"/><rect x="48" y="58" width="54" height="18" rx="3" fill="#0b1020"/>` + [0, 1, 2].map(r => [0, 1, 2].map(c => `<rect x="${50 + c * 18}" y="${84 + r * 17}" width="14" height="12" rx="2" fill="#3a4a80"/>`).join("")).join("") +
+    big("COÛT", 165, 80, "#aab3cf", 18) + big("+", 200, 80, CREAM, 22) + big("MARGE", 245, 80, ORG, 18) +
+    big("= PRIX", 205, 116, GOLDC, 26).replace("</text>", pop("0;0;1;1", 3) + "</text>"),
+  vente: () => cap("Ta première vente, même petite") + ground("#1b2547") +
+    FIG({x: 100, y: 104, d: 2, ra: "-20;-70;-70;-20", re: "0", la: "15"}) + FIG({x: 220, y: 104, flip: true, d: 2, ra: "-20;-20;-70;-20", la: "15"}) +
+    `<g><animateTransform attributeName="transform" type="translate" values="128 64;150 64;150 64;128 64" dur="2s" repeatCount="indefinite"/><rect width="20" height="22" rx="3" fill="${ORG}"/></g>` +
+    `<g><animateTransform attributeName="transform" type="translate" values="196 70;196 70;172 70;196 70" dur="2s" repeatCount="indefinite"/><circle r="8" fill="${GOLDC}"/></g>`,
+  publier: () => cap("Publie ton offre : photo nette + prix") + phone(`<rect x="-30" y="-28" width="60" height="40" rx="4" fill="${ORG}"/><text x="0" y="28" text-anchor="middle" font-size="12" fill="${GOLDC}" font-family="Figtree">Prix · Contact</text>`) +
+    [0, 1, 2].map(i => `<text x="${200 + i * 26}" y="120" font-size="22" fill="#ff4a3d" opacity="0">♥<animate attributeName="opacity" values="0;1;0" dur="2s" begin="${i * .6}s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -70" dur="2s" begin="${i * .6}s" repeatCount="indefinite"/></text>`).join("") + ground("#1b2547"),
+  avis: () => cap("Demande l'avis de tes clients") + ground("#1b2547") +
+    [0, 1, 2, 3, 4].map(i => `<text x="${80 + i * 40}" y="96" font-size="34" text-anchor="middle" fill="#3a4a80">★</text><text x="${80 + i * 40}" y="96" font-size="34" text-anchor="middle" fill="${GOLDC}" opacity="0">★<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;${i * .15 + .05};${i * .15 + .1};1" dur="3s" repeatCount="indefinite"/></text>`).join(""),
+  cible: () => cap("Fixe-toi un objectif clair pour la semaine") + ground("#1b2547") +
+    [44, 32, 20, 9].map((r, i) => `<circle cx="210" cy="82" r="${r}" fill="${i % 2 ? "#f4f1e8" : "#ff4a3d"}"/>`).join("") +
+    `<g><animateTransform attributeName="transform" type="translate" values="-120 0;0 0;0 0" dur="2s" repeatCount="indefinite"/><line x1="120" y1="82" x2="204" y2="82" stroke="${GOLDC}" stroke-width="5"/><path d="M204 82l-12-7v14z" fill="${GOLDC}"/></g>` +
+    FIG({x: 70, y: 104, d: 2, ra: "-60;-90;-90", re: "0", la: "20"}),
+  bilan: () => cap("Bilan : ventes, dépenses, ce qui reste") + ground("#1b2547") +
+    `<rect x="70" y="40" width="180" height="98" rx="6" fill="#f4f1e8"/>` + [30, 50, 42, 70].map((h, i) => `<rect x="${92 + i * 38}" width="24" fill="${i === 3 ? GOLDC : "#3a4a80"}" y="130" height="0"><animate attributeName="height" values="0;${h};${h}" dur="3s" repeatCount="indefinite"/><animate attributeName="y" values="130;${130 - h};${130 - h}" dur="3s" repeatCount="indefinite"/></rect>`).join("")
 };
+function phone(inner){ return `<g transform="translate(120 80)"><rect x="-44" y="-58" width="88" height="116" rx="14" fill="#24305c"/><rect x="-38" y="-48" width="76" height="92" rx="6" fill="#0b1020"/>${inner}</g>`; }
+
+const KEYS = [
+  ["carnet", ["regarde un match","ecris ton bilan"]], ["cible", ["objectif de la semaine","choisis l'objectif","fixe-toi"]], ["gainage", ["gainage","planche"]], ["echauf", ["echauff"]], ["depart", ["depart"]],
+  ["sprint", ["sprint","vitesse"]], ["slalom", ["slalom","conduite","dribble"]], ["controle", ["controle"]],
+  ["match", ["match","petit jeu","coequipier"]], ["mur", ["mur","passes","pied faible","pied gauche"]],
+  ["footing", ["footing","courir","endurance"]], ["genoux", ["genoux"]], ["jongle", ["jongl"]],
+  ["respire", ["respir","stress","inspire"]], ["stretch", ["etirement","marche 20"]], ["repos", ["repos","dors","bois de l'eau","sommeil"]],
+  ["carnet", ["bilan","ecris","note ","carnet"]],
+  ["avis", ["avis"]], ["bilan", ["compte","depense","bilan"]], ["publier", ["publie","statut","photo","whatsapp","instagram"]],
+  ["offre", ["une phrase","offre","je vends"]], ["parler", ["parle","conversation","clients","entourage","recommander"]],
+  ["calcul", ["cout","prix","marge","calcul"]], ["vente", ["vente","vends","commande"]]
+];
+function animFor(text, dom){
+  const t = text.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  for (const [k, ws] of KEYS) {
+    if (dom === "biz" && ["carnet","gainage","echauf","depart","sprint","slalom","controle","match","mur","footing","genoux","jongle","stretch","repos"].includes(k)) continue;
+    if (dom === "foot" && ["offre","calcul","vente","publier","avis","bilan"].includes(k)) continue;
+    if (ws.some(w => t.includes(w))) return k;
+  }
+  return null;
+}
+const svgOf = k => `<svg viewBox="0 0 320 170" role="img" aria-label="Démonstration animée">${ANIM[k]()}</svg>`;
+
 
 const DATA = {
   foot:{
@@ -277,12 +394,15 @@ function week(){
   });
 }
 
+function actCards(acts, demo){
+  const fb = ANIM[demo] ? demo : (S.dom === "foot" ? "echauf" : "parler");
+  return acts.map(a => { const k = animFor(a, S.dom) || fb; return `<div class="act">${svgOf(k)}<p>${esc(a)}</p></div>`; }).join("");
+}
 function missionHTML(){
   const i = todayIdx(), [t,demo,acts] = week()[i], done = !!S.done[dkey(NOW())], ph = phase();
   return `<div class="phase">Jour ${dayNum()} · Semaine ${ph.w} : ${esc(ph.t)}</div><div class="day">${DAYS[i]} · mission du jour</div><div class="t">${esc(t)}</div>
     <p class="note" style="margin:0 0 6px">${esc(ph.x)}</p>
-    <div class="demo">${DEMO[demo] || DEMO.biz}</div>
-    <ul>${acts.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>
+    <div class="acts">${actCards(acts, demo)}</div>
     <button class="btn" id="donebtn" type="button" ${done?"disabled":""}>${done?"Mission accomplie ✔":"J'ai fait ma mission"}</button>`;
 }
 
@@ -320,9 +440,11 @@ function drawPanel(){
     const i = todayIdx(), w = week();
     P.innerHTML = `<h3>${S.ai && S.ai.dom === S.dom ? "Ta semaine personnalisée" : "Ta semaine type"}</h3>
       <p class="note">${S.dom==="foot"?"Toujours 10 minutes d'échauffement. Douleur = tu t'arrêtes.":"Une petite action par jour vaut mieux qu'un grand plan jamais commencé."}</p>
-      <div class="week">${w.map(([t,,a],k)=>`<div class="wrow ${k===i?"now":""}"><span class="d">${DAYS[k]}</span><div><b>${esc(t)}</b><br>${a.map(esc).join(" · ")}</div></div>`).join("")}</div>
+      <div class="week">${w.map(([t,demo,a],k)=>`<div class="wrow ${k===i?"now":""}"><span class="d">${DAYS[k]}</span><div><b>${esc(t)}</b><br>${a.map(esc).join(" · ")}<br><button class="seebtn" type="button" data-k="${k}">▶ Voir les gestes</button></div><div class="dayacts" id="da-${k}" hidden></div></div>`).join("")}</div>
       <div class="row" id="ai-row" hidden><button class="btn" id="ai-btn" type="button">Personnaliser avec le coach IA</button><span class="note" id="ai-note"></span></div>
       ${S.ai && S.ai.dom === S.dom && Array.isArray(S.ai.conseils) ? `<h3 style="margin-top:16px">Les conseils de ton coach</h3><ul>${S.ai.conseils.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>` : ""}`;
+    P.querySelectorAll(".seebtn").forEach(b => b.onclick = () => { const k = +b.dataset.k, box = $("#da-" + k), [, demo, a] = week()[k];
+      if (box.hidden) { box.innerHTML = actCards(a, demo); box.hidden = false; b.textContent = "▼ Masquer les gestes"; } else { box.hidden = true; box.innerHTML = ""; b.textContent = "▶ Voir les gestes"; } });
     wireAI();
   } else if (tab === "histoires") {
     P.innerHTML = `<h3>Ils étaient là où tu es</h3><div class="story">${D.stories.map(([j,n,x])=>`<div><div class="j">${esc(j)}</div><b>${esc(n)}</b><br><span class="note">${esc(x)}</span></div>`).join("")}</div>
@@ -411,7 +533,7 @@ function wireChat(){
     if (!q.trim()) return;
     $("#send").disabled = true; add("me", q); turns.push({role:"user", content:q});
     const bub = add("bot", "Le coach réfléchit…");
-    if (!sample) { await new Promise(r => setTimeout(r, 500)); const a = localCoach(q); bub.textContent = a; turns.push({role:"assistant", content:a}); chat.scrollTop = chat.scrollHeight; $("#send").disabled = false; return; }
+    if (!sample) { await new Promise(r => setTimeout(r, 500)); const a = localCoach(q); bub.textContent = a; const ak = animFor(q, S.dom); if (ak) bub.insertAdjacentHTML("beforeend", svgOf(ak)); turns.push({role:"assistant", content:a}); chat.scrollTop = chat.scrollHeight; $("#send").disabled = false; return; }
     try {
       const {text} = await sample([{role:"user", content:`${RULES}\n\nProfil de la personne : ${profileText()}\nRéponds en moins de 180 mots.`}, ...turns.slice(-8)], {cache:false, onText:({text}) => { bub.textContent = text; chat.scrollTop = chat.scrollHeight; }});
       bub.textContent = text; turns.push({role:"assistant", content:text});
