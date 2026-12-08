@@ -47,6 +47,10 @@ select,input[type=text],textarea{font:16px Figtree,sans-serif;background:var(--b
 .streak{display:flex;align-items:baseline;gap:10px;margin-top:18px}
 .streak .n{font-family:Anton,sans-serif;font-size:56px;color:var(--gold);line-height:1}
 .cal,.cal-l{max-width:420px}
+.testbar{background:#2b1a05;border:2px dashed var(--org);border-radius:14px;padding:10px 12px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.testbar b{color:var(--org)}
+.testbar .btn{min-height:40px;padding:8px 12px;font-size:14px}
+.phase{display:inline-block;background:#24305c;border-radius:999px;padding:4px 10px;font-weight:800;font-size:14px;margin-bottom:6px}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}
 .cal i{aspect-ratio:1;border-radius:7px;background:#1d2850;display:block}
 .cal i.on{background:var(--gold);box-shadow:0 0 10px #f6c03c66}
@@ -125,7 +129,17 @@ footer{color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
   </form>
 </div></section>
 
-<section class="band" id="plan" hidden aria-labelledby="h-plan"><div class="wrap grid">
+<section class="band" id="plan" hidden aria-labelledby="h-plan"><div class="wrap">
+  <div class="testbar" id="testbar">
+    <b>MODE TEST</b><span id="simday" class="note" style="color:var(--ink)"></span>
+    <button class="btn ghost" id="t-prev" type="button">◀ Jour précédent</button>
+    <button class="btn" id="t-next" type="button">Jour suivant ▶</button>
+    <button class="btn ghost" id="t-week" type="button">+7 jours ▶▶</button>
+    <button class="btn ghost" id="t-real" type="button">Revenir à aujourd'hui</button>
+    <button class="btn ghost" id="t-wipe" type="button">Tout effacer</button>
+    <span class="note" style="flex-basis:100%">Réservé aux tests : en version publique, cette barre disparaît et le programme avance d'un jour à la fois.</span>
+  </div>
+</div><div class="wrap grid">
   <div>
     <div class="mission" id="mission"></div>
     <div class="streak"><span class="n" id="streak">0</span><span><b>jours d'affilée</b><br><span class="note">Ne casse pas la chaîne.</span></span></div>
@@ -209,11 +223,19 @@ const EX = {
   foot:["Être titulaire dans mon équipe","Réussir une détection dans un club de Conakry","Rendre mon pied gauche aussi fort que le droit","Courir 30 minutes sans m'arrêter","Marquer 10 buts en championnat de quartier"],
   biz:["Avoir mes 10 premiers clients","Vendre 50 jus de bissap par semaine","Lancer ma petite boutique de vêtements sur WhatsApp","Gagner ma première commande de couture","Ouvrir mon salon de coiffure à la maison"]
 };
-let S = {dom:null, prof:null, done:{}, ai:null};
+const TEST_MODE = true;   // false en production : plus de barre de test, le programme suit le vrai calendrier
+let S = {dom:null, prof:null, done:{}, ai:null, off:0, start:null};
 try { S = Object.assign(S, JSON.parse(localStorage.getItem("m24coach") || "{}")); } catch(e) {}
 const save = () => { try { localStorage.setItem("m24coach", JSON.stringify(S)); } catch(e) {} };
 const dkey = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
-const todayIdx = () => (new Date().getDay() + 6) % 7;
+const NOW = () => { const d = new Date(); if (TEST_MODE) d.setDate(d.getDate() + (S.off || 0)); return d; };
+const todayIdx = () => (NOW().getDay() + 6) % 7;
+const dayNum = () => { if (!S.start) return 1; const [y,m,d] = S.start.split("-").map(Number); const a = new Date(y, m-1, d), b = NOW(); a.setHours(12); b.setHours(12); return Math.max(1, Math.round((b - a) / 864e5) + 1); };
+const PHASES = {
+  foot:[["Les bases","Apprends les gestes, sans te presser. La qualité avant la quantité."],["Plus de volume","+20 % de répétitions sur chaque exercice, même temps de repos."],["Plus d'intensité","Chaque sprint et chaque passe à 100 %, récupération complète."],["Test et bilan","Refais tes tests (sprint 20 m, jonglages, passes du pied faible) et compare avec la semaine 1."]],
+  biz:[["Ton offre","Clarifie ce que tu vends et à qui."],["Premiers clients","Objectif : 5 conversations par jour et une première vente."],["Améliorer","Écoute les avis, ajuste ton prix et ton service."],["Bilan et cap","Compte ce que tu as vendu et fixe l'objectif du mois suivant."]]
+};
+const phase = () => { const w = Math.ceil(dayNum() / 7), i = (w - 1) % 4; return {w, cycle: Math.floor((w - 1) / 4) + 1, t: PHASES[S.dom][i][0], x: PHASES[S.dom][i][1]}; };
 
 function pickDom(dom){
   S.dom = dom;
@@ -229,7 +251,7 @@ document.querySelectorAll(".pick").forEach(b => b.onclick = () => pickDom(b.data
 $("#f").addEventListener("submit", e => {
   e.preventDefault();
   S.prof = {age:$("#age").value, lvl:+$("#lvl").value, time:+$("#time").value, mat:$("#mat").value, goal:$("#goal").value.trim()};
-  S.ai = null; save(); showPlan();
+  S.ai = null; S.start = dkey(NOW()); save(); showPlan();
 });
 $("#reset").onclick = () => { $("#plan").hidden = true; $("#setup").hidden = false; window.scrollTo(0,0); };
 
@@ -245,28 +267,34 @@ function week(){
       if (p.time === 20) a = a.slice(0,2);
       if (p.mat === "ballon") a = a.map(x => x.replace("plots","bouteilles ou cailloux"));
       if (p.age === "m16") a = a.map(x => x.replace("(planche), au sol, sans charge","(planche) au sol — pas de musculation avec des poids à ton âge"));
+      const pw = (Math.ceil(dayNum() / 7) - 1) % 4, f = [1, 1.2, 1.2, 1][pw];
+      if (f !== 1) a = a.map(x => x.replace(/(\d+)( allers| pied| fois| séries)/g, (m, n, u) => Math.round(n * f) + u));
+      if (pw === 2 && demo === "sprint") a.push("Semaine intensité : chaque sprint à 100 %, récupère complètement");
+      if (pw === 3 && demo === "dribble" && t === "Technique") a.push("Test : chronomètre un slalom et compare avec la semaine 1");
+      if (pw === 3 && demo === "sprint") a.push("Test : chronomètre ton sprint de 20 m et note le temps");
     } else if (p.time === 20) a = a.slice(0,1);
     return [t,demo,a];
   });
 }
 
 function missionHTML(){
-  const i = todayIdx(), [t,demo,acts] = week()[i], done = !!S.done[dkey(new Date())];
-  return `<div class="day">${DAYS[i]} · mission du jour</div><div class="t">${esc(t)}</div>
+  const i = todayIdx(), [t,demo,acts] = week()[i], done = !!S.done[dkey(NOW())], ph = phase();
+  return `<div class="phase">Jour ${dayNum()} · Semaine ${ph.w} : ${esc(ph.t)}</div><div class="day">${DAYS[i]} · mission du jour</div><div class="t">${esc(t)}</div>
+    <p class="note" style="margin:0 0 6px">${esc(ph.x)}</p>
     <div class="demo">${DEMO[demo] || DEMO.biz}</div>
     <ul>${acts.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>
     <button class="btn" id="donebtn" type="button" ${done?"disabled":""}>${done?"Mission accomplie ✔":"J'ai fait ma mission"}</button>`;
 }
 
 function streak(){
-  let n = 0, d = new Date();
+  let n = 0, d = NOW();
   if (!S.done[dkey(d)]) d.setDate(d.getDate()-1);
   while (S.done[dkey(d)]) { n++; d.setDate(d.getDate()-1); }
   return n;
 }
 
 function drawCal(){
-  const now = new Date(), start = new Date(now); start.setDate(now.getDate() - todayIdx() - 21);
+  const now = NOW(), start = new Date(now); start.setDate(now.getDate() - todayIdx() - 21);
   let h = "";
   for (let k = 0; k < 28; k++) { const d = new Date(start); d.setDate(start.getDate()+k);
     const key = dkey(d); h += `<i class="${S.done[key]?"on":""} ${key===dkey(now)?"today":""}" title="${key}"></i>`; }
@@ -276,7 +304,8 @@ function drawCal(){
 function drawMission(){
   $("#mission").innerHTML = missionHTML();
   const b = $("#donebtn");
-  if (b) b.onclick = () => { S.done[dkey(new Date())] = 1; save(); drawMission(); drawCal(); };
+  if (b) b.onclick = () => { S.done[dkey(NOW())] = 1; save(); drawMission(); drawCal(); };
+  const sd = $("#simday"); if (sd) { const n = NOW(); sd.textContent = (S.off ? "Jour simulé : " : "Aujourd'hui : ") + DAYS[todayIdx()] + " " + n.toLocaleDateString("fr-FR") + " · jour " + dayNum() + " du programme"; }
 }
 
 let tab = "milieu";
@@ -394,7 +423,7 @@ function wireChat(){
 }
 
 $("#code-show").onclick = () => {
-  try { const c = "M24-" + btoa(unescape(encodeURIComponent(JSON.stringify({dom:S.dom, prof:S.prof, done:S.done}))));
+  try { const c = "M24-" + btoa(unescape(encodeURIComponent(JSON.stringify({dom:S.dom, prof:S.prof, done:S.done, start:S.start}))));
     $("#code-out").value = c; $("#code-out").hidden = false; $("#code-copy").hidden = false; $("#code-out").select(); } catch(e) {}
 };
 $("#code-copy").onclick = async () => { try { await navigator.clipboard.writeText($("#code-out").value); $("#code-note").textContent = "Code copié."; } catch(e) { $("#code-note").textContent = "Sélectionne le code et copie-le à la main."; } };
@@ -402,10 +431,17 @@ $("#code-load").onclick = () => {
   try { const v = $("#code-in").value.trim().replace(/^M24-/, "");
     const o = JSON.parse(decodeURIComponent(escape(atob(v))));
     if (!DATA[o.dom] || !o.prof || typeof o.done !== "object") throw 0;
-    S.dom = o.dom; S.prof = o.prof; S.done = Object.assign({}, S.done, o.done); S.ai = null; save();
+    S.dom = o.dom; S.prof = o.prof; S.start = o.start || S.start || dkey(NOW()); S.done = Object.assign({}, S.done, o.done); S.ai = null; save();
     $("#code-note").textContent = "Progression récupérée !"; $("#code-in").value = ""; pickDom(S.dom); showPlan();
   } catch(e) { $("#code-note").textContent = "Ce code n'est pas valide. Vérifie qu'il est complet."; }
 };
-if (S.dom && S.prof) { pickDom(S.dom); showPlan(); }
+$("#testbar").hidden = !TEST_MODE;
+const shift = n => { S.off = (S.off || 0) + n; save(); drawMission(); drawCal(); drawPanel(); };
+$("#t-next").onclick = () => shift(1);
+$("#t-prev").onclick = () => shift(-1);
+$("#t-week").onclick = () => shift(7);
+$("#t-real").onclick = () => { S.off = 0; save(); drawMission(); drawCal(); drawPanel(); };
+$("#t-wipe").onclick = () => { const b = $("#t-wipe"); if (b.dataset.ok) { try { localStorage.removeItem("m24coach"); } catch(e) {} S = {dom:null, prof:null, done:{}, ai:null, off:0, start:null}; turns = []; b.dataset.ok = ""; b.textContent = "Tout effacer"; $("#plan").hidden = true; $("#setup").hidden = false; $("#f").hidden = true; document.querySelectorAll(".pick").forEach(x => x.setAttribute("aria-pressed","false")); window.scrollTo(0,0); } else { b.dataset.ok = "1"; b.textContent = "Sûr ? Clique encore"; } };
+if (S.dom && S.prof) { if (!S.start) { S.start = dkey(NOW()); save(); } pickDom(S.dom); showPlan(); }
 }
 </script>

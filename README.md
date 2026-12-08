@@ -22,3 +22,7 @@ Coach de poche lié à la chaîne Mindset 24 (TikTok / Instagram) : la personne 
 
 ## Règles à garder
 Pas de conseil médical, pas de promesse de contrat, de carrière ou d'argent, alertes contre les arnaques, protection des mineurs.
+
+## Mode test
+`TEST_MODE = true` (en haut du script) affiche une barre pour simuler les jours (jour précédent / suivant / +7 jours / retour à aujourd'hui / tout effacer). En production : `TEST_MODE = false`, le programme suit le vrai calendrier, un jour à la fois.
+Le programme avance par cycles de 4 semaines (foot : bases → volume +20 % → intensité → tests ; business : offre → premiers clients → améliorer → bilan).
