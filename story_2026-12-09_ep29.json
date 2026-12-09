@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-09",
+ "style": "sheeran29",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 29",
+ "episode": 29,
+ "perso": "personnage de l'artefact « Mindset 24 Coach » (fig_artifact.py) — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 29 » (promesse de l'ép. 28 tenue) — « Tu pars de rien ? » : l'histoire vraie d'Ed Sheeran",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 108,1 s brut -> cutmap ×1,15 = 73,4 s",
+ "voice_prompt": "Tu pars de rien ? Lui, à 17 ans, il n'avait même pas de lit à lui. Il dormait parfois dans le métro de Londres. Aujourd'hui, il a vendu 200 millions de disques. Ils ont failli abandonner. Épisode 29. L'histoire vraie d'Ed Sheeran. Il grandit dans une petite ville d'Angleterre, une guitare à la main. En 2008, à 17 ans, il part seul à Londres. Il joue dans des petites salles, dans des bars, partout où on veut bien de lui. Mais il n'a pas de chez-lui. Pendant presque 3 ans, il dort sur le canapé d'amis… et parfois, dans le métro, assis dans la rame, jusqu'à midi. Il aurait pu se dire : la musique, ce n'est pas pour moi. ALORS IL VA JOUER PARTOUT ! Il joue le soir, il dort dans le métro au petit matin, et il recommence. Encore. Et encore. En 2010, il part à Los Angeles. Il joue dans un petit club, et un acteur célèbre l'invite à dormir chez lui. En janvier 2011, sans maison de disques, sans promotion, il sort un disque tout seul. Deuxième des ventes en ligne. Plus de 7000 copies en une semaine. La même année, il signe. Son premier album arrive numéro un en Angleterre. En 2019, sa tournée devient la plus grande de l'histoire. 200 millions de disques vendus. Et toi… tu vas attendre d'avoir tout pour commencer ? Abonne-toi : demain, l'épisode 30, l'acteur à qui on a dit qu'il n'avait aucun avenir… devenu charpentier pour nourrir sa famille, avant de devenir une légende du cinéma. Réponds-moi en commentaire : sur 10, ta détermination est à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Tu",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "village",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "londres",
+   "at": [
+    "2008",
+    1
+   ]
+  },
+  {
+   "type": "nuits",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "boucle",
+   "at": [
+    "joue",
+    2
+   ]
+  },
+  {
+   "type": "la",
+   "at": [
+    "2010",
+    1
+   ]
+  },
+  {
+   "type": "disque",
+   "at": [
+    "janvier",
+    1
+   ]
+  },
+  {
+   "type": "signe",
+   "at": [
+    "même",
+    2
+   ]
+  },
+  {
+   "type": "monde",
+   "at": [
+    "2019",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "rien",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "2010",
+   1
+  ],
+  "gate2": [
+   "janvier",
+   1
+  ],
+  "sunrise": [
+   "2019",
+   1
+  ],
+  "arms_up": [
+   "tournée",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   2
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "auj1": [
+   "Aujourd'hui",
+   1
+  ],
+  "lit": [
+   "lit",
+   1
+  ],
+  "metro1": [
+   "métro",
+   1
+  ],
+  "vendu": [
+   "vendu",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "ville": [
+   "d'Angleterre",
+   1
+  ],
+  "guitare": [
+   "guitare",
+   1
+  ],
+  "y2008": [
+   "2008",
+   1
+  ],
+  "londres2": [
+   "Londres",
+   2
+  ],
+  "salles": [
+   "salles",
+   1
+  ],
+  "bars": [
+   "bars",
+   1
+  ],
+  "partout1": [
+   "partout",
+   1
+  ],
+  "chezlui": [
+   "chez-lui",
+   1
+  ],
+  "trois": [
+   "3",
+   1
+  ],
+  "canape": [
+   "canapé",
+   1
+  ],
+  "metro2": [
+   "métro",
+   2
+  ],
+  "midi": [
+   "midi",
+   1
+  ],
+  "musique": [
+   "musique",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "partout2": [
+   "PARTOUT",
+   2
+  ],
+  "matin": [
+   "matin",
+   1
+  ],
+  "recommence": [
+   "recommence",
+   1
+  ],
+  "encore1": [
+   "Encore",
+   1
+  ],
+  "encore2": [
+   "encore",
+   2
+  ],
+  "angeles": [
+   "Angeles",
+   1
+  ],
+  "club": [
+   "club",
+   1
+  ],
+  "acteur": [
+   "acteur",
+   1
+  ],
+  "sans1": [
+   "sans",
+   1
+  ],
+  "promo": [
+   "promotion",
+   1
+  ],
+  "disque": [
+   "disque",
+   1
+  ],
+  "deux": [
+   "Deuxième",
+   1
+  ],
+  "copies": [
+   "copies",
+   1
+  ],
+  "signe": [
+   "signe",
+   1
+  ],
+  "premier": [
+   "premier",
+   1
+  ],
+  "numero": [
+   "numéro",
+   1
+  ],
+  "grande": [
+   "grande",
+   1
+  ],
+  "millions2": [
+   "millions",
+   2
+  ],
+  "attendre": [
+   "attendre",
+   1
+  ],
+  "commencer": [
+   "commencer",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "acteur2": [
+   "l'acteur",
+   1
+  ],
+  "legende": [
+   "légende",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "Deuxième",
+   1
+  ],
+  [
+   "vendus",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA DÉTERMINATION",
+   "EST À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Tu pars de rien ? Lui, à 17 ans, il dormait parfois dans le métro de Londres… Aujourd'hui, c'est l'un des artistes qui ont vendu le plus de disques au monde. 🎸🔥 Comment réussir en partant de rien : l'histoire vraie d'Ed Sheeran — ILS ONT FAILLI ABANDONNER, épisode 29. Sur 10, ta détermination est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #discipline #ambition #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, je n'attends pas d'avoir tout pour commencer 💪 Et toi, ton chiffre ? 👇 C'est quoi le rêve que tu repousses parce que tu n'as « pas encore ce qu'il faut » ? Raconte-moi."
+}
