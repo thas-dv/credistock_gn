@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-10",
+ "style": "ford30",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 30",
+ "episode": 30,
+ "perso": "personnage de l'artefact « Mindset 24 Coach » (fig_artifact.py) — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 30 » (promesse de l'ép. 29 tenue) — « Aucun avenir ? » : l'histoire vraie d'Harrison Ford",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 123,6 s brut -> 6 coupes + cutmap ×1,21 = 72,6 s",
+ "voice_prompt": "On t'a dit que tu n'avais aucun avenir ? Lui, on lui a dit en face. Il a dû devenir charpentier pour nourrir sa famille. Aujourd'hui, c'est une légende du cinéma. Ils ont failli abandonner. Épisode 30. L'histoire vraie d'Harrison Ford. Il grandit près de Chicago. À l'université, il s'inscrit à un cours de théâtre, juste pour avoir une note facile… et il ne s'arrête plus. En 1964, il part à Los Angeles. Un studio lui fait signer un petit contrat. Son premier rôle : un groom d'hôtel. Quelques secondes à l'écran. Et il raconte qu'un responsable du studio lui a dit qu'il n'avait aucun avenir dans ce métier. Un an et demi plus tard, son contrat s'arrête. Avec deux petits garçons à nourrir, il aurait pu se dire : « le cinéma, ce n'est pas pour moi. » ALORS IL VA CONSTRUIRE SA CHANCE ! Tout seul, avec des livres, il apprend la menuiserie. Il construit des meubles, des maisons. Et entre deux chantiers, il continue les auditions. En 1973, un jeune réalisateur lui donne un petit rôle. En 1977, ce même réalisateur le rappelle. À 34 ans, il décroche le rôle qui change tout, dans un film qui devient un phénomène mondial. Celui à qui on avait dit « aucun avenir » est devenu une légende. Et toi… tu vas laisser une seule phrase décider de ton avenir ? Abonne-toi : demain, l'épisode 31, l'enfant que son professeur trouvait incapable d'apprendre… qui a fini par éclairer le monde entier. Réponds-moi en commentaire : sur 10, tu crois en ton avenir à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "On",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "la",
+   "at": [
+    "1964",
+    1
+   ]
+  },
+  {
+   "type": "verdict",
+   "at": [
+    "raconte",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Avec",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "atelier",
+   "at": [
+    "Tout",
+    1
+   ]
+  },
+  {
+   "type": "auditions",
+   "at": [
+    "entre",
+    1
+   ]
+  },
+  {
+   "type": "y73",
+   "at": [
+    "1973",
+    1
+   ]
+  },
+  {
+   "type": "y77",
+   "at": [
+    "1977",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celui",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "avenir",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "1973",
+   1
+  ],
+  "gate2": [
+   "1977",
+   1
+  ],
+  "sunrise": [
+   "Celui",
+   1
+  ],
+  "arms_up": [
+   "légende",
+   2
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "face": [
+   "face",
+   1
+  ],
+  "charp": [
+   "charpentier",
+   1
+  ],
+  "auj1": [
+   "Aujourd'hui",
+   1
+  ],
+  "legende1": [
+   "légende",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "chicago": [
+   "Chicago",
+   1
+  ],
+  "univ": [
+   "l'université",
+   1
+  ],
+  "theatre": [
+   "théâtre",
+   1
+  ],
+  "facile": [
+   "facile",
+   1
+  ],
+  "arrete": [
+   "s'arrête",
+   1
+  ],
+  "angeles": [
+   "Angeles",
+   1
+  ],
+  "contrat": [
+   "contrat",
+   1
+  ],
+  "premier": [
+   "premier",
+   1
+  ],
+  "groom": [
+   "groom",
+   1
+  ],
+  "secondes": [
+   "secondes",
+   1
+  ],
+  "responsable": [
+   "responsable",
+   1
+  ],
+  "aucun2": [
+   "aucun",
+   2
+  ],
+  "metier": [
+   "métier",
+   1
+  ],
+  "tard": [
+   "tard",
+   1
+  ],
+  "arrete2": [
+   "s'arrête",
+   2
+  ],
+  "garcons": [
+   "garçons",
+   1
+  ],
+  "cinema2": [
+   "cinéma",
+   2
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "chance": [
+   "CHANCE",
+   1
+  ],
+  "livres": [
+   "livres",
+   1
+  ],
+  "menuiserie": [
+   "menuiserie",
+   1
+  ],
+  "meubles": [
+   "meubles",
+   1
+  ],
+  "maisons": [
+   "maisons",
+   1
+  ],
+  "chantiers": [
+   "chantiers",
+   1
+  ],
+  "auditions": [
+   "auditions",
+   1
+  ],
+  "petitrole": [
+   "rôle",
+   2
+  ],
+  "rappelle": [
+   "rappelle",
+   1
+  ],
+  "ans34": [
+   "34",
+   1
+  ],
+  "change": [
+   "change",
+   1
+  ],
+  "mondial": [
+   "mondial",
+   1
+  ],
+  "aucun3": [
+   "aucun",
+   3
+  ],
+  "legende2": [
+   "légende",
+   2
+  ],
+  "phrase": [
+   "phrase",
+   1
+  ],
+  "decider": [
+   "décider",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "enfant": [
+   "l'enfant",
+   1
+  ],
+  "eclairer": [
+   "éclairer",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "1977",
+   1
+  ],
+  [
+   "légende",
+   2
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TU CROIS EN TON AVENIR",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "On t'a dit que tu n'avais aucun avenir ? Lui, on le lui a dit en face… Il est devenu charpentier pour nourrir sa famille, avant de devenir une légende du cinéma. 🎬🔨 Comment ne pas abandonner son rêve : l'histoire vraie d'Harrison Ford — ILS ONT FAILLI ABANDONNER, épisode 30. Sur 10, tu crois en ton avenir à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, personne ne décide de mon avenir à ma place 💪 Et toi, ton chiffre ? 👇 Quelle phrase on t'a dite un jour qui t'a donné envie de prouver le contraire ? Raconte-moi."
+}
