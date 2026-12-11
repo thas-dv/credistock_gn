@@ -1,0 +1,389 @@
+{
+ "date": "2026-12-11",
+ "style": "edison31",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 31",
+ "episode": 31,
+ "perso": "personnage de l'artefact « Mindset 24 Coach » (fig_artifact.py) — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 31 » (promesse de l'ép. 30 tenue) — « Nul à l'école ? » : l'histoire vraie de Thomas Edison",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 103,2 s brut -> 1 coupe (« et ouvre son propre atelier ») + cutmap ×1,20 = 73,0 s",
+ "voice_prompt": "Nul à l'école ? Lui, son instituteur le trouvait embrouillé. Aujourd'hui, son nom est dans tous les livres d'histoire. Ils ont failli abandonner. Épisode 31. L'histoire vraie de Thomas Edison. Il naît en 1847, dans l'Ohio. Il raconte qu'un jour, il entend son instituteur dire qu'il a l'esprit embrouillé. Sa mère le retire de l'école et lui apprend tout à la maison. À 12 ans, il vend des journaux dans les trains. Dans le wagon à bagages, il installe son petit laboratoire. À 15 ans, il devient télégraphiste. À 22 ans, son premier brevet : une machine pour compter les votes. Personne n'en veut. Il aurait pu se dire : « inventer, ce n'est pas pour moi. » ALORS IL VA INVENTER CE QUE LE MONDE ATTEND ! Il part à New York, améliore les machines du télégraphe. En 1876, il construit son laboratoire à Menlo Park. Pour la lumière électrique, son équipe essaie presque tous les matériaux du laboratoire. Échec. Encore échec. Le 22 octobre 1879, un simple fil de coton, transformé en carbone, reste allumé treize heures et demie. Le soir du 31 décembre, des centaines de personnes viennent voir son laboratoire illuminé. Celui qu'on trouvait embrouillé déposera plus de mille brevets. Et toi… tu vas laisser une mauvaise note décider de ton avenir ? Abonne-toi : demain, l'épisode 32, la jeune femme qui n'avait pas le droit d'aller à l'université dans son pays… devenue la première femme à recevoir le plus grand prix de la science. Réponds-moi en commentaire : sur 10, tu crois en ton potentiel à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Nul",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "naît",
+    1
+   ]
+  },
+  {
+   "type": "trains",
+   "at": [
+    "12",
+    1
+   ]
+  },
+  {
+   "type": "vote",
+   "at": [
+    "22",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "newyork",
+   "at": [
+    "part",
+    1
+   ]
+  },
+  {
+   "type": "labo",
+   "at": [
+    "1876",
+    1
+   ]
+  },
+  {
+   "type": "lumiere",
+   "at": [
+    "22",
+    2
+   ]
+  },
+  {
+   "type": "nouvelan",
+   "at": [
+    "soir",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celui",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "embrouillé",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "1876",
+   1
+  ],
+  "gate2": [
+   "1879",
+   1
+  ],
+  "sunrise": [
+   "Celui",
+   1
+  ],
+  "arms_up": [
+   "mille",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "livres": [
+   "livres",
+   1
+  ],
+  "embr1": [
+   "embrouillé",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "ohio": [
+   "l'Ohio",
+   1
+  ],
+  "raconte": [
+   "raconte",
+   1
+  ],
+  "embr2": [
+   "embrouillé",
+   2
+  ],
+  "mere": [
+   "mère",
+   1
+  ],
+  "maison": [
+   "maison",
+   1
+  ],
+  "journaux": [
+   "journaux",
+   1
+  ],
+  "wagon": [
+   "wagon",
+   1
+  ],
+  "labo1": [
+   "laboratoire",
+   1
+  ],
+  "t15": [
+   "15",
+   1
+  ],
+  "telegr": [
+   "télégraphiste",
+   1
+  ],
+  "brevet": [
+   "brevet",
+   1
+  ],
+  "machine": [
+   "machine",
+   1
+  ],
+  "personne": [
+   "Personne",
+   1
+  ],
+  "inventer1": [
+   "inventer",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "monde": [
+   "MONDE",
+   1
+  ],
+  "ny": [
+   "York",
+   1
+  ],
+  "machines": [
+   "machines",
+   1
+  ],
+  "menlo": [
+   "Menlo",
+   1
+  ],
+  "lumiere": [
+   "lumière",
+   1
+  ],
+  "materiaux": [
+   "matériaux",
+   1
+  ],
+  "echec1": [
+   "échec",
+   1
+  ],
+  "echec2": [
+   "échec",
+   2
+  ],
+  "coton": [
+   "coton",
+   1
+  ],
+  "carbone": [
+   "carbone",
+   1
+  ],
+  "allume": [
+   "allumé",
+   1
+  ],
+  "treize": [
+   "treize",
+   1
+  ],
+  "centaines": [
+   "centaines",
+   1
+  ],
+  "illumine": [
+   "illuminé",
+   1
+  ],
+  "embr3": [
+   "embrouillé",
+   3
+  ],
+  "mille": [
+   "mille",
+   1
+  ],
+  "note": [
+   "note",
+   1
+  ],
+  "avenir1": [
+   "avenir",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "femme": [
+   "femme",
+   1
+  ],
+  "premiere": [
+   "première",
+   1
+  ],
+  "science": [
+   "science",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "treize",
+   1
+  ],
+  [
+   "mille",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TU CROIS EN TON POTENTIEL",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Nul à l'école ? Lui, son instituteur le trouvait « embrouillé »… Aujourd'hui, son nom est dans tous les livres d'histoire. 💡🔥 Comment ne pas abandonner quand on te juge trop vite : l'histoire vraie de Thomas Edison — ILS ONT FAILLI ABANDONNER, épisode 31. Sur 10, tu crois en ton potentiel à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #reussite #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, une note ne décide pas de ce que je vaux 💪 Et toi, ton chiffre ? 👇 On t'a déjà fait sentir que tu n'étais « pas fait pour l'école » ? Raconte-moi."
+}
