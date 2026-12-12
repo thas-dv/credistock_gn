@@ -382,3 +382,9 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
   track(k, pts) : le personnage VOYAGE dans le décor (points (t, xw, z, action, cap)), se tourne dans le sens de la marche (de dos / profil / face), la phase du pas suit la distance (pieds qui ne glissent pas).
   REFLET sur le sol, halo, figurants = mêmes pictogrammes en BLANC (crowd()), et la CAMÉRA SUIT le personnage (_follow dans CAMF). CHAR[type] = trajectoire de chaque scène.
   À GARDER pour tous les épisodes suivants : copier le bloc et écrire les trajectoires de chaque scène (toujours un déplacement humain dans l'espace, jamais un personnage figé).
+
+## DÉCISION UTILISATEUR 12/12/2026 — STYLE DÉFINITIF (« à partir d'aujourd'hui, toutes nos vidéos porteront cette animation »)
+- TOUTES les vidéos utilisent désormais le style de l'ép. 32 v3 (render_curie32m.py) : monde NOIR en fil de fer ORANGE (sol quadrillé lumineux), PICTOGRAMME 3D orange qui se DÉPLACE COMME UN VRAI HUMAIN (marche, course, escalier, assis…, trajectoires dans la profondeur, caméra qui suit, reflet), figurants en pictogrammes BLANCS, mots géants, tunnel de vitesse au cri.
+- Pour chaque nouvel épisode : copier render_curie32m.py, garder les blocs NÉON + MARCHE HUMAINE, écrire de nouveaux décors en fil de fer liés aux vrais lieux et de nouvelles trajectoires CHAR[type] (le personnage doit toujours se déplacer dans l'espace). Rendu ≈ 10 min (les foules de pictogrammes ralentissent : 16 max).
+- Encodage final : lancer ffmpeg avec setsid nohup (un ffmpeg lancé en arrière-plan simple est tué à la fin de la commande Bash).
+
