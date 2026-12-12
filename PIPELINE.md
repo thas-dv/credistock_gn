@@ -376,3 +376,9 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - render_curie32n.py (style « curie32n ») = render_curie32.py + bloc « NÉON » : _nbase()/_nfin() (grille + lueur), _box() (boîte en fil de fer posée au sol), picto() (pictogramme blanc), décors n_univ, n_warsaw, n_secret, n_manor, n_paris, n_garret, n_amphi, n_shed, n_cere, n_stairs (escalier de lumière en spirale), tunnel(), bigword() ; _CREAM réassigné en orange (FG2 lit la variable globale). Tampons : jamais rouge foncé ni bleu sur le noir -> orange NE / NE2, RED2 ou GOLD.
 - À réutiliser pour les épisodes suivants : copier le bloc NÉON et écrire les décors en fil de fer liés aux vrais lieux de l'histoire.
 
+- RETOUR UTILISATEUR 12/12 (IMPORTANT) : ce qu'il voulait de la vidéo de référence, c'est le DÉPLACEMENT DU PERSONNAGE (« il se déplace comme un humain à l'intérieur d'un champ »), pas seulement le décor néon.
+  -> render_curie32m.py (style « curie32m ») = curie32n + bloc « MARCHE HUMAINE » : nouveau PICTOGRAMME 3D (tête ronde séparée, tronc arrondi, membres épais) PIC() avec squelette 3D (_pose/_joints) :
+  cycle de MARCHE (bras/jambes opposés, genou qui plie en oscillation, rebond du bassin 2×/cycle, roulis), COURSE, MONTÉE d'escalier, assis/écrit/a froid/triste, debout qui respire, poing levé, montre, lève une fiole.
+  track(k, pts) : le personnage VOYAGE dans le décor (points (t, xw, z, action, cap)), se tourne dans le sens de la marche (de dos / profil / face), la phase du pas suit la distance (pieds qui ne glissent pas).
+  REFLET sur le sol, halo, figurants = mêmes pictogrammes en BLANC (crowd()), et la CAMÉRA SUIT le personnage (_follow dans CAMF). CHAR[type] = trajectoire de chaque scène.
+  À GARDER pour tous les épisodes suivants : copier le bloc et écrire les trajectoires de chaque scène (toujours un déplacement humain dans l'espace, jamais un personnage figé).
