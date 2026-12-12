@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-12",
+ "style": "curie32",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 32",
+ "episode": 32,
+ "perso": "personnage de l'artefact « Mindset 24 Coach » en héroïne (chignon + longue jupe) — moteur 3D plein écran",
+ "bg": [
+  8,
+  14,
+  44
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 32 » (promesse de l'ép. 31 tenue) — « Pas le droit d'étudier ? » : l'histoire vraie de Marie Curie",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 120,3 s brut -> 3 coupes + cutmap ×1,21 = 73,1 s",
+ "voice_prompt": "Pas le droit d'étudier ? Elle, dans son pays, l'université était interdite aux femmes. Aujourd'hui, son nom est connu dans le monde entier. Ils ont failli abandonner. Épisode 32. L'histoire vraie de Marie Curie. Elle naît en 1867, à Varsovie, en Pologne. Mais à l'époque, dans son pays, l'université est interdite aux femmes. Alors elle suit des cours en secret, le soir, dans des appartements. Puis elle passe un accord avec sa sœur : elle devient gouvernante pour l'aider à payer ses études de médecine à Paris. Elle aurait pu se dire : « la science, ce n'est pas pour moi. » ALORS ELLE VA PRENDRE SA PLACE ! Fin octobre 1891, elle arrive à Paris. L'hiver, dans sa petite chambre, elle met tous ses vêtements pour avoir chaud. Et elle étudie. En 1893, elle finit première en physique. En 1898, avec Pierre Curie, elle découvre un nouvel élément. Elle l'appelle polonium, en l'honneur de la Pologne. En 1903, elle devient la première femme à recevoir le prix Nobel. En 1911, un deuxième prix Nobel, en chimie. Aujourd'hui encore, elle est la seule personne récompensée dans deux sciences différentes. Celle qui n'avait pas le droit d'étudier a changé la science pour toujours. Et toi… tu vas laisser une porte fermée décider de ton avenir ? Abonne-toi : demain, l'épisode 33, le gamin qui vendait de l'eau aux voitures dans les embouteillages… devenu meilleur joueur d'Afrique. Réponds-moi en commentaire : sur 10, ta volonté est à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Pas",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "naît",
+    1
+   ]
+  },
+  {
+   "type": "secret",
+   "at": [
+    "Alors",
+    1
+   ]
+  },
+  {
+   "type": "accord",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    2
+   ]
+  },
+  {
+   "type": "paris",
+   "at": [
+    "Fin",
+    1
+   ]
+  },
+  {
+   "type": "physique",
+   "at": [
+    "1893",
+    1
+   ]
+  },
+  {
+   "type": "polonium",
+   "at": [
+    "1898",
+    1
+   ]
+  },
+  {
+   "type": "nobel",
+   "at": [
+    "1903",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celle",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "droit",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   2
+  ],
+  "gate1": [
+   "1893",
+   1
+  ],
+  "gate2": [
+   "1903",
+   1
+  ],
+  "sunrise": [
+   "Celle",
+   1
+  ],
+  "arms_up": [
+   "toujours",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "femmes1": [
+   "femmes",
+   1
+  ],
+  "entier": [
+   "entier",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "varsovie": [
+   "Varsovie",
+   1
+  ],
+  "pologne": [
+   "Pologne",
+   1
+  ],
+  "mais": [
+   "Mais",
+   1
+  ],
+  "univ2": [
+   "l'université",
+   2
+  ],
+  "femmes2": [
+   "femmes",
+   2
+  ],
+  "secret": [
+   "secret",
+   1
+  ],
+  "soir": [
+   "soir",
+   1
+  ],
+  "soeur": [
+   "sœur",
+   1
+  ],
+  "gouv": [
+   "gouvernante",
+   1
+  ],
+  "medecine": [
+   "médecine",
+   1
+  ],
+  "tour": [
+   "Paris",
+   1
+  ],
+  "science1": [
+   "science",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "place": [
+   "PLACE",
+   1
+  ],
+  "paris2": [
+   "Paris",
+   2
+  ],
+  "hiver": [
+   "L'hiver",
+   1
+  ],
+  "vetements": [
+   "vêtements",
+   1
+  ],
+  "etudie": [
+   "étudie",
+   1
+  ],
+  "physique": [
+   "physique",
+   1
+  ],
+  "premiere1": [
+   "première",
+   1
+  ],
+  "element": [
+   "élément",
+   1
+  ],
+  "polonium": [
+   "polonium",
+   1
+  ],
+  "honneur": [
+   "l'honneur",
+   1
+  ],
+  "femme": [
+   "femme",
+   1
+  ],
+  "nobel1": [
+   "Nobel",
+   1
+  ],
+  "1911": [
+   "1911",
+   1
+  ],
+  "chimie": [
+   "chimie",
+   1
+  ],
+  "seule": [
+   "seule",
+   1
+  ],
+  "differentes": [
+   "différentes",
+   1
+  ],
+  "droit2": [
+   "droit",
+   2
+  ],
+  "toujours": [
+   "toujours",
+   1
+  ],
+  "porte": [
+   "porte",
+   1
+  ],
+  "avenir1": [
+   "avenir",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "gamin": [
+   "gamin",
+   1
+  ],
+  "devenu": [
+   "devenu",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   2
+  ],
+  [
+   "polonium",
+   1
+  ],
+  [
+   "seule",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA VOLONTÉ",
+   "EST À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Pas le droit d'étudier ? Elle, dans son pays, l'université était interdite aux femmes… Elle est devenue la première femme à recevoir le prix Nobel. 🔬🔥 Comment ne pas abandonner quand on te ferme la porte : l'histoire vraie de Marie Curie — ILS ONT FAILLI ABANDONNER, épisode 32. Sur 10, ta volonté est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #ambition #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, aucune porte fermée ne décide à ma place 💪 Et toi, ton chiffre ? 👇 On t'a déjà dit « ce n'est pas pour toi » ? Raconte-moi."
+}
