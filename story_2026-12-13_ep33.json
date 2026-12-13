@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-13",
+ "style": "osimhen33",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 33",
+ "episode": 33,
+ "perso": "pictogramme 3D orange qui marche/court comme un humain (style néon définitif) + bouteille d'eau, ballon, trophée",
+ "bg": [
+  4,
+  4,
+  6
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 33 » (épisode FOOTBALL de la semaine, promesse de l'ép. 32 tenue) — « Tu pars de zéro ? » : l'histoire vraie de Victor Osimhen",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 109,3 s brut + 1 phrase régénérée (sautée par la synthèse) -> 1 coupe + cutmap ×1,22 = 73,7 s",
+ "voice_prompt": "Tu pars de zéro ? Lui, enfant, il vendait de l'eau aux voitures dans les embouteillages de Lagos. Aujourd'hui, il a été élu meilleur joueur d'Afrique. Ils ont failli abandonner. Épisode 33. L'histoire vraie de Victor Osimhen. Il grandit à Olusosun, un quartier de Lagos, au Nigeria, à côté d'une immense décharge. Pour aider sa famille, il court entre les voitures avec des bouteilles d'eau. À quinze ans, après trois mois d'essais, il est recalé. Dans le bus du retour, il pleure. Il aurait pu se dire : « le football, ce n'est pas pour moi. » ALORS IL VA COURIR PLUS VITE QUE TOUT LE MONDE ! En 2015, avec le Nigeria, il devient champion du monde des moins de dix-sept ans. Dix buts : meilleur buteur du tournoi. Mais en Allemagne, il ne marque pas un seul but en championnat. En Belgique, deux clubs ne le gardent pas après un essai. Alors il signe à Charleroi : vingt buts en une saison. Puis Lille. Puis Naples. En 2023, Naples est champion d'Italie pour la première fois depuis trente-trois ans. Et lui finit meilleur buteur du championnat : le premier Africain à le faire. La même année, il est élu meilleur joueur africain. Le premier Nigérian depuis 1999. Celui qui vendait de l'eau dans les embouteillages est devenu le meilleur joueur d'Afrique. Et toi… tu vas laisser ton point de départ décider de ton arrivée ? Abonne-toi : demain, l'épisode 34, l'homme qui a dormi dans sa voiture pendant des années… devenu une star de la télévision. Réponds-moi en commentaire : sur 10, ta faim de réussir est à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Tu",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "eau",
+   "at": [
+    "Pour",
+    1
+   ]
+  },
+  {
+   "type": "recale",
+   "at": [
+    "15",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "mondial",
+   "at": [
+    "2015",
+    1
+   ]
+  },
+  {
+   "type": "allemagne",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "charleroi",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "naples",
+   "at": [
+    "2023",
+    1
+   ]
+  },
+  {
+   "type": "caf",
+   "at": [
+    "même",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celui",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "zéro",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "2015",
+   1
+  ],
+  "gate2": [
+   "2023",
+   1
+  ],
+  "sunrise": [
+   "Celui",
+   1
+  ],
+  "arms_up": [
+   "d'Afrique",
+   2
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "embout": [
+   "embouteillages",
+   1
+  ],
+  "afrique1": [
+   "d'Afrique",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "olusosun": [
+   "Olusosun",
+   1
+  ],
+  "lagos2": [
+   "Lagos",
+   2
+  ],
+  "decharge": [
+   "décharge",
+   1
+  ],
+  "voitures2": [
+   "voitures",
+   2
+  ],
+  "bouteilles": [
+   "bouteilles",
+   1
+  ],
+  "essais": [
+   "d'essais",
+   1
+  ],
+  "recale": [
+   "recalé",
+   1
+  ],
+  "bus": [
+   "bus",
+   1
+  ],
+  "pleure": [
+   "pleure",
+   1
+  ],
+  "football1": [
+   "football",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "courir": [
+   "COURIR",
+   1
+  ],
+  "champion1": [
+   "champion",
+   1
+  ],
+  "moins": [
+   "moins",
+   1
+  ],
+  "dix": [
+   "10",
+   1
+  ],
+  "buteur1": [
+   "buteur",
+   1
+  ],
+  "allemagne": [
+   "Allemagne",
+   1
+  ],
+  "seul": [
+   "seul",
+   1
+  ],
+  "belgique": [
+   "Belgique",
+   1
+  ],
+  "clubs": [
+   "clubs",
+   1
+  ],
+  "essai2": [
+   "essai",
+   1
+  ],
+  "charleroi": [
+   "Charleroi",
+   1
+  ],
+  "vingt": [
+   "20",
+   1
+  ],
+  "saison": [
+   "saison",
+   1
+  ],
+  "lille": [
+   "Lille",
+   1
+  ],
+  "naples1": [
+   "Naples",
+   1
+  ],
+  "italie": [
+   "d'Italie",
+   1
+  ],
+  "trente3": [
+   "33",
+   2
+  ],
+  "lui2": [
+   "lui",
+   2
+  ],
+  "buteur2": [
+   "buteur",
+   2
+  ],
+  "africain1": [
+   "Africain",
+   1
+  ],
+  "elu2": [
+   "élu",
+   2
+  ],
+  "africain2": [
+   "africain",
+   2
+  ],
+  "nigerian": [
+   "Nigérian",
+   1
+  ],
+  "1999": [
+   "1999",
+   1
+  ],
+  "devenu1": [
+   "devenu",
+   1
+  ],
+  "afrique2": [
+   "d'Afrique",
+   2
+  ],
+  "embout2": [
+   "embouteillages",
+   2
+  ],
+  "depart": [
+   "départ",
+   1
+  ],
+  "arrivee": [
+   "arrivée",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "homme": [
+   "l'homme",
+   1
+  ],
+  "devenu2": [
+   "devenu",
+   2
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "recalé",
+   1
+  ],
+  [
+   "Africain",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA FAIM DE RÉUSSIR",
+   "EST À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Tu pars de zéro ? Lui, enfant, vendait de l'eau aux voitures dans les embouteillages de Lagos… Il est devenu le meilleur joueur d'Afrique. ⚽🔥 Comment réussir au football en partant de rien : l'histoire vraie de Victor Osimhen — ILS ONT FAILLI ABANDONNER, épisode 33. Sur 10, ta faim de réussir est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, mon point de départ ne décide pas de mon arrivée 💪 Et toi, ton chiffre ? 👇 Tu es parti de quoi, toi ? Raconte-moi d'où tu viens."
+}
