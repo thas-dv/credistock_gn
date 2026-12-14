@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-14",
+ "style": "harvey34",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 34",
+ "episode": 34,
+ "perso": "pictogramme 3D orange qui marche/court comme un humain (style néon définitif) + micro, trophée",
+ "bg": [
+  4,
+  4,
+  6
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 34 » (promesse de l'ép. 33 tenue) — « Personne ne prend ton rêve au sérieux ? » : l'histoire vraie de Steve Harvey",
+ "voice_id": "Azure « Marc » (MAI-Voice-2.1 / DragonHD) via Speko — 104,2 s brut -> cutmap ×1,15 = 73,1 s",
+ "voice_prompt": "Personne ne prend ton rêve au sérieux ? Lui, à l'école, il écrit qu'il veut passer à la télévision… et son institutrice croit qu'il fait le malin. Aujourd'hui, des millions de gens le regardent à la télé. Ils ont failli abandonner. Épisode 34. L'histoire vraie de Steve Harvey. Il grandit à Cleveland, aux États-Unis, dans une famille modeste. À l'université, il échoue et repart sans diplôme. Puis il enchaîne les petits boulots : boxeur, ouvrier, facteur. En 1985, il gagne une soirée d'humoristes amateurs. Mais à la fin des années 80, il n'a plus de logement. Pendant trois ans, il dort dans sa voiture et se lave dans les stations-service. Il aurait pu se dire : « la télé, ce n'est pas pour moi. » ALORS IL VA MONTER SUR SCÈNE CHAQUE SOIR ! En 1993, on lui confie un grand show télévisé à New York. En 1996, une série porte son nom. Depuis 2010, il présente l'un des jeux télévisés les plus célèbres d'Amérique. Il gagne sept Emmy Awards. Et son institutrice ? Selon son récit, chaque Noël, il lui envoyait… une télévision. Celui qui dormait dans sa voiture est devenu une star de la télévision. Et toi… tu vas laisser les moqueries décider de ton rêve ? Abonne-toi : demain, l'épisode 35, la petite fille qui a perdu à la télé devant tout le pays… devenue la chanteuse la plus récompensée de l'histoire. Réponds-moi en commentaire : sur 10, ta persévérance est à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Personne",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "boulots",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "voiture",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "show",
+   "at": [
+    "1993",
+    1
+   ]
+  },
+  {
+   "type": "serie",
+   "at": [
+    "1996",
+    1
+   ]
+  },
+  {
+   "type": "emmy",
+   "at": [
+    "gagne",
+    2
+   ]
+  },
+  {
+   "type": "prof",
+   "at": [
+    "institutrice",
+    2
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celui",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "sérieux",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "1993",
+   1
+  ],
+  "gate2": [
+   "2010",
+   1
+  ],
+  "sunrise": [
+   "Celui",
+   1
+  ],
+  "arms_up": [
+   "télévision",
+   3
+  ],
+  "q_line1": [
+   "sur",
+   2
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "tele1": [
+   "télévision",
+   1
+  ],
+  "malin": [
+   "malin",
+   1
+  ],
+  "millions": [
+   "millions",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "cleveland": [
+   "Cleveland",
+   1
+  ],
+  "etats": [
+   "États-Unis",
+   1
+  ],
+  "modeste": [
+   "modeste",
+   1
+  ],
+  "univ": [
+   "l'université",
+   1
+  ],
+  "echoue": [
+   "échoue",
+   1
+  ],
+  "diplome": [
+   "diplôme",
+   1
+  ],
+  "boxeur": [
+   "boxeur",
+   1
+  ],
+  "ouvrier": [
+   "ouvrier",
+   1
+  ],
+  "facteur": [
+   "facteur",
+   1
+  ],
+  "y1985": [
+   "1985",
+   1
+  ],
+  "humoristes": [
+   "d'humoristes",
+   1
+  ],
+  "gagne1": [
+   "gagne",
+   1
+  ],
+  "logement": [
+   "logement",
+   1
+  ],
+  "trois": [
+   "3",
+   1
+  ],
+  "voiture1": [
+   "voiture",
+   1
+  ],
+  "stations": [
+   "stations-service",
+   1
+  ],
+  "tele2": [
+   "télé",
+   2
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "scene": [
+   "SCÈNE",
+   1
+  ],
+  "show": [
+   "show",
+   1
+  ],
+  "newyork": [
+   "New",
+   1
+  ],
+  "serie": [
+   "série",
+   1
+  ],
+  "nom": [
+   "nom",
+   1
+  ],
+  "y2010": [
+   "2010",
+   1
+  ],
+  "jeux": [
+   "jeux",
+   1
+  ],
+  "amerique": [
+   "d'Amérique",
+   1
+  ],
+  "sept": [
+   "sept",
+   1
+  ],
+  "emmy": [
+   "Emmy",
+   1
+  ],
+  "recit": [
+   "récit",
+   1
+  ],
+  "noel": [
+   "Noël",
+   1
+  ],
+  "tele_tv": [
+   "télévision",
+   2
+  ],
+  "dormait": [
+   "dormait",
+   1
+  ],
+  "star": [
+   "star",
+   1
+  ],
+  "tele3": [
+   "télévision",
+   3
+  ],
+  "moqueries": [
+   "moqueries",
+   1
+  ],
+  "reve2": [
+   "rêve",
+   2
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "fille": [
+   "fille",
+   1
+  ],
+  "devenue": [
+   "devenue",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "voiture",
+   1
+  ],
+  [
+   "Emmy",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA PERSÉVÉRANCE",
+   "EST À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Personne ne prend ton rêve au sérieux ? Lui, à l'école, il a écrit qu'il voulait passer à la télé… Il a dormi 3 ans dans sa voiture avant de devenir une star de la télévision. 📺🔥 Comment ne pas abandonner son rêve : l'histoire vraie de Steve Harvey — ILS ONT FAILLI ABANDONNER, épisode 34. Sur 10, ta persévérance est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #reussite #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, personne ne décidera de mon rêve à ma place 💪 Et toi, ton chiffre ? 👇 On s'est déjà moqué de ton rêve ? Raconte-moi lequel."
+}
