@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-15",
+ "style": "beyonce35",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 35",
+ "episode": 35,
+ "perso": "pictogramme 3D orange (héroïne : chignon + jupe) qui marche, danse et chante (style néon définitif) + groupe de choristes en pictogrammes blancs",
+ "bg": [
+  4,
+  4,
+  6
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 35 » (promesse de l'ép. 34 tenue) — « Tu as perdu devant tout le monde ? » : l'histoire vraie de Beyoncé",
+ "voice_id": "Azure « Marc » (DragonHD) via Speko — 113,0 s brut -> cutmap ×1,15 = 73,0 s",
+ "voice_prompt": "Tu as perdu devant tout le monde ? Elle, à 11 ans, elle perd à la télévision, devant tout le pays. Aujourd'hui, c'est l'artiste la plus récompensée de l'histoire des Grammy Awards. Ils ont failli abandonner. Épisode 35. L'histoire vraie de Beyoncé. Elle grandit à Houston, au Texas. Une fille timide… sauf quand elle chante. Avec son groupe, elle répète pendant des mois pour un grand concours télévisé. En 1992, le grand soir arrive. Et elles perdent. Devant les caméras, elles gardent le sourire. En coulisses, elles fondent en larmes. Plus tard, une maison de disques les signe… puis les laisse tomber. Elle aurait pu se dire : « la scène, ce n'est pas pour moi. » ALORS ELLE VA CHANTER ENCORE PLUS FORT ! En 1996, son groupe décroche enfin son contrat. En 2004, elle gagne cinq Grammy Awards en une seule soirée. Mais le prix du meilleur album lui échappe. Une fois. Deux fois. Trois fois. Quatre fois. En 2025, à la cinquième, elle gagne. Et sa défaite à la télé ? Elle l'a glissée… dans l'une de ses chansons. Celle qui a perdu devant tout le pays est devenue une légende. Et toi… tu vas laisser une défaite décider de ta vie ? Abonne-toi : demain, l'épisode 36, le buteur que son club trouvait trop maigre… devenu l'un des plus grands buteurs de l'histoire. Réponds-moi en commentaire : sur 10, ta force après une défaite est à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Tu",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "concours",
+   "at": [
+    "1992",
+    1
+   ]
+  },
+  {
+   "type": "label",
+   "at": [
+    "Plus",
+    2
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "contrat",
+   "at": [
+    "1996",
+    1
+   ]
+  },
+  {
+   "type": "soiree",
+   "at": [
+    "2004",
+    1
+   ]
+  },
+  {
+   "type": "album",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "chanson",
+   "at": [
+    "télé",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celle",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "monde",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "1996",
+   1
+  ],
+  "gate2": [
+   "2025",
+   1
+  ],
+  "sunrise": [
+   "Celle",
+   1
+  ],
+  "arms_up": [
+   "légende",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   1
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "elle1": [
+   "Elle",
+   1
+  ],
+  "onze": [
+   "11",
+   1
+  ],
+  "tele1": [
+   "télévision",
+   1
+  ],
+  "pays1": [
+   "pays",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "artiste": [
+   "l'artiste",
+   1
+  ],
+  "recomp": [
+   "récompensée",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   2
+  ],
+  "houston": [
+   "Houston",
+   1
+  ],
+  "timide": [
+   "timide",
+   1
+  ],
+  "chante": [
+   "chante",
+   1
+  ],
+  "avec": [
+   "Avec",
+   1
+  ],
+  "mois": [
+   "mois",
+   1
+  ],
+  "tvconc": [
+   "télévisé",
+   1
+  ],
+  "soir": [
+   "soir",
+   1
+  ],
+  "perdent": [
+   "perdent",
+   1
+  ],
+  "cameras": [
+   "caméras",
+   1
+  ],
+  "sourire": [
+   "sourire",
+   1
+  ],
+  "coulisses": [
+   "coulisses",
+   1
+  ],
+  "larmes": [
+   "larmes",
+   1
+  ],
+  "signe": [
+   "signe",
+   1
+  ],
+  "tomber": [
+   "tomber",
+   1
+  ],
+  "scene": [
+   "scène",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "fort": [
+   "ENCORE",
+   1
+  ],
+  "contrat": [
+   "contrat",
+   1
+  ],
+  "cinq": [
+   "cinq",
+   1
+  ],
+  "grammy2": [
+   "Grammy",
+   2
+  ],
+  "soiree": [
+   "soirée",
+   1
+  ],
+  "album": [
+   "album",
+   1
+  ],
+  "echappe": [
+   "échappe",
+   1
+  ],
+  "f1": [
+   "Une",
+   4
+  ],
+  "f2": [
+   "Deux",
+   1
+  ],
+  "f3": [
+   "Trois",
+   1
+  ],
+  "f4": [
+   "Quatre",
+   1
+  ],
+  "y2025": [
+   "2025",
+   1
+  ],
+  "cinquieme": [
+   "cinquième",
+   1
+  ],
+  "gagne2": [
+   "gagne",
+   2
+  ],
+  "glissee": [
+   "glissée",
+   1
+  ],
+  "chansons": [
+   "chansons",
+   1
+  ],
+  "perdu2": [
+   "perdu",
+   2
+  ],
+  "pays2": [
+   "pays",
+   2
+  ],
+  "devenue": [
+   "devenue",
+   1
+  ],
+  "legende": [
+   "légende",
+   1
+  ],
+  "defaite2": [
+   "défaite",
+   2
+  ],
+  "vie1": [
+   "vie",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "buteur": [
+   "buteur",
+   1
+  ],
+  "maigre": [
+   "maigre",
+   1
+  ],
+  "devenu": [
+   "devenu",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "perdent",
+   1
+  ],
+  [
+   "tomber",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "cinq",
+   1
+  ],
+  [
+   "gagne",
+   2
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA FORCE APRÈS UNE DÉFAITE",
+   "EST À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Tu as perdu devant tout le monde ? Elle, à 11 ans, elle a perdu à la télé, devant tout le pays… Aujourd'hui, c'est l'artiste la plus récompensée de l'histoire des Grammy Awards. 🎤🔥 Comment se relever après un échec : l'histoire vraie de Beyoncé — ILS ONT FAILLI ABANDONNER, épisode 35. Sur 10, ta force après une défaite est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, une défaite, ce n'est pas la fin 💪 Et toi, ton chiffre ? 👇 C'est quoi, la défaite qui t'a fait le plus mal ? Raconte-moi."
+}
