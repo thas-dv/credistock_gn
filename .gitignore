@@ -10,3 +10,4 @@ __pycache__/
 voix_raw
 mk.log
 voix_raw.bin
+trim.f32
