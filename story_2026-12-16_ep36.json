@@ -1,0 +1,432 @@
+{
+ "date": "2026-12-16",
+ "style": "lewandowski36",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 36",
+ "episode": 36,
+ "perso": "pictogramme 3D orange qui marche, court et FRAPPE au but (style néon définitif), mère et coéquipiers en pictogrammes blancs",
+ "bg": [
+  4,
+  4,
+  6
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 36 » (épisode FOOTBALL de la semaine, promesse de l'ép. 35 tenue) — « Trop frêle ? » : l'histoire vraie de Robert Lewandowski",
+ "voice_id": "Azure « Marc » (DragonHD) via Speko — 105,1 s brut -> cutmap ×1,15",
+ "voice_prompt": "Trop frêle ? Lui, on lui répétait qu'il était trop petit, et qu'il n'y arriverait jamais. Aujourd'hui, c'est l'un des plus grands buteurs de l'histoire. Ils ont failli abandonner. Épisode 36. L'histoire vraie de Robert Lewandowski. Il grandit dans un village, près de Varsovie, en Pologne. Ses premiers matchs, il les joue dans la boue. Pour l'entraînement, son père fait une heure de route. À dix-sept ans, après une blessure, son club le laisse partir. Sa mère l'attend à la sortie. Elle voit son visage… et elle comprend tout de suite. Il aurait pu se dire : « le football, c'est fini pour moi. » ALORS IL VA REPARTIR DE TOUT EN BAS ! Troisième division polonaise : quinze buts. Meilleur buteur. L'année d'après, deuxième division : vingt et un buts. Encore meilleur buteur. Puis il devient champion de Pologne. Mais en Allemagne, la première saison, il est souvent remplaçant. Alors après chaque entraînement, il reste seul sur le terrain. En 2013, il marque quatre buts en demi-finale de la plus grande coupe d'Europe. En 2015, il entre à la mi-temps : cinq buts… en neuf minutes ! En 2020, il est élu meilleur joueur du monde. Et l'année suivante, encore. Celui qu'on trouvait trop frêle est devenu le meilleur buteur de l'histoire de son pays. Et toi… tu vas laisser un jugement décider de ta vie ? Abonne-toi : demain, l'épisode 37, l'acteur à qui Hollywood a refusé le premier rôle… devenu une légende dans le monde entier. Réponds-moi en commentaire : sur 10, tu crois en toi à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Trop",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "village",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "route",
+   "at": [
+    "Pour",
+    1
+   ]
+  },
+  {
+   "type": "lache",
+   "at": [
+    "17",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "division",
+   "at": [
+    "Troisième",
+    1
+   ]
+  },
+  {
+   "type": "allemagne",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "quatre",
+   "at": [
+    "2013",
+    1
+   ]
+  },
+  {
+   "type": "neuf",
+   "at": [
+    "2015",
+    1
+   ]
+  },
+  {
+   "type": "monde",
+   "at": [
+    "2020",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celui",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "frêle",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "Troisième",
+   1
+  ],
+  "gate2": [
+   "2013",
+   1
+  ],
+  "sunrise": [
+   "Celui",
+   1
+  ],
+  "arms_up": [
+   "pays",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   2
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "petit": [
+   "petit",
+   1
+  ],
+  "jamais": [
+   "jamais",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "buteurs": [
+   "buteurs",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   2
+  ],
+  "village": [
+   "village",
+   1
+  ],
+  "varsovie": [
+   "Varsovie",
+   1
+  ],
+  "boue": [
+   "boue",
+   1
+  ],
+  "pere": [
+   "père",
+   1
+  ],
+  "heure": [
+   "heure",
+   1
+  ],
+  "ans17": [
+   "17",
+   1
+  ],
+  "blessure": [
+   "blessure",
+   1
+  ],
+  "partir": [
+   "partir",
+   1
+  ],
+  "mere": [
+   "mère",
+   1
+  ],
+  "visage": [
+   "visage",
+   1
+  ],
+  "comprend": [
+   "comprend",
+   1
+  ],
+  "football1": [
+   "football",
+   1
+  ],
+  "fini": [
+   "fini",
+   1
+  ],
+  "repartir": [
+   "REPARTIR",
+   1
+  ],
+  "bas": [
+   "TOUT",
+   2
+  ],
+  "trois": [
+   "Troisième",
+   1
+  ],
+  "quinze": [
+   "15",
+   1
+  ],
+  "mb1": [
+   "buteur",
+   1
+  ],
+  "deux": [
+   "deuxième",
+   1
+  ],
+  "vingt": [
+   "21",
+   1
+  ],
+  "mb2": [
+   "buteur",
+   2
+  ],
+  "champion": [
+   "champion",
+   1
+  ],
+  "allem": [
+   "Allemagne",
+   1
+  ],
+  "rempl": [
+   "remplaçant",
+   1
+  ],
+  "alors2": [
+   "Alors",
+   2
+  ],
+  "seul": [
+   "seul",
+   1
+  ],
+  "quatre": [
+   "4",
+   1
+  ],
+  "demi": [
+   "demi-finale",
+   1
+  ],
+  "europe": [
+   "d'Europe",
+   1
+  ],
+  "mitemps": [
+   "mi-temps",
+   1
+  ],
+  "cinq": [
+   "5",
+   1
+  ],
+  "neufm": [
+   "9",
+   1
+  ],
+  "elu": [
+   "élu",
+   1
+  ],
+  "suivante": [
+   "suivante",
+   1
+  ],
+  "encore2": [
+   "encore",
+   2
+  ],
+  "frele2": [
+   "frêle",
+   2
+  ],
+  "devenu1": [
+   "devenu",
+   1
+  ],
+  "mb3": [
+   "buteur",
+   3
+  ],
+  "pays": [
+   "pays",
+   1
+  ],
+  "jugement": [
+   "jugement",
+   1
+  ],
+  "vie1": [
+   "vie",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "acteur": [
+   "l'acteur",
+   1
+  ],
+  "devenu2": [
+   "devenu",
+   2
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "partir",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "5",
+   1
+  ],
+  [
+   "pays",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TU CROIS EN TOI",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "Trop frêle ? Lui, on lui répétait qu'il n'y arriverait jamais… Il est devenu l'un des plus grands buteurs de l'histoire. ⚽🔥 Comment réussir au football quand on te dit que tu es trop petit : l'histoire vraie de Robert Lewandowski — ILS ONT FAILLI ABANDONNER, épisode 36. Sur 10, tu crois en toi à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, personne ne mesure mon rêve à ma place 💪 Et toi, ton chiffre ? 👇 C'est quoi, la phrase qu'on t'a dite et que tu n'as jamais oubliée ?"
+}

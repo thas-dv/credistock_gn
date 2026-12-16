@@ -389,3 +389,7 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - Pour chaque nouvel épisode : copier render_curie32m.py, garder les blocs NÉON + MARCHE HUMAINE, écrire de nouveaux décors en fil de fer liés aux vrais lieux et de nouvelles trajectoires CHAR[type] (le personnage doit toujours se déplacer dans l'espace). Rendu ≈ 10 min (les foules de pictogrammes ralentissent : 16 max).
 - Encodage final : lancer ffmpeg avec setsid nohup (un ffmpeg lancé en arrière-plan simple est tué à la fin de la commande Bash).
 
+
+## 16/12/2026 — ép. 36 « lewandowski36 »
+- Nouvelles fonctions réutilisables dans render_lewandowski36.py : pose « kick » + shoot() (frappes répétées vers le but, ballon dans la profondeur, filet), n_goal(level 1–3) (terrain vu derrière le tireur), giants() (petit héros entouré de géants), road() (route animée + voiture), n_village, n_exit, n_bench, goals_row() ; stamp() redéfini avec une PLAQUE SOMBRE (les tampons dorés étaient illisibles devant les tribunes lumineuses) ; TX limité à 880 px (le plan serré ×1,08 coupait les bords). flashes() dessine de gros points blancs au sol : ne pas l'utiliser avec le style néon. Rendu ≈ 17 min + encodage 4 min.
+- Followers et vues quand Metricool est en retard : Buffer (Zapier, action « sent », params organizationId + channelId au premier niveau).
