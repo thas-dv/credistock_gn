@@ -1055,6 +1055,33 @@ def s_regard(img, d, tg, k):
     if kf > 0: hit = stamp(img, "LA FIERTÉ D'UN PAYS", (W / 2, 420), 110, -4, kf, GOLD)
     return dict(hit=hit, flash=0.4 * max(0, 1 - kf / 0.25) if kf > 0 else 0)
 
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
+
 def s_you(img, d, tg, k):
     kv = kM(tg, "attendant"); hit = 0.0
     img.paste(STAD_AMAT); d = ImageDraw.Draw(img)
@@ -1516,6 +1543,33 @@ def s_regard(img, d, tg, k):
     if kf > 0: hit = stamp(img, "LA FIERTÉ D'UN PAYS", (W / 2, 420), 110, -4, kf, GOLD)
     return dict(hit=hit, flash=0.4 * max(0, 1 - kf / 0.25) if kf > 0 else 0)
 
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
+
 def s_you(img, d, tg, k):
     kv = kM(tg, "attendant"); hit = 0.0
     img.paste(CANAL_N); d = ImageDraw.Draw(img)
@@ -1531,7 +1585,7 @@ def s_you(img, d, tg, k):
 STAD_AMAT = MEDINA_N   # fonds des scènes abonne / question / logo : toits de la ville la nuit (au lieu du stade)
 
 SCENES = {"hook": s_hook, "intro": s_intro, "academie": s_academie, "strasbourg": s_strasbourg, "avranches": s_avranches, "doute": s_doute, "cri": s_cri,
-          "angers": s_angers, "mondial": s_mondial, "marseille": s_marseille, "regard": s_regard, "you": s_you, "abonne": s_abonne, "question": s_question, "logo": s_logo}
+          "angers": s_angers, "mondial": s_mondial, "marseille": s_marseille, "regard": s_regard, "abonne": s_abonne, "question": s_question, "logo": s_logo}
 BGLEVEL = {}
 def scenery(level): return Image.new("RGBA", (W, H), BG + (255,))
 
@@ -2224,6 +2278,33 @@ def s_regard(img, d, tg, k):
     if kl > 0: hit = stamp(img, "UNE LÉGENDE", (W / 2, 540), 140, -4, kl, GOLD)
     return dict(hit=hit, flash=0.4 * max(0, 1 - kl / 0.25) if kl > 0 else 0)
 
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
+
 def s_you(img, d, tg, k):
     kn = kM(tg, "non"); hit = 0.0
     img.paste(HIGH_D); d = ImageDraw.Draw(img)
@@ -2779,6 +2860,33 @@ def s_regard(img, d, tg, k):
     if ks > 0: hit = stamp(img, "ELLE A OUVERT LA SIENNE", (W / 2, 540), 84, -4, ks, GOLD)
     return dict(hit=hit, flash=0.4 * max(0, 1 - ks / 0.25) if ks > 0 else 0)
 
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
+
 def s_you(img, d, tg, k):
     kf = kM(tg, "fermee"); kv = kM(tg, "vie"); hit = 0.0
     img.paste(COR_N); d = ImageDraw.Draw(img)
@@ -3329,6 +3437,33 @@ def s_regard(img, d, tg, k):
     if kr > 0: hit = stamp(img, "IL A TOUT RECONSTRUIT", (W / 2, 460), 90, -4, kr, GOLD)
     return dict(hit=hit, flash=0.4 * max(0, 1 - kr / 0.25) if kr > 0 else 0)
 
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
+
 def s_you(img, d, tg, k):
     kc = kM(tg, "chute"); kv = kM(tg, "vie"); hit = 0.0
     img.paste(RUIN_D); d = ImageDraw.Draw(img); _dust(d, tg, 0.6)
@@ -3744,6 +3879,33 @@ def s_regard(img, d, tg, k):
     TX(d, 250, "MIS À LA PORTE…", 110, WHITE, kM(tg, "homme"))
     if kc > 0: hit = stamp(img, "IL A CHANGÉ LE MONDE", (W / 2, 460), 92, -4, kc, GOLD)
     return dict(hit=hit, flash=0.4 * max(0, 1 - kc / 0.25) if kc > 0 else 0)
+
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
 
 def s_you(img, d, tg, k):
     kf = kM(tg, "fermee"); kv = kM(tg, "vie"); hit = 0.0
@@ -4270,6 +4432,33 @@ def s_regard(img, d, tg, k):
     TX(d, 250, "PAS PRIS…", 120, WHITE, kM(tg, "garcon"))
     if kl > 0: hit = stamp(img, "UNE LÉGENDE", (W / 2, 440), 140, -4, kl, GOLD)
     return dict(hit=hit, flash=0.4 * max(0, 1 - kl / 0.25) if kl > 0 else 0)
+
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
 
 def s_you(img, d, tg, k):
     kli = kM(tg, "liste2"); kv = kM(tg, "avenir"); hit = 0.0
@@ -4985,6 +5174,33 @@ def s_regard(img, d, tg, k):
         d.line((120, 250, W - 120, 250), fill=RED2, width=14)
         hit = stamp(img, "MEILLEUR JOUEUR DE L'ANNÉE", (W / 2, 420), 90, -4, kd, GOLD)
     return dict(hit=hit, flash=0.4 * max(0, 1 - kd / 0.25) if kd > 0 else 0)
+
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
 
 def s_you(img, d, tg, k):
     kn = kM(tg, "non"); ka = kM(tg, "avenir"); hit = 0.0
@@ -6829,6 +7045,33 @@ def s_legende(img, d, tg, k):
     if kt > 0: hit = stamp(img, "A CHANGÉ LA SCIENCE", (W / 2, 600), 110, -4, kt, GOLD)
     return dict(hit=hit, shake=hit * 0.4, flash=0.4 * max(0, 1 - kt / 0.2) if kt > 0 else 0)
 
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
+
 def s_you(img, d, tg, k):
     ka = kM(tg, "avenir1"); kp = kM(tg, "porte"); hit = 0.0
     img.paste(UNIV_N); d = ImageDraw.Draw(img)
@@ -6867,7 +7110,7 @@ def s_abonne(img, d, tg, k):
 
 SCENES = {"hook": s_hook, "intro": s_intro, "enfance": s_enfance, "secret": s_secret, "accord": s_accord, "doute": s_doute,
           "cri": s_cri, "paris": s_paris, "physique": s_physique, "polonium": s_polonium, "nobel": s_nobel, "legende": s_legende,
-          "you": s_you, "abonne": s_abonne, "question": s_question, "logo": s_logo}
+          "abonne": s_abonne, "question": s_question, "logo": s_logo}
 
 def PATH(typ, k, tg):
     st = SC[typ]
@@ -7547,6 +7790,33 @@ def s_legende(img, d, tg, k):
     if kt > 0: hit = stamp(img, "A CHANGÉ LA SCIENCE", (W / 2, 600), 110, -4, kt, GOLD)
     return dict(hit=hit, shake=hit * 0.4, flash=0.4 * max(0, 1 - kt / 0.2) if kt > 0 else 0)
 
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
+
 def s_you(img, d, tg, k):
     ka = kM(tg, "avenir1"); kp = kM(tg, "porte"); hit = 0.0
     img.paste(UNIV_N); d = ImageDraw.Draw(img)
@@ -7584,7 +7854,7 @@ def s_abonne(img, d, tg, k):
 
 SCENES.update({"hook": s_hook, "intro": s_intro, "enfance": s_enfance, "secret": s_secret, "accord": s_accord, "doute": s_doute,
                "cri": s_cri, "paris": s_paris, "physique": s_physique, "polonium": s_polonium, "nobel": s_nobel, "legende": s_legende,
-               "you": s_you, "abonne": s_abonne})
+               "abonne": s_abonne})
 def PATH(typ, k, tg): return (1.0, 0.0, 0.0, 0.0, False)
 _CAMF0 = CAMF
 def CAMF(typ, k, tg): return _follow(typ, k, _CAMF0(typ, k, tg))
@@ -8550,10 +8820,13 @@ def ch_leg(k):
     e = RM("etoile", "legende")
     return [(0, C, 3.4, None, 180), (e, C, 1.45, "walk", None), (e + 0.2, C, 1.45, "fist", 180), (e + 12, C, 1.45, "fist", 180)]
 def ch_you(k):
-    p = RM("jugement", "you")
+    p = 1.0
     return [(0, C, 3.4, None, 180), (max(0.6, p), C, 1.6, "walk", None), (p + 0.2, C, 1.6, "point", 180), (p + 12, C, 1.6, "point", 180)]
+def ch_choix(k):
+    c = RM("cache1", "choix"); a = RM("assume1", "choix")
+    return [(0, C, 2.6, None, 180), (max(0.5, c - 0.35), C, 1.6, "walk", None), (c, C - 190, 1.5, "walk", None), (c + 0.1, C - 190, 1.5, "sad_stand", 200), (a - 0.45, C - 190, 1.5, "sad_stand", 200), (a, C + 190, 1.5, "run", None), (a + 0.1, C + 190, 1.5, "fist", 180), (a + 12, C + 190, 1.5, "fist", 180)]
 CHAR.clear()
-CHAR.update({"hook": ch_hook, "intro": ch_intro, "depart": ch_depart, "ruelle": ch_ruelle, "dos": ch_dos, "doute": ch_doute, "cri": ch_cri, "asie": ch_asie, "refus": ch_refus,
+CHAR.update({"choix": ch_choix, "hook": ch_hook, "intro": ch_intro, "depart": ch_depart, "ruelle": ch_ruelle, "dos": ch_dos, "doute": ch_doute, "cri": ch_cri, "asie": ch_asie, "refus": ch_refus,
              "continue": ch_continue, "h73": ch_73, "legende": ch_leg, "you": ch_you, "abonne": ch_abonne})
 
 # ---------------------------------------------------------------- scènes
@@ -8737,6 +9010,33 @@ def s_legende(img, d, tg, k):
     if ke > 0: hit = stamp(img, "A SON ÉTOILE", (W / 2, 560), 128, -4, ke, GOLD); d = ImageDraw.Draw(img); TX(d, 700, "À HOLLYWOOD", 84, WHITE, ke - 0.35)
     return dict(hit=hit, shake=hit * 0.4, flash=0.4 * max(0, 1 - ke / 0.2) if ke > 0 else 0)
 
+def duo(img, tg, kc, ka):
+    """deux panneaux de choix : CACHE (froid) / ASSUME (doré), celui qu'on prononce s'allume"""
+    for x, s_, kk, col in ((318, "CACHE", kc, ICE), (762, "ASSUME", ka, GOLD)):
+        if kk <= -0.6: continue
+        on = kk > 0; p = 1 + (0.16 * math.exp(-kk * 6) if on else 0) + (0.02 * math.sin(tg * 7) if on else 0); hw, hh = 200 * p, 88 * p
+        if on: _glow(img, (x - hw, 600 - hh, x + hw, 600 + hh), col, 130, 34)
+        d = ImageDraw.Draw(img); d.rounded_rectangle((x - hw, 600 - hh, x + hw, 600 + hh), 30, fill=col if on else (18, 16, 18), outline=col, width=8)
+        text(d, (x, 600), s_, fit(s_, int(96 * p), 335 * p), BG if on else col, BOLD)
+
+def s_choix(img, d, tg, k):
+    kc = kM(tg, "cache1"); ka = kM(tg, "assume1"); ke = kM(tg, "ecris"); hit = 0.0
+    img.paste(CAST); J = _H(img, "choix", k, tg)
+    if kc > 0: voice(img, J["head"][0], J["head"][1], tg, 1.0 if ka <= 0 else 0.0)
+    topsh(img, 0.9); duo(img, tg, kc, ka); d = ImageDraw.Draw(img)
+    text(d, (W / 2, 260), "ET TOI ?", int(130 + 40 * (1 - eout(k / 0.2))), ORANGE, BOLD, stroke=8, scol=BG)
+    kq = kM(tg, "accentq")
+    if kq > 0: TX(d, 410, "TON ACCENT, TU LE…", 88, WHITE, kq)
+    if ke > 0: TX(d, 770, "ÉCRIS-LE EN COMMENTAIRE", 68, WHITE, ke)
+    for q in (kc, ka):
+        if 0 < q < 0.25: hit = 1 - q / 0.25
+    return dict(hit=hit * 0.8, shake=hit * 0.4)
+
+def s_question(img, d, tg, k):
+    img.paste(BOUL); dim(img, 0.6); d = ImageDraw.Draw(img)
+    MAN(img, C - 330, 1.5, 180, "sad_stand", tg, 1.0); gx, gy = proj(C + 330, 1.5); PIC(img, gx, gy, HREF / 1.5, 180, "fist", 0, tg)
+    return dict(hit=0.0)
+
 def s_you(img, d, tg, k):
     kp = kM(tg, "jugement"); ka = kM(tg, "place1") + 0.45; hit = 0.0
     img.paste(CAST); _H(img, "you", k, tg); topsh(img); d = ImageDraw.Draw(img)
@@ -8763,8 +9063,8 @@ def s_abonne(img, d, tg, k):
     return dict(hit=hit)
 
 SCENES.clear()
-SCENES.update({"hook": s_hook, "intro": s_intro, "depart": s_depart, "ruelle": s_ruelle, "dos": s_dos, "doute": s_doute, "cri": s_cri, "asie": s_asie, "refus": s_refus,
-               "continue": s_continue, "h73": s_73, "legende": s_legende, "you": s_you, "abonne": s_abonne, "question": s_question, "logo": s_logo})
+SCENES.update({"choix": s_choix, "hook": s_hook, "intro": s_intro, "depart": s_depart, "ruelle": s_ruelle, "dos": s_dos, "doute": s_doute, "cri": s_cri, "asie": s_asie, "refus": s_refus,
+               "continue": s_continue, "h73": s_73, "legende": s_legende, "abonne": s_abonne, "question": s_question, "logo": s_logo})
 
 def _CAMF37(typ, k, tg):
     hh = (6 * math.sin(tg * 2.1), 5 * math.sin(tg * 1.7 + 1)); dur = 3.0
@@ -8777,7 +9077,7 @@ def _CAMF37(typ, k, tg):
     T_ = {"hook": (1.1, 1.2, 40, -30, 0.05, -0.04, -0.03), "intro": (1.06, 1.18, 60, -60, -0.08, 0.06, 0.05), "depart": (1.04, 1.12, 60, -50, 0.06, -0.06, 0.03),
           "ruelle": (1.04, 1.18, 50, -50, -0.08, 0.08, 0.04), "dos": (1.04, 1.2, 50, -40, 0.06, -0.05, 0.04), "doute": (1.24, 1.1, 60, -40, -0.07, 0.05, -0.04),
           "asie": (1.04, 1.16, -50, 50, 0.08, -0.08, 0.05), "refus": (1.04, 1.14, 40, -40, -0.05, 0.06, 0.03), "continue": (1.14, 1.04, -40, 40, 0.09, -0.07, 0.05),
-          "h73": (1.04, 1.16, 0, 0, 0.05, -0.04, 0.05), "legende": (1.04, 1.16, -20, 20, 0.04, -0.05, 0.06), "you": (1.06, 1.16, -60, 30, 0.06, -0.04, 0.0), "abonne": (1.04, 1.1, -20, 20, 0.03, -0.03, 0.0)}
+          "h73": (1.04, 1.16, 0, 0, 0.05, -0.04, 0.05), "legende": (1.04, 1.16, -20, 20, 0.04, -0.05, 0.06), "choix": (1.04, 1.12, 0, 0, -0.04, 0.05, 0.02), "you": (1.06, 1.16, -60, 30, 0.06, -0.04, 0.0), "abonne": (1.04, 1.1, -20, 20, 0.03, -0.03, 0.0)}
     if typ not in T_: return None
     z0, z1, x0, x1, y0, y1, p = T_[typ]
     return (lerp(z0, z1, u), lerp(x0, x1, u) + hh[0], hh[1], lerp(y0, y1, u), p, 0.0)

@@ -10,13 +10,20 @@
   6
  ],
  "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 37 » (promesse de l'ép. 36 tenue) — « On t'a jugé sur ton accent ? » : l'histoire vraie de Bruce Lee",
- "voice_id": "Azure « Marc » (DragonHD) via Speko — 115,5 s brut, reprise parasite coupée -> cutmap ×1,13",
- "voice_prompt": "On t'a jugé sur ton accent ? Lui, des producteurs d'Hollywood pensaient que le public ne comprendrait pas le sien. Aujourd'hui, c'est une légende dans le monde entier. Ils ont failli abandonner. Épisode 37. L'histoire vraie de Bruce Lee. À dix-huit ans, il part pour l'Amérique avec cent dollars en poche. À Seattle, il est serveur dans un restaurant, et il dort dans une petite chambre, juste au-dessus. À côté, il enseigne le kung-fu… dans une ruelle, dans des parkings. Il décroche enfin un rôle à la télé. Mais la série s'arrête au bout d'une saison. Puis il se blesse gravement au dos. Des médecins lui disent qu'il ne combattra plus jamais. Il aurait pu se dire : « ce rêve, ce n'est pas pour moi. » ALORS IL VA TRAVERSER L'OCÉAN ! En 1971, il tourne en Asie, avec un petit budget. À Hong Kong, le film bat le record du box-office. La même année, Hollywood cherche le héros d'une série. Le premier rôle va à un autre : son accent inquiète les producteurs. Lui, il continue. Son film suivant bat son propre record. Ensuite, il écrit et réalise le sien. Et en 1973… c'est Hollywood qui vient le chercher. Premier rôle ! Celui qu'on jugeait sur son accent a aujourd'hui son étoile à Hollywood. Et toi… tu vas laisser un jugement décider de ta place ? Abonne-toi : demain, l'épisode 38, le sprinteur éliminé dès son premier tour aux Jeux… devenu l'homme le plus rapide du monde. Réponds-moi en commentaire : sur 10, ta confiance est à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "voice_id": "Azure « Marc » via Speko — 107,0 s brut -> cutmap",
+ "voice_prompt": "On t'a jugé sur ton accent ? Lui, des producteurs d'Hollywood pensaient que le public ne comprendrait pas le sien. Aujourd'hui, c'est une légende dans le monde entier. Abonne-toi : demain, le sprinteur éliminé dès son premier tour aux Jeux… devenu l'homme le plus rapide du monde. Ils ont failli abandonner. Épisode 37. L'histoire vraie de Bruce Lee. À dix-huit ans, il part pour l'Amérique avec cent dollars en poche. À Seattle, il est serveur dans un restaurant, et il dort dans une petite chambre, juste au-dessus. À côté, il enseigne le kung-fu… dans une ruelle, dans des parkings. Il décroche enfin un rôle à la télé. Mais la série s'arrête au bout d'une saison. Puis il se blesse gravement au dos. Des médecins lui disent qu'il ne combattra plus jamais. Il aurait pu se dire : « ce rêve, ce n'est pas pour moi. » ALORS IL VA TRAVERSER L'OCÉAN ! En 1971, il tourne en Asie, avec un petit budget. À Hong Kong, le film bat le record du box-office. La même année, Hollywood cherche le héros d'une série. Le premier rôle va à un autre : son accent inquiète les producteurs. Et toi, ton accent : tu le caches, ou tu l'assumes ? Écris-le en commentaire. Lui, il continue. Son film suivant bat son propre record. Ensuite, il écrit et réalise le sien. Et en 1973… c'est Hollywood qui vient le chercher. Premier rôle ! Celui qu'on jugeait sur son accent a aujourd'hui son étoile à Hollywood. Alors, réponds-moi : tu caches, ou tu assumes ? Mindset 24. Change ton mental. Change ta vie.",
  "scenes": [
   {
    "type": "hook",
    "at": [
     "On",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
     1
    ]
   },
@@ -77,6 +84,13 @@
    ]
   },
   {
+   "type": "choix",
+   "at": [
+    "Et",
+    2
+   ]
+  },
+  {
    "type": "continue",
    "at": [
     "Lui",
@@ -98,24 +112,10 @@
    ]
   },
   {
-   "type": "you",
-   "at": [
-    "toi",
-    1
-   ]
-  },
-  {
-   "type": "abonne",
-   "at": [
-    "Abonne-toi",
-    1
-   ]
-  },
-  {
    "type": "question",
    "at": [
-    "Réponds-moi",
-    1
+    "Alors",
+    2
    ]
   },
   {
@@ -160,19 +160,19 @@
    1
   ],
   "q_line1": [
-   "sur",
-   3
+   "caches",
+   2
   ],
   "q_line2": [
-   "combien",
+   "assumes",
    1
   ],
   "q_cta": [
-   "combien",
+   "assumes",
    1
   ],
   "q_end": [
-   "combien",
+   "assumes",
    1
   ],
   "brand": [
@@ -343,22 +343,14 @@
   ],
   "premier2": [
    "Premier",
-   2
+   3
   ],
   "accent3": [
    "accent",
-   3
+   4
   ],
   "etoile": [
    "étoile",
-   1
-  ],
-  "jugement": [
-   "jugement",
-   1
-  ],
-  "place1": [
-   "place",
    1
   ],
   "demain": [
@@ -371,6 +363,22 @@
   ],
   "devenu2": [
    "devenu",
+   1
+  ],
+  "accentq": [
+   "accent",
+   3
+  ],
+  "cache1": [
+   "caches",
+   1
+  ],
+  "assume1": [
+   "l'assumes",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
    1
   ]
  },
@@ -397,13 +405,13 @@
  "keywords": [],
  "question": {
   "lines": [
-   "SUR 10,",
-   "TA CONFIANCE EST",
-   "À COMBIEN ?"
+   "TON ACCENT :",
+   "TU LE CACHES",
+   "OU TU L'ASSUMES ?"
   ],
-  "highlight": "COMBIEN",
-  "cta": "ÉCRIS TON CHIFFRE"
+  "highlight": "CACHE OU ASSUME",
+  "cta": "ÉCRIS TA RÉPONSE"
  },
- "caption": "On t'a jugé sur ton accent ? Lui, des producteurs pensaient que le public ne le comprendrait pas… Il est devenu une légende dans le monde entier. 🎬🔥 Comment garder confiance en soi quand on te juge : l'histoire vraie de Bruce Lee — ILS ONT FAILLI ABANDONNER, épisode 37. Sur 10, ta confiance est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
- "pinned_comment": "Je commence : 10/10, mon accent raconte d'où je viens, pas où je vais 💪 Et toi, ton chiffre ? 👇 On s'est déjà moqué de ta façon de parler ? Raconte-moi."
+ "caption": "On t'a jugé sur ton accent ? Lui, des producteurs pensaient que le public ne le comprendrait pas… Il est devenu une légende dans le monde entier. 🎬🔥 Ton accent : tu le caches ou tu l'assumes ? Écris CACHE ou ASSUME 👇 Comment garder confiance en soi quand on te juge : l'histoire vraie de Bruce Lee — ILS ONT FAILLI ABANDONNER, épisode 37. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "ASSUME 💪 Mon accent raconte d'où je viens, pas où je vais. Et toi : CACHE ou ASSUME ? 👇"
 }
