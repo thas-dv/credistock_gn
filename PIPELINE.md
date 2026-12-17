@@ -393,3 +393,8 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 ## 16/12/2026 — ép. 36 « lewandowski36 »
 - Nouvelles fonctions réutilisables dans render_lewandowski36.py : pose « kick » + shoot() (frappes répétées vers le but, ballon dans la profondeur, filet), n_goal(level 1–3) (terrain vu derrière le tireur), giants() (petit héros entouré de géants), road() (route animée + voiture), n_village, n_exit, n_bench, goals_row() ; stamp() redéfini avec une PLAQUE SOMBRE (les tampons dorés étaient illisibles devant les tribunes lumineuses) ; TX limité à 880 px (le plan serré ×1,08 coupait les bords). flashes() dessine de gros points blancs au sol : ne pas l'utiliser avec le style néon. Rendu ≈ 17 min + encodage 4 min.
 - Followers et vues quand Metricool est en retard : Buffer (Zapier, action « sent », params organizationId + channelId au premier niveau).
+
+## 17/12/2026 — ép. 37 « lee37 »
+- Nouvelles fonctions réutilisables dans render_lee37.py : pose « form » + fight() (enchaînement d'art martial en boucle), pose « tray », voice(img, x, y, t, broken) (ondes de voix), clapper(), _fstar() (étoile au sol), _ship(), n_casting, n_dock, n_resto, n_alley, n_bedroom, n_ocean, n_jungle, n_hk, n_boulevard ; bigword() avec tunnel et marges.
+- Rendu 2× plus rapide : lancer DEUX rendus en parallèle (t_from t_to : 0–34 s et 34–fin), puis concaténer avec ffmpeg -f concat.
+- Toujours lire la transcription en entier : la voix Azure peut répéter une phrase ou ajouter un passage parasite (couper avec cutmap début:fin).

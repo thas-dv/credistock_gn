@@ -1,0 +1,409 @@
+{
+ "date": "2026-12-17",
+ "style": "lee37",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 37",
+ "episode": 37,
+ "perso": "pictogramme 3D orange qui enchaîne des mouvements d'art martial en solo (style néon définitif)",
+ "bg": [
+  4,
+  4,
+  6
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 37 » (promesse de l'ép. 36 tenue) — « On t'a jugé sur ton accent ? » : l'histoire vraie de Bruce Lee",
+ "voice_id": "Azure « Marc » (DragonHD) via Speko — 115,5 s brut, reprise parasite coupée -> cutmap ×1,13",
+ "voice_prompt": "On t'a jugé sur ton accent ? Lui, des producteurs d'Hollywood pensaient que le public ne comprendrait pas le sien. Aujourd'hui, c'est une légende dans le monde entier. Ils ont failli abandonner. Épisode 37. L'histoire vraie de Bruce Lee. À dix-huit ans, il part pour l'Amérique avec cent dollars en poche. À Seattle, il est serveur dans un restaurant, et il dort dans une petite chambre, juste au-dessus. À côté, il enseigne le kung-fu… dans une ruelle, dans des parkings. Il décroche enfin un rôle à la télé. Mais la série s'arrête au bout d'une saison. Puis il se blesse gravement au dos. Des médecins lui disent qu'il ne combattra plus jamais. Il aurait pu se dire : « ce rêve, ce n'est pas pour moi. » ALORS IL VA TRAVERSER L'OCÉAN ! En 1971, il tourne en Asie, avec un petit budget. À Hong Kong, le film bat le record du box-office. La même année, Hollywood cherche le héros d'une série. Le premier rôle va à un autre : son accent inquiète les producteurs. Lui, il continue. Son film suivant bat son propre record. Ensuite, il écrit et réalise le sien. Et en 1973… c'est Hollywood qui vient le chercher. Premier rôle ! Celui qu'on jugeait sur son accent a aujourd'hui son étoile à Hollywood. Et toi… tu vas laisser un jugement décider de ta place ? Abonne-toi : demain, l'épisode 38, le sprinteur éliminé dès son premier tour aux Jeux… devenu l'homme le plus rapide du monde. Réponds-moi en commentaire : sur 10, ta confiance est à combien ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "On",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "depart",
+   "at": [
+    "18",
+    1
+   ]
+  },
+  {
+   "type": "ruelle",
+   "at": [
+    "côté",
+    1
+   ]
+  },
+  {
+   "type": "dos",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "aurait",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "asie",
+   "at": [
+    "1971",
+    1
+   ]
+  },
+  {
+   "type": "refus",
+   "at": [
+    "même",
+    1
+   ]
+  },
+  {
+   "type": "continue",
+   "at": [
+    "Lui",
+    3
+   ]
+  },
+  {
+   "type": "h73",
+   "at": [
+    "1973",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celui",
+    1
+   ]
+  },
+  {
+   "type": "you",
+   "at": [
+    "toi",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Réponds-moi",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "jugé",
+   1
+  ],
+  "build_start": [
+   "aurait",
+   1
+  ],
+  "build_end": [
+   "moi",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "record",
+   1
+  ],
+  "gate2": [
+   "continue",
+   1
+  ],
+  "sunrise": [
+   "Celui",
+   1
+  ],
+  "arms_up": [
+   "étoile",
+   1
+  ],
+  "q_line1": [
+   "sur",
+   3
+  ],
+  "q_line2": [
+   "combien",
+   1
+  ],
+  "q_cta": [
+   "combien",
+   1
+  ],
+  "q_end": [
+   "combien",
+   1
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "prod": [
+   "producteurs",
+   1
+  ],
+  "comprendrait": [
+   "comprendrait",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "legende0": [
+   "légende",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "amerique": [
+   "l'Amérique",
+   1
+  ],
+  "cent": [
+   "100",
+   1
+  ],
+  "seattle": [
+   "Seattle",
+   1
+  ],
+  "serveur": [
+   "serveur",
+   1
+  ],
+  "chambre": [
+   "dort",
+   1
+  ],
+  "enseigne": [
+   "enseigne",
+   1
+  ],
+  "ruelle": [
+   "ruelle",
+   1
+  ],
+  "parkings": [
+   "parkings",
+   1
+  ],
+  "decroche": [
+   "décroche",
+   1
+  ],
+  "role1": [
+   "rôle",
+   1
+  ],
+  "mais": [
+   "Mais",
+   1
+  ],
+  "saison": [
+   "saison",
+   1
+  ],
+  "blesse": [
+   "blesse",
+   1
+  ],
+  "medecins": [
+   "médecins",
+   1
+  ],
+  "plus": [
+   "jamais",
+   1
+  ],
+  "reve": [
+   "rêve",
+   1
+  ],
+  "moi": [
+   "moi",
+   1
+  ],
+  "ocean": [
+   "L'OCÉAN",
+   1
+  ],
+  "asie0": [
+   "Asie",
+   1
+  ],
+  "budget": [
+   "budget",
+   1
+  ],
+  "hong": [
+   "Hong",
+   1
+  ],
+  "record1": [
+   "record",
+   1
+  ],
+  "heros": [
+   "héros",
+   1
+  ],
+  "autre": [
+   "autre",
+   1
+  ],
+  "accent2": [
+   "accent",
+   2
+  ],
+  "continue0": [
+   "continue",
+   1
+  ],
+  "suivant": [
+   "suivant",
+   1
+  ],
+  "record2": [
+   "record",
+   2
+  ],
+  "ensuite": [
+   "Ensuite",
+   1
+  ],
+  "ecrit": [
+   "écrit",
+   1
+  ],
+  "realise": [
+   "réalise",
+   1
+  ],
+  "holly2": [
+   "Hollywood",
+   2
+  ],
+  "premier2": [
+   "Premier",
+   2
+  ],
+  "accent3": [
+   "accent",
+   3
+  ],
+  "etoile": [
+   "étoile",
+   1
+  ],
+  "jugement": [
+   "jugement",
+   1
+  ],
+  "place1": [
+   "place",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "sprinteur": [
+   "sprinteur",
+   1
+  ],
+  "devenu2": [
+   "devenu",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "blesse",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "record",
+   1
+  ],
+  [
+   "étoile",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "SUR 10,",
+   "TA CONFIANCE EST",
+   "À COMBIEN ?"
+  ],
+  "highlight": "COMBIEN",
+  "cta": "ÉCRIS TON CHIFFRE"
+ },
+ "caption": "On t'a jugé sur ton accent ? Lui, des producteurs pensaient que le public ne le comprendrait pas… Il est devenu une légende dans le monde entier. 🎬🔥 Comment garder confiance en soi quand on te juge : l'histoire vraie de Bruce Lee — ILS ONT FAILLI ABANDONNER, épisode 37. Sur 10, ta confiance est à combien ? 👇 Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "Je commence : 10/10, mon accent raconte d'où je viens, pas où je vais 💪 Et toi, ton chiffre ? 👇 On s'est déjà moqué de ta façon de parler ? Raconte-moi."
+}
