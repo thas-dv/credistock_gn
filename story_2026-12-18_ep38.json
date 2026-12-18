@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-18",
+ "style": "bolt38",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 38",
+ "episode": 38,
+ "perso": "pictogramme 3D orange qui sprinte face caméra (style néon définitif)",
+ "bg": [
+  4,
+  4,
+  6
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 38 » (promesse de l'ép. 37 tenue) — « Critiqué par les tiens ? » : l'histoire vraie d'Usain Bolt",
+ "voice_id": "Azure « Marc » via Speko — 105,0 s brut -> cutmap ×1,13",
+ "voice_prompt": "Critiqué par les tiens ? Lui, à dix-neuf ans, son propre public l'a hué. Aujourd'hui, c'est l'homme le plus rapide de l'histoire. Abonne-toi : demain, le garçon que les autres élèves comparaient à un extraterrestre… devenu l'un des comiques les plus connus de la planète. Ils ont failli abandonner. Épisode 38. L'histoire vraie d'Usain Bolt. Il grandit dans un petit village de Jamaïque, où ses parents tiennent une épicerie. À quinze ans, à Kingston, il devient champion du monde junior. Le stade l'acclame. Deux ans plus tard, ce sont les Jeux d'Athènes. Il revient de blessure. Cinquième de sa série : éliminé, dès son premier tour. Puis il retrouve Kingston. En plein relais, sa cuisse lâche. Il s'arrête… et le stade le hue. Certains crient qu'il a fait exprès. Ce soir-là, il se demande s'il doit vraiment continuer. ALORS IL VA COURIR ENCORE PLUS VITE ! Son entraîneur le voit sur quatre cents mètres. Lui, il réclame le cent mètres. En mai 2008, à New York… record du monde ! Et toi, les critiques : ça te casse, ou ça te booste ? Écris-le en commentaire. Lui, ça le booste. Le même été, aux Jeux de Pékin, il gagne le cent mètres avec un lacet défait. Et il bat encore le record. En 2009, à Berlin : neuf secondes cinquante-huit. Depuis dix-sept ans, personne n'a fait mieux. Celui que son public a hué… a gagné huit médailles d'or olympiques. Alors, réponds-moi : ça te casse, ou ça te booste ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Critiqué",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "village",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "athenes",
+   "at": [
+    "Deux",
+    1
+   ]
+  },
+  {
+   "type": "relais",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Ce",
+    2
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "cent",
+   "at": [
+    "Son",
+    3
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    2
+   ]
+  },
+  {
+   "type": "pekin",
+   "at": [
+    "Lui",
+    3
+   ]
+  },
+  {
+   "type": "berlin",
+   "at": [
+    "En",
+    4
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celui",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Critiqué",
+   1
+  ],
+  "build_start": [
+   "demande",
+   1
+  ],
+  "build_end": [
+   "continuer",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "réclame",
+   1
+  ],
+  "gate2": [
+   "gagne",
+   1
+  ],
+  "sunrise": [
+   "Celui",
+   1
+  ],
+  "arms_up": [
+   "médailles",
+   1
+  ],
+  "q_line1": [
+   "casse",
+   2
+  ],
+  "q_line2": [
+   "booste",
+   3
+  ],
+  "q_cta": [
+   "booste",
+   3
+  ],
+  "q_end": [
+   "booste",
+   3
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "Lui",
+   1
+  ],
+  "hue0": [
+   "hué",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "rapide": [
+   "rapide",
+   1
+  ],
+  "histo0": [
+   "l'histoire",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "garcon": [
+   "garçon",
+   1
+  ],
+  "extra": [
+   "extraterrestre",
+   1
+  ],
+  "devenu2": [
+   "devenu",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   2
+  ],
+  "petit": [
+   "petit",
+   1
+  ],
+  "jam": [
+   "Jamaïque",
+   1
+  ],
+  "epicerie": [
+   "épicerie",
+   1
+  ],
+  "quinze": [
+   "15",
+   1
+  ],
+  "champion": [
+   "champion",
+   1
+  ],
+  "junior": [
+   "junior",
+   1
+  ],
+  "acclame": [
+   "l'acclame",
+   1
+  ],
+  "jeux1": [
+   "Jeux",
+   1
+  ],
+  "blessure": [
+   "blessure",
+   1
+  ],
+  "cinq": [
+   "5e",
+   1
+  ],
+  "elimine": [
+   "éliminé",
+   1
+  ],
+  "premier": [
+   "premier",
+   1
+  ],
+  "king2": [
+   "Kingston",
+   2
+  ],
+  "relais0": [
+   "relais",
+   1
+  ],
+  "cuisse": [
+   "cuisse",
+   1
+  ],
+  "arrete": [
+   "s'arrête",
+   1
+  ],
+  "hue1": [
+   "hue",
+   1
+  ],
+  "crient": [
+   "crient",
+   1
+  ],
+  "expres": [
+   "exprès",
+   1
+  ],
+  "demande": [
+   "demande",
+   1
+  ],
+  "doit": [
+   "doit",
+   1
+  ],
+  "plus2": [
+   "ENCORE",
+   1
+  ],
+  "quatre": [
+   "400",
+   1
+  ],
+  "lui2": [
+   "Lui",
+   2
+  ],
+  "cent1": [
+   "100",
+   1
+  ],
+  "mai": [
+   "mai",
+   1
+  ],
+  "york": [
+   "York",
+   1
+  ],
+  "record1": [
+   "record",
+   1
+  ],
+  "critiques": [
+   "critiques",
+   1
+  ],
+  "casse1": [
+   "casse",
+   1
+  ],
+  "booste1": [
+   "booste",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "booste2": [
+   "booste",
+   2
+  ],
+  "meme": [
+   "même",
+   1
+  ],
+  "pekin0": [
+   "Pékin",
+   1
+  ],
+  "gagne": [
+   "gagne",
+   1
+  ],
+  "lacet": [
+   "lacet",
+   1
+  ],
+  "bat": [
+   "bat",
+   1
+  ],
+  "record2": [
+   "record",
+   2
+  ],
+  "berlin0": [
+   "Berlin",
+   1
+  ],
+  "neuf": [
+   "9",
+   1
+  ],
+  "huit58": [
+   "58",
+   1
+  ],
+  "depuis": [
+   "Depuis",
+   1
+  ],
+  "personne0": [
+   "personne",
+   1
+  ],
+  "hue2": [
+   "hué",
+   2
+  ],
+  "huit": [
+   "huit",
+   1
+  ],
+  "olymp": [
+   "olympiques",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "cuisse",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "record",
+   1
+  ],
+  [
+   "médailles",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "LES CRITIQUES :",
+   "ÇA TE CASSE",
+   "OU ÇA TE BOOSTE ?"
+  ],
+  "highlight": "CASSE OU BOOSTE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Critiqué par les tiens ? Lui, à 19 ans, son propre stade l'a hué… Il est devenu l'homme le plus rapide de l'histoire. ⚡🔥 Les critiques : ça te casse ou ça te booste ? Écris CASSE ou BOOSTE 👇 Comment rester motivé quand on te critique : l'histoire vraie d'Usain Bolt — ILS ONT FAILLI ABANDONNER, épisode 38. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "BOOSTE 💪 Chaque critique me donne une raison de plus de continuer. Et toi : CASSE ou BOOSTE ? 👇"
+}

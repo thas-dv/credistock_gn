@@ -399,3 +399,8 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - Rendu 2× plus rapide : lancer DEUX rendus en parallèle (t_from t_to : 0–34 s et 34–fin), puis concaténer avec ffmpeg -f concat.
 - Toujours lire la transcription en entier : la voix Azure peut répéter une phrase ou ajouter un passage parasite (couper avec cutmap début:fin).
 - STRUCTURE v2 demandée par l'utilisateur le 17/12 (« commence par l'annonce et l'abonnement ») : accroche 0–7 s -> « Abonne-toi : demain… » -> titre de série + histoire -> question à 2 choix liée à l'histoire vers 65–70 % -> fin de l'histoire -> rappel court de la question -> slogan. Scènes « abonne » (2e), « choix » + duo() et « question » dans render_lee37.py. L'utilisateur n'a PAS encore dit si elle devient la règle : lui redemander s'il n'a pas répondu, et comparer les commentaires.
+
+## 18/12/2026 — ép. 38 « bolt38 »
+- Nouvelles fonctions réutilisables dans render_bolt38.py (= render_lee37.py head -n 8741 + bloc) : race() (sprint face caméra, ground() qui défile), poses « limp » et « start », boo(), chrono(), shoe(), medals(), fans(), speedlines(), n_track(kind), n_jam(). Bandeau de série descendu à y = 125 (il était coupé en plan serré).
+- Contrôle rapide : shots.py (rendre quelques images avant le rendu complet) -> 2 rendus parallèles (0–37, 37–fin) ≈ 12 min + encodage 4 min.
+- LIMITE METRICOOL : ≈ 15 TikTok déjà publiés en décembre (plafond gratuit 20/mois) -> atteint vers le 22–23/12 ; prévoir Buffer pour la suite.
