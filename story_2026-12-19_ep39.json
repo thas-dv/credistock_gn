@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-19",
+ "style": "atkinson39",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 39",
+ "episode": 39,
+ "perso": "pictogramme 3D orange (style néon définitif) + grand visage-émoticône générique qui fait des grimaces",
+ "bg": [
+  4,
+  4,
+  6
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 39 » (promesse de l'ép. 38 tenue) — « Moqué à l'école ? » : l'histoire vraie de Rowan Atkinson",
+ "voice_id": "Azure « Marc » via Speko — 101,6 s brut -> cutmap",
+ "voice_prompt": "Moqué à l'école ? Lui, on disait qu'il ressemblait à un extraterrestre. Aujourd'hui, son visage fait rire le monde entier. Abonne-toi : demain, la fille à qui des étudiants prédisaient qu'elle ne serait jamais célèbre… devenue une star mondiale de la chanson. Ils ont failli abandonner. Épisode 39. L'histoire vraie de Rowan Atkinson. Il grandit dans le nord de l'Angleterre. Dans la cour de récréation, on se moque de son visage. Plus tard, il étudie l'électricité, jusqu'à l'université d'Oxford. Là-bas, il doit préparer un sketch. Il se met devant un miroir… et il joue avec ce visage. Un personnage est né. En 1986, il tente sa chance à New York. Son spectacle s'arrête après sept représentations. Le rideau tombe. Beaucoup auraient rangé leur rêve. ALORS IL VA FAIRE RIRE LE MONDE, PRESQUE SANS UN MOT ! À Montréal, il demande à jouer devant un public qui parle français. Son pari : tout doit passer par son visage. Et toi, ta différence : c'est une faiblesse, ou une force ? Écris-le en commentaire. Lui, il en fait une force. Le 1er janvier 1990, son personnage arrive à la télévision. Un épisode dépasse 18 millions de téléspectateurs. La série voyage dans près de 200 pays. En 2012, il fait rire la planète, à l'ouverture des Jeux de Londres. Ce visage dont on se moquait… est devenu l'un des plus connus au monde. Alors, réponds-moi : ta différence, faiblesse, ou force ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Moqué",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "oxford",
+   "at": [
+    "Plus",
+    1
+   ]
+  },
+  {
+   "type": "newyork",
+   "at": [
+    "En",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Beaucoup",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "montreal",
+   "at": [
+    "Montréal",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    2
+   ]
+  },
+  {
+   "type": "tv",
+   "at": [
+    "Lui",
+    2
+   ]
+  },
+  {
+   "type": "londres",
+   "at": [
+    "En",
+    4
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Ce",
+    2
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Moqué",
+   1
+  ],
+  "build_start": [
+   "Beaucoup",
+   1
+  ],
+  "build_end": [
+   "rêve",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "demande",
+   1
+  ],
+  "gate2": [
+   "arrive",
+   1
+  ],
+  "sunrise": [
+   "Ce",
+   2
+  ],
+  "arms_up": [
+   "devenu",
+   1
+  ],
+  "q_line1": [
+   "différence",
+   2
+  ],
+  "q_line2": [
+   "force",
+   3
+  ],
+  "q_cta": [
+   "force",
+   3
+  ],
+  "q_end": [
+   "force",
+   3
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "Lui",
+   1
+  ],
+  "extra": [
+   "extraterrestre",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "rire0": [
+   "rire",
+   1
+  ],
+  "entier": [
+   "entier",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "fille": [
+   "fille",
+   1
+  ],
+  "jamais": [
+   "jamais",
+   1
+  ],
+  "devenu2": [
+   "devenue",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "nord": [
+   "nord",
+   1
+  ],
+  "cour": [
+   "cour",
+   1
+  ],
+  "moque": [
+   "moque",
+   1
+  ],
+  "visage2": [
+   "visage",
+   2
+  ],
+  "elec": [
+   "l'électricité",
+   1
+  ],
+  "oxf": [
+   "d'Oxford",
+   1
+  ],
+  "labas": [
+   "Là-bas",
+   1
+  ],
+  "sketch": [
+   "sketch",
+   1
+  ],
+  "met": [
+   "met",
+   1
+  ],
+  "miroir": [
+   "miroir",
+   1
+  ],
+  "joue": [
+   "joue",
+   1
+  ],
+  "ne": [
+   "né",
+   1
+  ],
+  "a86": [
+   "1986",
+   1
+  ],
+  "york": [
+   "York",
+   1
+  ],
+  "arrete": [
+   "s'arrête",
+   1
+  ],
+  "sept": [
+   "sept",
+   1
+  ],
+  "rideau": [
+   "rideau",
+   1
+  ],
+  "tombe": [
+   "tombe",
+   1
+  ],
+  "beaucoup": [
+   "Beaucoup",
+   1
+  ],
+  "reve": [
+   "rêve",
+   1
+  ],
+  "plus2": [
+   "PRESQUE",
+   1
+  ],
+  "mtl": [
+   "Montréal",
+   1
+  ],
+  "demande": [
+   "demande",
+   1
+  ],
+  "francais": [
+   "français",
+   1
+  ],
+  "pari": [
+   "pari",
+   1
+  ],
+  "visage4": [
+   "visage",
+   4
+  ],
+  "diff": [
+   "différence",
+   1
+  ],
+  "casse1": [
+   "faiblesse",
+   1
+  ],
+  "booste1": [
+   "force",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "force2": [
+   "force",
+   2
+  ],
+  "janvier": [
+   "1er",
+   1
+  ],
+  "arrive": [
+   "arrive",
+   1
+  ],
+  "dix8": [
+   "18",
+   1
+  ],
+  "tele": [
+   "téléspectateurs",
+   1
+  ],
+  "voyage": [
+   "voyage",
+   1
+  ],
+  "pays": [
+   "200",
+   1
+  ],
+  "a2012": [
+   "2012",
+   1
+  ],
+  "ouv": [
+   "l'ouverture",
+   1
+  ],
+  "londres": [
+   "Londres",
+   1
+  ],
+  "moquait": [
+   "moquait",
+   1
+  ],
+  "devenu3": [
+   "devenu",
+   1
+  ],
+  "connus": [
+   "connus",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "tombe",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "né",
+   1
+  ],
+  [
+   "devenu",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "TA DIFFÉRENCE :",
+   "UNE FAIBLESSE",
+   "OU UNE FORCE ?"
+  ],
+  "highlight": "FAIBLESSE OU FORCE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Moqué à l'école ? Lui, on disait qu'il ressemblait à un extraterrestre… Aujourd'hui, son visage fait rire le monde entier. 🎭🔥 Ta différence : une faiblesse ou une force ? Écris FAIBLESSE ou FORCE 👇 Comment avoir confiance en soi quand on se moque de toi : l'histoire vraie de Rowan Atkinson — ILS ONT FAILLI ABANDONNER, épisode 39. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "FORCE 💪 Ce qui te rend différent, c'est ce qu'on retiendra de toi. Et toi : FAIBLESSE ou FORCE ? 👇"
+}

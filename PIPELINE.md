@@ -404,3 +404,6 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - Nouvelles fonctions réutilisables dans render_bolt38.py (= render_lee37.py head -n 8741 + bloc) : race() (sprint face caméra, ground() qui défile), poses « limp » et « start », boo(), chrono(), shoe(), medals(), fans(), speedlines(), n_track(kind), n_jam(). Bandeau de série descendu à y = 125 (il était coupé en plan serré).
 - Contrôle rapide : shots.py (rendre quelques images avant le rendu complet) -> 2 rendus parallèles (0–37, 37–fin) ≈ 12 min + encodage 4 min.
 - LIMITE METRICOOL : ≈ 15 TikTok déjà publiés en décembre (plafond gratuit 20/mois) -> atteint vers le 22–23/12 ; prévoir Buffer pour la suite.
+
+## 19/12/2026 — ép. 39 « atkinson39 »
+- Nouvelles fonctions réutilisables dans render_atkinson39.py (= render_bolt38.py + bloc) : face() (visage-émoticône générique animé, liste FACES), poses « laugh » et « silly », haha(), kids(), public(), curtain() (rideau), globe(), bolt_(), n_yard, n_oxford, n_mirror, n_theatre, n_montreal, n_london. La tête du héros est toujours à l'horizon (y ≈ 880) : placer les grands objets au-dessus de y = 840.
