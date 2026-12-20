@@ -1,0 +1,432 @@
+{
+ "date": "2026-12-20",
+ "style": "gaga40",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 40",
+ "episode": 40,
+ "perso": "pictogramme 3D orange, héroïne (chignon + jupe), style néon définitif",
+ "bg": [
+  4,
+  4,
+  6
+ ],
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 40 » (promesse de l'ép. 39 tenue) — « Tu n'y arriveras jamais ? » : l'histoire vraie de Lady Gaga",
+ "voice_id": "Azure « Marc » via Speko — 104,2 s brut -> cutmap ×1,08",
+ "voice_prompt": "On t'a dit : tu n'y arriveras jamais ? Elle, des étudiants ont créé un groupe en ligne à son nom : « Tu ne seras jamais célèbre. » Aujourd'hui, elle chante devant des millions de personnes. Abonne-toi : demain, le garçon qui faisait la plonge dans un restaurant… devenu l'un des meilleurs défenseurs du monde. Ils ont failli abandonner. Épisode 40. L'histoire vraie de Lady Gaga. Elle grandit à New York. À 4 ans, elle joue déjà du piano, à l'oreille. À l'université, ce groupe se moque de son rêve. En 2006, elle croit tenir sa chance : une grande maison de disques la signe. Trois mois plus tard… on la lâche. Elle est dévastée. Beaucoup auraient fermé le piano. ALORS ELLE VA CHANTER ENCORE PLUS FORT ! Elle repart de tout en bas : les clubs de New York. Elle écrit aussi des chansons pour d'autres artistes. Et toi, quand on ne croit pas en toi, tu doutes, ou tu fonces ? Écris-le en commentaire. Elle, elle fonce. En avril 2008, elle sort son premier single. Au début, les radios ne suivent pas. Mais la chanson grimpe semaine après semaine… jusqu'à la première place, aux États-Unis. En 2025, elle chante sur une plage, à Rio. Devant elle : plus de deux millions de personnes. Un record du monde. Celle qui ne serait jamais célèbre… a fait chanter la planète. Alors, réponds-moi : tu doutes, ou tu fonces ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "On",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "campus",
+   "at": [
+    "l'université",
+    1
+   ]
+  },
+  {
+   "type": "label",
+   "at": [
+    "2006",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Beaucoup",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "clubs",
+   "at": [
+    "repart",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    1
+   ]
+  },
+  {
+   "type": "single",
+   "at": [
+    "fonce",
+    1
+   ]
+  },
+  {
+   "type": "grimpe",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "rio",
+   "at": [
+    "2025",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Celle",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "On",
+   1
+  ],
+  "build_start": [
+   "Beaucoup",
+   1
+  ],
+  "build_end": [
+   "piano",
+   2
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "repart",
+   1
+  ],
+  "gate2": [
+   "grimpe",
+   1
+  ],
+  "sunrise": [
+   "Celle",
+   1
+  ],
+  "arms_up": [
+   "planète",
+   1
+  ],
+  "q_line1": [
+   "réponds-moi",
+   1
+  ],
+  "q_line2": [
+   "doutes",
+   2
+  ],
+  "q_cta": [
+   "fonces",
+   2
+  ],
+  "q_end": [
+   "fonces",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "jam1": [
+   "jamais",
+   1
+  ],
+  "elle0": [
+   "Elle",
+   1
+  ],
+  "groupe": [
+   "groupe",
+   1
+  ],
+  "jam2": [
+   "jamais",
+   2
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "mill0": [
+   "millions",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "garcon": [
+   "garçon",
+   1
+  ],
+  "plonge": [
+   "plonge",
+   1
+  ],
+  "devenu2": [
+   "devenu",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "ny": [
+   "New",
+   1
+  ],
+  "ans": [
+   "ans",
+   1
+  ],
+  "piano": [
+   "piano",
+   1
+  ],
+  "oreille": [
+   "l'oreille",
+   1
+  ],
+  "groupe2": [
+   "groupe",
+   2
+  ],
+  "moque": [
+   "moque",
+   1
+  ],
+  "reve": [
+   "rêve",
+   1
+  ],
+  "a06": [
+   "2006",
+   1
+  ],
+  "chance": [
+   "chance",
+   1
+  ],
+  "maison": [
+   "maison",
+   1
+  ],
+  "signe": [
+   "signe",
+   1
+  ],
+  "trois": [
+   "Trois",
+   1
+  ],
+  "lache": [
+   "lâche",
+   1
+  ],
+  "dev": [
+   "dévastée",
+   1
+  ],
+  "ferme": [
+   "fermé",
+   1
+  ],
+  "plus2": [
+   "ENCORE",
+   1
+  ],
+  "bas": [
+   "bas",
+   1
+  ],
+  "clubs": [
+   "clubs",
+   1
+  ],
+  "ecrit": [
+   "écrit",
+   1
+  ],
+  "artistes": [
+   "artistes",
+   1
+  ],
+  "croit": [
+   "croit",
+   2
+  ],
+  "casse1": [
+   "doutes",
+   1
+  ],
+  "booste1": [
+   "fonces",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "avril": [
+   "avril",
+   1
+  ],
+  "single": [
+   "single",
+   1
+  ],
+  "debut": [
+   "début",
+   1
+  ],
+  "radios": [
+   "radios",
+   1
+  ],
+  "grimpe": [
+   "grimpe",
+   1
+  ],
+  "sem": [
+   "semaine",
+   1
+  ],
+  "place": [
+   "place",
+   1
+  ],
+  "usa": [
+   "États-Unis",
+   1
+  ],
+  "plage": [
+   "plage",
+   1
+  ],
+  "rio": [
+   "Rio",
+   1
+  ],
+  "devant": [
+   "Devant",
+   2
+  ],
+  "deux": [
+   "deux",
+   1
+  ],
+  "record": [
+   "record",
+   1
+  ],
+  "celebre2": [
+   "célèbre",
+   2
+  ],
+  "fait": [
+   "fait",
+   1
+  ],
+  "planete": [
+   "planète",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "lâche",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "place",
+   1
+  ],
+  [
+   "record",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "QUAND ON NE CROIT",
+   "PAS EN TOI :"
+  ],
+  "highlight": "DOUTE OU FONCE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "On t'a dit que tu n'y arriverais jamais ? Elle, des étudiants ont créé un groupe en ligne à son nom : « Tu ne seras jamais célèbre »… Aujourd'hui, elle chante devant des millions de personnes. 🎤🔥 Quand on ne croit pas en toi : tu doutes ou tu fonces ? Écris DOUTE ou FONCE 👇 Comment ne pas abandonner son rêve quand personne n'y croit : l'histoire vraie de Lady Gaga — ILS ONT FAILLI ABANDONNER, épisode 40. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "FONCE 💪 Ceux qui disent « jamais » ne connaissent pas la suite de ton histoire. Et toi : DOUTE ou FONCE ? 👇"
+}

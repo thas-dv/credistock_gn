@@ -407,3 +407,6 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 
 ## 19/12/2026 — ép. 39 « atkinson39 »
 - Nouvelles fonctions réutilisables dans render_atkinson39.py (= render_bolt38.py + bloc) : face() (visage-émoticône générique animé, liste FACES), poses « laugh » et « silly », haha(), kids(), public(), curtain() (rideau), globe(), bolt_(), n_yard, n_oxford, n_mirror, n_theatre, n_montreal, n_london. La tête du héros est toujours à l'horizon (y ≈ 880) : placer les grands objets au-dessus de y = 840.
+
+## 20/12/2026 — ép. 40 « gaga40 »
+- Nouvelles fonctions réutilisables dans render_gaga40.py (= render_atkinson39.py + bloc) : héroïne (skirt=True), pose « keys », piano(), keyboard(), notes(), page() (groupe en ligne générique), disc() (disque qui se brise), radio(), waves_(), escalier du classement (STEPS), sea() (foule immense en perspective), n_newyork, n_room, n_campus, n_rio. Rendu en 2 parties parallèles (0–36, 36–fin) ≈ 11 min + encodage 4 min.
