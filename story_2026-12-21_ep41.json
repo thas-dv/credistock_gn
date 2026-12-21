@@ -1,0 +1,446 @@
+{
+ "date": "2026-12-21",
+ "style": "vandijk41",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 41",
+ "episode": 41,
+ "perso": "pictogramme 3D orange, héros, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 41 » (promesse de l'ép. 40 tenue, FOOTBALL de la semaine) — « Trop de limites ? » : l'histoire vraie de Virgil van Dijk",
+ "voice_id": "Azure « Marc » via Speko — 89,2 s brut -> cutmap ×1,03",
+ "voice_prompt": "On t'a dit que tu avais trop de limites ? Lui, ado, il faisait la plonge dans un restaurant… et son club ne croyait pas en lui. Aujourd'hui, c'est l'un des meilleurs défenseurs du monde. Abonne-toi : demain, le joueur que les grandes universités trouvaient trop petit… devenu le meilleur tireur de l'histoire du basket. Ils ont failli abandonner. Épisode 41. L'histoire vraie de Virgil van Dijk. Il grandit à Breda, aux Pays-Bas. Ado, il lave la vaisselle dans un petit restaurant. Au centre de formation, il joue arrière droit… sans briller. L'été de ses 17 ans, il grandit de 18 centimètres. Mais son club n'est pas convaincu : trop de limites. Aucun contrat pro en vue. Beaucoup auraient rangé les crampons. ALORS IL VA LE PROUVER AILLEURS ! En 2010, il part libre, tout au nord du pays, à Groningue. Et toi, quand on doute de toi, tu lâches, ou tu prouves ? Écris-le en commentaire. Lui, il prouve. L'Écosse, puis l'Angleterre. En 2018, Liverpool en fait le défenseur le plus cher du monde, à l'époque. En 2019, il soulève la plus grande coupe d'Europe, et finit deuxième au vote du meilleur joueur de la planète. En 2025, il est champion d'Angleterre… comme capitaine. Le plongeur qui avait trop de limites… n'en a plus aucune. Alors, réponds-moi : tu lâches, ou tu prouves ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "On",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "formation",
+   "at": [
+    "Au",
+    1
+   ]
+  },
+  {
+   "type": "croissance",
+   "at": [
+    "L'été",
+    1
+   ]
+  },
+  {
+   "type": "refus",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Beaucoup",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "groningue",
+   "at": [
+    "2010",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    2
+   ]
+  },
+  {
+   "type": "ecosse",
+   "at": [
+    "prouve",
+    1
+   ]
+  },
+  {
+   "type": "europe",
+   "at": [
+    "2019",
+    1
+   ]
+  },
+  {
+   "type": "capitaine",
+   "at": [
+    "2025",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "plongeur",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "On",
+   1
+  ],
+  "build_start": [
+   "Beaucoup",
+   1
+  ],
+  "build_end": [
+   "crampons",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "part",
+   1
+  ],
+  "gate2": [
+   "2018",
+   1
+  ],
+  "sunrise": [
+   "plongeur",
+   1
+  ],
+  "arms_up": [
+   "aucune",
+   1
+  ],
+  "q_line1": [
+   "réponds-moi",
+   1
+  ],
+  "q_line2": [
+   "lâches",
+   2
+  ],
+  "q_cta": [
+   "prouves",
+   2
+  ],
+  "q_end": [
+   "prouves",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "change",
+   2
+  ]
+ },
+ "marks": {
+  "lim1": [
+   "limites",
+   1
+  ],
+  "lui0": [
+   "Lui",
+   1
+  ],
+  "plonge0": [
+   "plonge",
+   1
+  ],
+  "club0": [
+   "club",
+   1
+  ],
+  "croyait": [
+   "croyait",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "def0": [
+   "défenseurs",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "joueur": [
+   "joueur",
+   1
+  ],
+  "petit0": [
+   "petit",
+   1
+  ],
+  "devenu2": [
+   "devenu",
+   1
+  ],
+  "tireur": [
+   "tireur",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "breda": [
+   "Breda",
+   1
+  ],
+  "pays": [
+   "Pays-Bas",
+   1
+  ],
+  "ado2": [
+   "Ado",
+   2
+  ],
+  "vaisselle": [
+   "vaisselle",
+   1
+  ],
+  "resto2": [
+   "restaurant",
+   2
+  ],
+  "centre": [
+   "centre",
+   1
+  ],
+  "arriere": [
+   "arrière",
+   1
+  ],
+  "briller": [
+   "briller",
+   1
+  ],
+  "ete": [
+   "L'été",
+   1
+  ],
+  "ans17": [
+   "17",
+   1
+  ],
+  "cm18": [
+   "18",
+   1
+  ],
+  "cm": [
+   "centimètres",
+   1
+  ],
+  "conv": [
+   "convaincu",
+   1
+  ],
+  "lim2": [
+   "limites",
+   2
+  ],
+  "contrat": [
+   "contrat",
+   1
+  ],
+  "vue": [
+   "vue",
+   1
+  ],
+  "crampons": [
+   "crampons",
+   1
+  ],
+  "ailleurs": [
+   "AILLEURS",
+   1
+  ],
+  "a2010": [
+   "2010",
+   1
+  ],
+  "libre": [
+   "libre",
+   1
+  ],
+  "nord": [
+   "nord",
+   1
+  ],
+  "gron": [
+   "Groningue",
+   1
+  ],
+  "doute1": [
+   "doute",
+   1
+  ],
+  "lache1": [
+   "lâches",
+   1
+  ],
+  "prouve1": [
+   "prouves",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "prouve2": [
+   "prouve",
+   1
+  ],
+  "ecosse": [
+   "L'Écosse",
+   1
+  ],
+  "angl": [
+   "l'Angleterre",
+   1
+  ],
+  "a2018": [
+   "2018",
+   1
+  ],
+  "cher": [
+   "cher",
+   1
+  ],
+  "epoque": [
+   "l'époque",
+   1
+  ],
+  "souleve": [
+   "soulève",
+   1
+  ],
+  "coupe": [
+   "coupe",
+   1
+  ],
+  "deux": [
+   "deuxième",
+   1
+  ],
+  "planete": [
+   "planète",
+   1
+  ],
+  "champion": [
+   "champion",
+   1
+  ],
+  "capitaine": [
+   "capitaine",
+   1
+  ],
+  "plongeur": [
+   "plongeur",
+   1
+  ],
+  "lim3": [
+   "limites",
+   3
+  ],
+  "aucune": [
+   "aucune",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "limites",
+   2
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "coupe",
+   1
+  ],
+  [
+   "capitaine",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "QUAND ON DOUTE",
+   "DE TOI :"
+  ],
+  "highlight": "LÂCHE / PROUVE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "On t'a dit que tu avais trop de limites ? Lui, ado, il faisait la plonge dans un restaurant et son club ne croyait pas en lui… Aujourd'hui, c'est l'un des meilleurs défenseurs du monde. ⚽🔥 Quand on doute de toi : tu lâches ou tu prouves ? Écris LÂCHE ou PROUVE 👇 Comment réussir au football quand personne ne croit en toi : l'histoire vraie de Virgil van Dijk — ILS ONT FAILLI ABANDONNER, épisode 41. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "PROUVE 💪 Quand on doute de moi, je ne réponds pas avec des mots, je réponds sur le terrain. Et toi : LÂCHE ou PROUVE ? 👇"
+}

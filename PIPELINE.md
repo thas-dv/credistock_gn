@@ -410,3 +410,8 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 
 ## 20/12/2026 — ép. 40 « gaga40 »
 - Nouvelles fonctions réutilisables dans render_gaga40.py (= render_atkinson39.py + bloc) : héroïne (skirt=True), pose « keys », piano(), keyboard(), notes(), page() (groupe en ligne générique), disc() (disque qui se brise), radio(), waves_(), escalier du classement (STEPS), sea() (foule immense en perspective), n_newyork, n_room, n_campus, n_rio. Rendu en 2 parties parallèles (0–36, 36–fin) ≈ 11 min + encodage 4 min.
+
+## 21/12/2026 — ép. 41 « vandijk41 »
+- Nouvelles fonctions réutilisables dans render_vandijk41.py (= render_gaga40.py head -n 9976 + bloc) : pose « wash » (fait la plonge), plates() (piles d'assiettes + bulles), steam(), windmill() (moulin générique animé), railtrain() (train sur l'horizon), n_kitchen (plonge de restaurant), n_breda (canal à pignons à redans, vélos), n_polder (plaine du nord + moulins), n_glen (Écosse : montagnes, loch, ruine), toise lumineuse sans chiffre (le héros grandit, hs 0,88 -> 1), badge « C » de capitaine. headline() de la question limité à 860 px (« LÂCHE / PROUVE » était coupé par le zoom).
+- LIMITE METRICOOL : 19 TikTok publiés en décembre après le 21/12 -> le TikTok du 22/12 sera le 20e et DERNIER du mois ; à partir du 23/12 : TikTok via Buffer (direct) jusqu'au 01/01.
+- Retouche rapide sans tout refaire : re-rendre seulement la fin (t_from), couper la partie précédente avec ffmpeg -t (ré-encodage crf 12), concaténer avec ré-encodage, puis mux.
