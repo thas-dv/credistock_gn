@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-22",
+ "style": "curry42",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 42",
+ "episode": 42,
+ "perso": "pictogramme 3D orange, héros, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 42 » (promesse de l'ép. 41 tenue) — « Trop petit ? » : l'histoire vraie de Stephen Curry",
+ "voice_id": "Azure « Marc » via Speko — 106,4 s brut -> cutmap ×1,15 + coupe de la phrase 2009 = 74,1 s",
+ "voice_prompt": "Trop petit ? Lui, les grandes universités ne voulaient pas de lui… trop maigre, trop frêle. Aujourd'hui, c'est le meilleur tireur de l'histoire du basket. Abonne-toi : demain, la fille qui s'entraînait sur des terrains publics abîmés… devenue l'une des plus grandes championnes de l'histoire du tennis. Ils ont failli abandonner. Épisode 42. L'histoire vraie de Stephen Curry. Il grandit à Charlotte, aux États-Unis. Au lycée, il mesure à peine un mètre soixante-treize, pour moins de soixante kilos. Son tir part de trop bas : son père lui demande de tout reprendre. Pendant des semaines, il n'arrive plus à marquer de loin. Selon son père, il a failli tout arrêter. Puis les grandes universités ne veulent pas de lui. Celle où a joué son père ne lui offre qu'une place sans bourse. Beaucoup auraient rangé le ballon. ALORS IL VA TIRER PLUS QUE TOUT LE MONDE ! Il choisit une petite université : Davidson. Et toi, quand on te sous-estime, tu recules, ou tu tires ? Écris-le en commentaire. Lui, il tire. En 2008, sa petite équipe bat les grands, et s'arrête à deux points du dernier carré du pays. En 2015, il est champion, et meilleur joueur de la saison. En 2016, le premier élu à l'unanimité de l'histoire. En 2021, il bat le record de tirs à trois points. En 2025, il devient le premier à en réussir quatre mille. Quatre titres de champion. Une médaille d'or olympique. Le garçon trop petit… est devenu le plus grand tireur de tous les temps. Alors, réponds-moi : tu recules, ou tu tires ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Trop",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "lycee",
+   "at": [
+    "Au",
+    1
+   ]
+  },
+  {
+   "type": "tir",
+   "at": [
+    "Son",
+    1
+   ]
+  },
+  {
+   "type": "semaines",
+   "at": [
+    "Pendant",
+    1
+   ]
+  },
+  {
+   "type": "refus",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Beaucoup",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "davidson",
+   "at": [
+    "choisit",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    1
+   ]
+  },
+  {
+   "type": "saison2008",
+   "at": [
+    "tire",
+    1
+   ]
+  },
+  {
+   "type": "champion",
+   "at": [
+    "2015",
+    1
+   ]
+  },
+  {
+   "type": "mvp",
+   "at": [
+    "2016",
+    1
+   ]
+  },
+  {
+   "type": "record",
+   "at": [
+    "2021",
+    1
+   ]
+  },
+  {
+   "type": "titres",
+   "at": [
+    "Quatre",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "garçon",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Trop",
+   1
+  ],
+  "build_start": [
+   "Beaucoup",
+   1
+  ],
+  "build_end": [
+   "ballon",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "choisit",
+   1
+  ],
+  "gate2": [
+   "2015",
+   1
+  ],
+  "sunrise": [
+   "garçon",
+   1
+  ],
+  "arms_up": [
+   "temps",
+   1
+  ],
+  "q_line1": [
+   "réponds-moi",
+   1
+  ],
+  "q_line2": [
+   "recules",
+   2
+  ],
+  "q_cta": [
+   "tires",
+   2
+  ],
+  "q_end": [
+   "tires",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "Lui",
+   1
+  ],
+  "univ0": [
+   "universités",
+   1
+  ],
+  "maigre": [
+   "maigre",
+   1
+  ],
+  "frele": [
+   "frêle",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "tireur0": [
+   "tireur",
+   1
+  ],
+  "basket0": [
+   "basket",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "fille": [
+   "fille",
+   1
+  ],
+  "terrains": [
+   "terrains",
+   1
+  ],
+  "devenue": [
+   "devenue",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   3
+  ],
+  "charlotte": [
+   "Charlotte",
+   1
+  ],
+  "usa": [
+   "États-Unis",
+   1
+  ],
+  "m173": [
+   "1,73",
+   1
+  ],
+  "kg": [
+   "60",
+   1
+  ],
+  "bas": [
+   "bas",
+   1
+  ],
+  "reprendre": [
+   "reprendre",
+   1
+  ],
+  "pere1": [
+   "père",
+   1
+  ],
+  "semaines": [
+   "semaines",
+   1
+  ],
+  "loin": [
+   "loin",
+   1
+  ],
+  "selon": [
+   "Selon",
+   1
+  ],
+  "arreter": [
+   "arrêter",
+   1
+  ],
+  "univ2": [
+   "universités",
+   2
+  ],
+  "veulent": [
+   "veulent",
+   1
+  ],
+  "celle": [
+   "Celle",
+   1
+  ],
+  "bourse": [
+   "bourse",
+   1
+  ],
+  "ballon": [
+   "ballon",
+   1
+  ],
+  "monde": [
+   "MONDE",
+   1
+  ],
+  "tirer": [
+   "TIRER",
+   1
+  ],
+  "petiteu": [
+   "petite",
+   1
+  ],
+  "davidson": [
+   "Davidson",
+   1
+  ],
+  "sous": [
+   "sous-estime",
+   1
+  ],
+  "recule1": [
+   "recules",
+   1
+  ],
+  "tire1": [
+   "tires",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "a2008": [
+   "2008",
+   1
+  ],
+  "equipe": [
+   "équipe",
+   1
+  ],
+  "grands": [
+   "grands",
+   1
+  ],
+  "deux": [
+   "deux",
+   1
+  ],
+  "carre": [
+   "carré",
+   1
+  ],
+  "champion": [
+   "champion",
+   1
+  ],
+  "saison": [
+   "saison",
+   1
+  ],
+  "premier1": [
+   "premier",
+   1
+  ],
+  "unan": [
+   "l'unanimité",
+   1
+  ],
+  "hist2": [
+   "l'histoire",
+   4
+  ],
+  "a2021": [
+   "2021",
+   1
+  ],
+  "record": [
+   "record",
+   1
+  ],
+  "a2025": [
+   "2025",
+   1
+  ],
+  "reussir": [
+   "réussir",
+   1
+  ],
+  "medaille": [
+   "médaille",
+   1
+  ],
+  "devenu": [
+   "devenu",
+   1
+  ],
+  "petit2": [
+   "petit",
+   2
+  ],
+  "temps": [
+   "temps",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "maigre",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "champion",
+   1
+  ],
+  [
+   "record",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "QUAND ON TE",
+   "SOUS-ESTIME :"
+  ],
+  "highlight": "RECULE / TIRE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Trop petit ? Lui, les grandes universités ne voulaient pas de lui… Aujourd'hui, c'est le meilleur tireur de l'histoire du basket. 🏀🔥 Quand on te sous-estime : tu recules ou tu tires ? Écris RECULE ou TIRE 👇 Comment réussir quand on te trouve trop petit : l'histoire vraie de Stephen Curry — ILS ONT FAILLI ABANDONNER, épisode 42. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "TIRE 🏀 Quand on me sous-estime, je ne recule pas : je m'entraîne encore plus. Et toi : RECULE ou TIRE ? 👇"
+}
