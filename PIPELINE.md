@@ -264,7 +264,7 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - organizationId 6afc17d1a266df30d80afeed ; TikTok mindset24officiel = channelId 6afc189fece6dfde5ff4adb9 ; Instagram mindset_24_officiel = channelId 6afc1a25ece6dfde5ff4c37b.
 - TikTok : params {organizationId, channelId TikTok, attachment "video", method "schedule", text = légende, dynamic_properties {video = lien raw GitHub, scheduling_type "direct", scheduled_at "AAAA-MM-JJT20:30:00+00:00"}}. PAS de case « Contenu IA » via Zapier (OK pour nos dessins stylisés ; pour un film réaliste/IA, publier à la main).
 - Instagram Reel : même chose + dynamic_properties {ig_post_type "reels", ig_share_to_feed "true"}. Pas de flag isAiGenerated via Zapier -> les vidéos à étiqueter IA (Kaï) se publient À LA MAIN.
-- (20/12) Dernier Reel programmé : 26/12 Lady Gaga ép. 40 -> prochain Reel = 27/12.
+- (22/12) Dernier Reel programmé : 28/12 Curry ép. 42 -> prochain Reel = 29/12.
 - File Buffer au 18/11 : TikTok ép. 12 Slimani 18/11 20h30 ; Reel Slimani 27/11 (Instagram 9/10 places). Au 17/11 : TikTok ép. 11 Ndiaye 17/11 20h30 ; Reels 17/11 Mendy ép.3, 18/11 Lookman ép.4, 19/11 Keïta ép.5, 20/11 Bounou ép.6, 21/11 Koulibaly ép.7, 22/11 Pépé ép.8, 23/11 Semenyo ép.9, 24/11 Giroud ép.10, 25/11 LIBRE (Kaï ép.1 à publier à la main avec l'étiquette IA), 26/11 Ndiaye ép.11 -> le prochain Reel ira au 27/11. Instagram = 9/10 places utilisées : une place se libère chaque soir.
 - Les posts Metricool encore « en attente » (17/11 -> 25/11) échoueront (limite) : ce n'est pas grave, Buffer les remplace. Le commentaire épinglé / réponses aux commentaires : impossible via Zapier, l'utilisateur répond lui-même (boîte de réception Buffer ou apps).
 
@@ -415,3 +415,9 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - Nouvelles fonctions réutilisables dans render_vandijk41.py (= render_gaga40.py head -n 9976 + bloc) : pose « wash » (fait la plonge), plates() (piles d'assiettes + bulles), steam(), windmill() (moulin générique animé), railtrain() (train sur l'horizon), n_kitchen (plonge de restaurant), n_breda (canal à pignons à redans, vélos), n_polder (plaine du nord + moulins), n_glen (Écosse : montagnes, loch, ruine), toise lumineuse sans chiffre (le héros grandit, hs 0,88 -> 1), badge « C » de capitaine. headline() de la question limité à 860 px (« LÂCHE / PROUVE » était coupé par le zoom).
 - LIMITE METRICOOL : 19 TikTok publiés en décembre après le 21/12 -> le TikTok du 22/12 sera le 20e et DERNIER du mois ; à partir du 23/12 : TikTok via Buffer (direct) jusqu'au 01/01.
 - Retouche rapide sans tout refaire : re-rendre seulement la fin (t_from), couper la partie précédente avec ffmpeg -t (ré-encodage crf 12), concaténer avec ré-encodage, puis mux.
+
+## 22/12/2026 — ép. 42 « curry42 »
+- Nouvelles fonctions réutilisables dans render_curry42.py (= render_vandijk41.py head -n 10354 + bloc) : poses « jshot » (tir en suspension en 4 temps, période SHOT_T = 1,6 s), « lowshot », « dribble » ; _H(..., shot="in"/"out", dribble=True) dessine le ballon (en cloche vers RIM(), filet qui s'illumine ou rebond sur l'arceau) ; hoop(), n_court("gym"/"arena", gold, dark) avec ZB/RIM_H, n_charlotte(), gate_n() (grille lumineuse orange, la gate() d'origine est invisible sur fond noir), tall_mates(), miss_marks().
+- J["handR"] renvoyé par PIC a 3 coordonnées : utiliser J["handR"][:2].
+- CONFORMITE : un nom d'université/équipe ne va jamais en tampon à l'écran (stamp « DAVIDSON » remplacé par « IL Y VA »), seulement à l'oral.
+- Metricool : le TikTok du 22/12 est le 20e et dernier de décembre -> du 23/12 au 31/12, TikTok via Buffer (direct, channelId 6afc189fece6dfde5ff4adb9) ; reprise Metricool le 01/01.
