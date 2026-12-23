@@ -264,7 +264,7 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - organizationId 6afc17d1a266df30d80afeed ; TikTok mindset24officiel = channelId 6afc189fece6dfde5ff4adb9 ; Instagram mindset_24_officiel = channelId 6afc1a25ece6dfde5ff4c37b.
 - TikTok : params {organizationId, channelId TikTok, attachment "video", method "schedule", text = légende, dynamic_properties {video = lien raw GitHub, scheduling_type "direct", scheduled_at "AAAA-MM-JJT20:30:00+00:00"}}. PAS de case « Contenu IA » via Zapier (OK pour nos dessins stylisés ; pour un film réaliste/IA, publier à la main).
 - Instagram Reel : même chose + dynamic_properties {ig_post_type "reels", ig_share_to_feed "true"}. Pas de flag isAiGenerated via Zapier -> les vidéos à étiqueter IA (Kaï) se publient À LA MAIN.
-- (22/12) Dernier Reel programmé : 28/12 Curry ép. 42 -> prochain Reel = 29/12.
+- (23/12) Dernier Reel programmé : 29/12 Serena Williams ép. 43 -> prochain Reel = 30/12. TikTok du 23/12 au 31/12 via Buffer (direct), reprise Metricool le 01/01.
 - File Buffer au 18/11 : TikTok ép. 12 Slimani 18/11 20h30 ; Reel Slimani 27/11 (Instagram 9/10 places). Au 17/11 : TikTok ép. 11 Ndiaye 17/11 20h30 ; Reels 17/11 Mendy ép.3, 18/11 Lookman ép.4, 19/11 Keïta ép.5, 20/11 Bounou ép.6, 21/11 Koulibaly ép.7, 22/11 Pépé ép.8, 23/11 Semenyo ép.9, 24/11 Giroud ép.10, 25/11 LIBRE (Kaï ép.1 à publier à la main avec l'étiquette IA), 26/11 Ndiaye ép.11 -> le prochain Reel ira au 27/11. Instagram = 9/10 places utilisées : une place se libère chaque soir.
 - Les posts Metricool encore « en attente » (17/11 -> 25/11) échoueront (limite) : ce n'est pas grave, Buffer les remplace. Le commentaire épinglé / réponses aux commentaires : impossible via Zapier, l'utilisateur répond lui-même (boîte de réception Buffer ou apps).
 
@@ -421,3 +421,7 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - J["handR"] renvoyé par PIC a 3 coordonnées : utiliser J["handR"][:2].
 - CONFORMITE : un nom d'université/équipe ne va jamais en tampon à l'écran (stamp « DAVIDSON » remplacé par « IL Y VA »), seulement à l'oral.
 - Metricool : le TikTok du 22/12 est le 20e et dernier de décembre -> du 23/12 au 31/12, TikTok via Buffer (direct, channelId 6afc189fece6dfde5ff4adb9) ; reprise Metricool le 01/01.
+
+## 23/12/2026 — ép. 43 « serena43 »
+- Nouvelles fonctions réutilisables dans render_serena43.py (= render_curry42.py head -n 10756 + bloc) : poses « swing » (coup droit, période SW_T = 1,5 s), « serve », « ready » ; _racket(d, J, s) (raquette dans la main droite, dans l'axe de l'avant-bras), tball() (balle de tennis), _H(..., rally=True) (balle qui arrive puis repart dans la profondeur), n_publiccourt(dark, gold) (court fissuré CRACKS, grillage _fence, palmiers _palm, lampadaires _lamp), shards(), flicker(), crate(), n_centre (court central + tribunes), n_compton, book(), bookscreen(), newspaper(), cups(), duo43(). Rendu 2 parties parallèles (0–37, 37–fin) ≈ 14 min + encodage 4 min.
+- ElevenLabs : elevenlabsusercontent.com toujours 403 depuis la session cloud -> Azure Marc via Speko.
