@@ -1,0 +1,428 @@
+{
+ "date": "2026-12-23",
+ "style": "serena43",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 43",
+ "episode": 43,
+ "perso": "pictogramme 3D orange, héroïne, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 43 » (promesse de l'ép. 42 tenue) — « Pas de club ? Pas de coach ? » : l'histoire vraie de Serena Williams",
+ "voice_id": "Azure « Marc » via Speko — 107,9 s brut -> cutmap ×1,12 = 73,8 s",
+ "voice_prompt": "Pas de club ? Pas de coach ? Elle, elle s'entraînait sur des terrains publics abîmés, avec des balles usées… Aujourd'hui, c'est l'une des plus grandes championnes de l'histoire du tennis. Abonne-toi : demain, l'acteur que tout le monde refusait, qui a dû vendre son chien… devenu une légende du cinéma. Ils ont failli abandonner. Épisode 43. L'histoire vraie de Serena Williams. Elle grandit à Compton, près de Los Angeles. Pas de club chic, pas de grand entraîneur. Son père n'a presque jamais joué au tennis : il apprend dans des livres et des vidéos, puis il lui apprend à elle. Les courts sont fissurés, mal éclairés, parfois couverts de verre cassé. Des caisses de vieilles balles. Avant l'école, après l'école. Son père travaille la nuit pour pouvoir l'entraîner. Un grand journal ne croit pas en ses chances. Beaucoup auraient rangé la raquette. ALORS ELLE VA FRAPPER PLUS FORT QUE TOUT LE MONDE ! Et toi, quand tu n'as pas les moyens des autres, tu attends, ou tu commences ? Écris-le en commentaire. Elle, elle commence. À dix-sept ans, elle gagne son premier tournoi du Grand Chelem. À vingt ans, elle devient numéro un mondiale. Trois cent dix-neuf semaines au sommet. Vingt-trois titres du Grand Chelem en simple : le record de l'ère Open. Quatre médailles d'or olympiques. La fille des terrains abîmés… est devenue une légende du tennis. Alors, réponds-moi : tu attends, ou tu commences ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Pas",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "club",
+   "at": [
+    "Pas",
+    3
+   ]
+  },
+  {
+   "type": "pere",
+   "at": [
+    "Son",
+    2
+   ]
+  },
+  {
+   "type": "courts",
+   "at": [
+    "Les",
+    1
+   ]
+  },
+  {
+   "type": "routine",
+   "at": [
+    "Avant",
+    1
+   ]
+  },
+  {
+   "type": "journal",
+   "at": [
+    "Un",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Beaucoup",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    2
+   ]
+  },
+  {
+   "type": "commence",
+   "at": [
+    "Elle",
+    6
+   ]
+  },
+  {
+   "type": "a17",
+   "at": [
+    "17",
+    1
+   ]
+  },
+  {
+   "type": "numero1",
+   "at": [
+    "20",
+    1
+   ]
+  },
+  {
+   "type": "titres",
+   "at": [
+    "23",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "fille",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Pas",
+   1
+  ],
+  "build_start": [
+   "Beaucoup",
+   1
+  ],
+  "build_end": [
+   "raquette",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "commence",
+   1
+  ],
+  "gate2": [
+   "20",
+   1
+  ],
+  "sunrise": [
+   "fille",
+   1
+  ],
+  "arms_up": [
+   "tennis",
+   3
+  ],
+  "q_line1": [
+   "réponds-moi",
+   1
+  ],
+  "q_line2": [
+   "attends",
+   2
+  ],
+  "q_cta": [
+   "commences",
+   2
+  ],
+  "q_end": [
+   "commences",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "change",
+   2
+  ]
+ },
+ "marks": {
+  "elle0": [
+   "Elle",
+   1
+  ],
+  "terrains": [
+   "terrains",
+   1
+  ],
+  "balles": [
+   "balles",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "champ0": [
+   "championnes",
+   1
+  ],
+  "tennis0": [
+   "tennis",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "acteur": [
+   "l'acteur",
+   1
+  ],
+  "chien": [
+   "chien",
+   1
+  ],
+  "legende0": [
+   "légende",
+   1
+  ],
+  "cinema": [
+   "cinéma",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   2
+  ],
+  "compton": [
+   "Compton",
+   1
+  ],
+  "la": [
+   "Angeles",
+   1
+  ],
+  "chic": [
+   "chic",
+   1
+  ],
+  "entraineur": [
+   "entraîneur",
+   1
+  ],
+  "pere1": [
+   "père",
+   1
+  ],
+  "livres": [
+   "livres",
+   1
+  ],
+  "videos": [
+   "vidéos",
+   1
+  ],
+  "lui": [
+   "lui",
+   1
+  ],
+  "fissures": [
+   "fissurés",
+   1
+  ],
+  "eclaires": [
+   "éclairés",
+   1
+  ],
+  "verre": [
+   "verre",
+   1
+  ],
+  "caisses": [
+   "caisses",
+   1
+  ],
+  "apres": [
+   "après",
+   1
+  ],
+  "pere2": [
+   "père",
+   2
+  ],
+  "nuit": [
+   "nuit",
+   1
+  ],
+  "journal": [
+   "journal",
+   1
+  ],
+  "chances": [
+   "chances",
+   1
+  ],
+  "raquette": [
+   "raquette",
+   1
+  ],
+  "frapper": [
+   "FRAPPER",
+   1
+  ],
+  "monde": [
+   "MONDE",
+   2
+  ],
+  "moyens": [
+   "moyens",
+   1
+  ],
+  "attends1": [
+   "attends",
+   1
+  ],
+  "commences1": [
+   "commences",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "chelem": [
+   "Chelem",
+   1
+  ],
+  "mondiale": [
+   "mondiale",
+   1
+  ],
+  "s319": [
+   "319",
+   1
+  ],
+  "sommet": [
+   "sommet",
+   1
+  ],
+  "chelem2": [
+   "Chelem",
+   2
+  ],
+  "record": [
+   "record",
+   1
+  ],
+  "quatre": [
+   "quatre",
+   1
+  ],
+  "olymp": [
+   "olympiques",
+   1
+  ],
+  "devenue": [
+   "devenue",
+   1
+  ],
+  "tennis3": [
+   "tennis",
+   3
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "terrains",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "mondiale",
+   1
+  ],
+  [
+   "record",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "QUAND TU N'AS PAS",
+   "LES MOYENS DES AUTRES :"
+  ],
+  "highlight": "ATTENDS / COMMENCE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Pas de club ? Pas de coach ? Elle s'entraînait sur des terrains publics abîmés, avec de vieilles balles… Aujourd'hui, c'est l'une des plus grandes championnes de l'histoire du tennis. 🎾🔥 Quand tu n'as pas les moyens des autres : tu attends ou tu commences ? Écris ATTENDS ou COMMENCE 👇 Comment réussir en partant de rien : l'histoire vraie de Serena Williams — ILS ONT FAILLI ABANDONNER, épisode 43. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "COMMENCE 🎾 Pas besoin d'avoir tout pour commencer : il faut juste commencer. Et toi : ATTENDS ou COMMENCE ? 👇"
+}
