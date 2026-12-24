@@ -425,3 +425,8 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 ## 23/12/2026 — ép. 43 « serena43 »
 - Nouvelles fonctions réutilisables dans render_serena43.py (= render_curry42.py head -n 10756 + bloc) : poses « swing » (coup droit, période SW_T = 1,5 s), « serve », « ready » ; _racket(d, J, s) (raquette dans la main droite, dans l'axe de l'avant-bras), tball() (balle de tennis), _H(..., rally=True) (balle qui arrive puis repart dans la profondeur), n_publiccourt(dark, gold) (court fissuré CRACKS, grillage _fence, palmiers _palm, lampadaires _lamp), shards(), flicker(), crate(), n_centre (court central + tribunes), n_compton, book(), bookscreen(), newspaper(), cups(), duo43(). Rendu 2 parties parallèles (0–37, 37–fin) ≈ 14 min + encodage 4 min.
 - ElevenLabs : elevenlabsusercontent.com toujours 403 depuis la session cloud -> Azure Marc via Speko.
+
+## 24/12/2026 — ép. 44 « stallone44 »
+- Nouvelles fonctions réutilisables dans render_stallone44.py (= render_serena43.py head -n 11000 + bloc) : pose « box » (garde + directs du gauche/droit + esquive, période BOX_T = 1 s, gants rouges dessinés par _H), pose « kneel », dog() (chien en fil de fer : walk / sit / stand, run=True), n_ring(gold, dark), n_flat44(dark), n_office44(gold), arrow_up(), scripts() (lettres barrées), counter_big().
+- ATTENTION : l'ép. 43 a redéfini _palm(d, x, base, hgt, a, col) -> n_boulevard() plante (« tuple cannot be interpreted as an integer ») : restaurer _palm37 (signature de l'ép. 37) le temps de construire le décor, puis remettre _palm43.
+- Voix Azure Marc : ≈ 1 690 caractères = 126 s brut (trop long) ; viser ≈ 1 430 caractères (≈ 113 s brut -> ×1,10 ≈ 74 s). Une 2e transcription Speko avec keywords (modèle meta) corrige les nombres (« cent six dollars »).

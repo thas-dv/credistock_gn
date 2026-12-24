@@ -1,0 +1,494 @@
+{
+ "date": "2026-12-24",
+ "style": "stallone44",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 44",
+ "episode": 44,
+ "perso": "pictogramme 3D orange, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 44 » (promesse de l'ép. 43 tenue) — « Tout le monde t'a dit non ? » : l'histoire vraie de Sylvester Stallone",
+ "voice_id": "Azure « Marc » via Speko (DragonHDLatestNeural) — 112,9 s brut -> cutmap ×1,10 = 74,3 s",
+ "voice_prompt": "Tout le monde t'a dit non ? Lui, ses scénarios ont été refusés trente-deux fois. Il a même dû vendre son chien… Aujourd'hui, c'est une légende du cinéma. Abonne-toi : demain, l'acteur à qui on a dit qu'il n'avait aucun avenir… devenu charpentier pour nourrir sa famille. Ils ont failli abandonner. Épisode 44. L'histoire vraie de Sylvester Stallone. Il rêve d'être acteur, mais les portes se ferment. Il écrit des scénarios : refusés. Encore refusés. Il ne lui reste que cent six dollars en banque. Il raconte qu'il a dû vendre son chien, son meilleur ami. Un soir de mille neuf cent soixante-quinze, il regarde un combat de boxe : un inconnu tient presque quinze rounds face au champion du monde. Cette nuit-là, il commence à écrire. Trois jours plus tard, le scénario est prêt. Des producteurs veulent l'acheter, de plus en plus cher… mais sans lui dans le rôle principal. Beaucoup auraient pris l'argent. ALORS IL REFUSE : LE RÔLE, C'EST LUI QUI LE JOUERA ! Et toi, quand on veut ton idée mais pas toi, tu vends, ou tu tiens bon ? Écris-le en commentaire. Lui, il tient bon. Le studio accepte, avec un tout petit budget. Le film devient le plus gros succès de l'année. Dix nominations aux Oscars… et l'Oscar du meilleur film. Il raconte qu'il a ensuite racheté son chien. L'homme que tout le monde refusait… est devenu une légende du cinéma. Alors, réponds-moi : tu vends, ou tu tiens bon ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Tout",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "reve",
+   "at": [
+    "rêve",
+    1
+   ]
+  },
+  {
+   "type": "refus",
+   "at": [
+    "écrit",
+    1
+   ]
+  },
+  {
+   "type": "banque",
+   "at": [
+    "ne",
+    1
+   ]
+  },
+  {
+   "type": "chien",
+   "at": [
+    "raconte",
+    1
+   ]
+  },
+  {
+   "type": "combat",
+   "at": [
+    "Un",
+    1
+   ]
+  },
+  {
+   "type": "ecrit",
+   "at": [
+    "Cette",
+    1
+   ]
+  },
+  {
+   "type": "offre",
+   "at": [
+    "Des",
+    2
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Beaucoup",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    1
+   ]
+  },
+  {
+   "type": "tient",
+   "at": [
+    "Lui",
+    5
+   ]
+  },
+  {
+   "type": "studio",
+   "at": [
+    "studio",
+    1
+   ]
+  },
+  {
+   "type": "succes",
+   "at": [
+    "film",
+    1
+   ]
+  },
+  {
+   "type": "oscars",
+   "at": [
+    "10",
+    1
+   ]
+  },
+  {
+   "type": "rachat",
+   "at": [
+    "raconte",
+    2
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "L'homme",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Tout",
+   1
+  ],
+  "build_start": [
+   "Beaucoup",
+   1
+  ],
+  "build_end": [
+   "l'argent",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "tient",
+   2
+  ],
+  "gate2": [
+   "succès",
+   1
+  ],
+  "sunrise": [
+   "L'homme",
+   1
+  ],
+  "arms_up": [
+   "cinéma",
+   2
+  ],
+  "q_line1": [
+   "réponds-moi",
+   1
+  ],
+  "q_line2": [
+   "vends",
+   2
+  ],
+  "q_cta": [
+   "bon",
+   3
+  ],
+  "q_end": [
+   "bon",
+   3
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "change",
+   1
+  ],
+  "slogan2": [
+   "change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "Lui",
+   1
+  ],
+  "scen0": [
+   "scénarios",
+   1
+  ],
+  "f32": [
+   "32",
+   1
+  ],
+  "chien0": [
+   "chien",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "legende0": [
+   "légende",
+   1
+  ],
+  "cinema0": [
+   "cinéma",
+   1
+  ],
+  "demain": [
+   "Demain",
+   1
+  ],
+  "acteur": [
+   "l'acteur",
+   1
+  ],
+  "avenir": [
+   "avenir",
+   1
+  ],
+  "charp": [
+   "charpentier",
+   1
+  ],
+  "famille": [
+   "famille",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "acteur2": [
+   "acteur",
+   1
+  ],
+  "portes": [
+   "portes",
+   1
+  ],
+  "ferment": [
+   "ferment",
+   1
+  ],
+  "ecrit": [
+   "écrit",
+   1
+  ],
+  "refuses1": [
+   "refusés",
+   2
+  ],
+  "encore": [
+   "encore",
+   1
+  ],
+  "refuses2": [
+   "refusés",
+   3
+  ],
+  "reste": [
+   "reste",
+   1
+  ],
+  "d106": [
+   "106",
+   1
+  ],
+  "banque": [
+   "banque",
+   1
+  ],
+  "chien2": [
+   "chien",
+   2
+  ],
+  "ami": [
+   "ami",
+   1
+  ],
+  "y1975": [
+   "1975",
+   1
+  ],
+  "boxe": [
+   "boxe",
+   1
+  ],
+  "inconnu": [
+   "inconnu",
+   1
+  ],
+  "rounds": [
+   "rounds",
+   1
+  ],
+  "champion": [
+   "champion",
+   1
+  ],
+  "ecrire": [
+   "écrire",
+   1
+  ],
+  "trois": [
+   "3",
+   1
+  ],
+  "pret": [
+   "prêt",
+   1
+  ],
+  "acheter": [
+   "l'acheter",
+   1
+  ],
+  "cher": [
+   "cher",
+   1
+  ],
+  "sans": [
+   "sans",
+   1
+  ],
+  "principal": [
+   "principal",
+   1
+  ],
+  "argent": [
+   "l'argent",
+   1
+  ],
+  "refuse": [
+   "REFUSE",
+   1
+  ],
+  "role2": [
+   "RÔLE",
+   2
+  ],
+  "jouera": [
+   "JOUERA",
+   1
+  ],
+  "idee": [
+   "idée",
+   1
+  ],
+  "vends1": [
+   "vends",
+   1
+  ],
+  "bon1": [
+   "bon",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "tient2": [
+   "tient",
+   2
+  ],
+  "studio": [
+   "studio",
+   1
+  ],
+  "budget": [
+   "budget",
+   1
+  ],
+  "succes": [
+   "succès",
+   1
+  ],
+  "annee": [
+   "l'année",
+   1
+  ],
+  "nomin": [
+   "nominations",
+   1
+  ],
+  "meilleur2": [
+   "meilleur",
+   2
+  ],
+  "filmfin": [
+   "film",
+   2
+  ],
+  "rachete": [
+   "racheté",
+   1
+  ],
+  "chien3": [
+   "chien",
+   3
+  ],
+  "homme": [
+   "L'homme",
+   1
+  ],
+  "refusait": [
+   "refusait",
+   1
+  ],
+  "devenu2": [
+   "devenu",
+   2
+  ],
+  "cinema2": [
+   "cinéma",
+   2
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "32",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "10",
+   1
+  ],
+  [
+   "devenu",
+   2
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "QUAND ON VEUT TON IDÉE",
+   "MAIS PAS TOI :"
+  ],
+  "highlight": "VENDS / TIENS BON",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Tout le monde t'a dit non ? Lui, ses scénarios ont été refusés 32 fois, et il raconte qu'il a dû vendre son chien… Aujourd'hui, c'est une légende du cinéma. 🎬🔥 Quand on veut ton idée mais pas toi : tu vends ou tu tiens bon ? Écris VENDS ou TIENS BON 👇 Comment ne pas abandonner quand tout le monde te dit non : l'histoire vraie de Sylvester Stallone — ILS ONT FAILLI ABANDONNER, épisode 44. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "TIENS BON 🥊 Quand on croit en son idée, on ne la vend pas au premier qui passe. Et toi : VENDS ou TIENS BON ? 👇"
+}
