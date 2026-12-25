@@ -11234,7 +11234,7 @@ def s_abonne(img, d, tg, k):
     kd = kM(tg, "demain")
     if kd > 0:
         TX(d, 500, "DEMAIN · ÉPISODE 45", 74, GOLD, kd); ka = kM(tg, "acteur"); kv = kM(tg, "avenir"); kch = kM(tg, "charp")
-        s1, s1b, s2 = "L'ACTEUR À QUI ON A DIT", "« AUCUN AVENIR »…", "DEVENU CHARPENTIER"
+        s1, s1b, s2 = "UNE AUTRE LÉGENDE", "QUE TOUT LE MONDE REJETAIT…", "ET QUI N'A RIEN LÂCHÉ"
         if ka > 0: text(d, (W / 2, 598), typew(s1, ka, 26), fit(s1, 70, 900), WHITE, BOLD, stroke=6, scol=BG)
         if kv > -0.3: text(d, (W / 2, 690), typew(s1b, kv + 0.3, 30), fit(s1b, 80, 900), RED2, BOLD, stroke=6, scol=BG)
         if kch > 0: text(d, (W / 2, 784), typew(s2, kch, 30), fit(s2, 72, 900), GOLD, BOLD, stroke=6, scol=BG)

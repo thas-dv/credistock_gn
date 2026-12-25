@@ -5,8 +5,8 @@
  "episode": 44,
  "perso": "pictogramme 3D orange, style néon définitif",
  "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 44 » (promesse de l'ép. 43 tenue ; reprise : la version du 24/12 n'a pas été validée) — « Tout le monde t'a dit non ? » : l'histoire vraie de Sylvester Stallone",
- "voice_id": "Azure « Marc » via Speko (DragonHDLatestNeural) — 95,4 s brut -> cutmap ×1,07 = 74,3 s",
- "voice_prompt": "Tout le monde t'a dit non ? Lui, ses scénarios ont été refusés trente-deux fois. Il a même dû vendre son chien… Aujourd'hui, c'est une légende du cinéma. Abonne-toi : demain, l'acteur à qui on a dit qu'il n'avait aucun avenir… devenu charpentier pour nourrir sa famille. Ils ont failli abandonner. Épisode 44. L'histoire vraie de Sylvester Stallone. Il rêve d'être acteur, mais les portes se ferment. Il écrit des scénarios : refusés. Encore refusés. Il ne lui reste que cent six dollars en banque. Il raconte qu'il a dû vendre son chien, son meilleur ami. Un soir de mille neuf cent soixante-quinze, il regarde un combat de boxe : un inconnu tient presque quinze rounds face au champion du monde. Cette nuit-là, il commence à écrire. Trois jours plus tard, le scénario est prêt. Des producteurs veulent l'acheter, de plus en plus cher… mais sans lui dans le rôle principal. Beaucoup auraient pris l'argent. ALORS IL REFUSE : LE RÔLE, C'EST LUI QUI LE JOUERA ! Et toi, quand on veut ton idée mais pas toi, tu vends, ou tu tiens bon ? Écris-le en commentaire. Lui, il tient bon. Le studio accepte, avec un tout petit budget. Le film devient le plus gros succès de l'année. Dix nominations aux Oscars… et l'Oscar du meilleur film. Il raconte qu'il a ensuite racheté son chien. L'homme que tout le monde refusait… est devenu une légende du cinéma. Alors, réponds-moi : tu vends, ou tu tiens bon ? Mindset 24. Change ton mental. Change ta vie.",
+ "voice_id": "OpenAI « Onyx » (gpt-4o-mini-tts) via Speko — choix utilisateur du 25/12",
+ "voice_prompt": "Tout le monde t'a dit non ? Lui, ses scénarios ont été refusés trente-deux fois. Il a même dû vendre son chien… Aujourd'hui, c'est une légende du cinéma. Abonne-toi : demain, une autre légende que tout le monde avait rejetée… et qui n'a jamais lâché. Ils ont failli abandonner. Épisode 44. L'histoire vraie de Sylvester Stallone. Il rêve d'être acteur, mais les portes se ferment. Il écrit des scénarios : refusés. Encore refusés. Il ne lui reste que cent six dollars en banque. Il raconte qu'il a dû vendre son chien, son meilleur ami. Un soir de mille neuf cent soixante-quinze, il regarde un combat de boxe : un inconnu tient presque quinze rounds face au champion du monde. Cette nuit-là, il commence à écrire. Trois jours plus tard, le scénario est prêt. Des producteurs veulent l'acheter, de plus en plus cher… mais sans lui dans le rôle principal. Beaucoup auraient pris l'argent. ALORS IL REFUSE : LE RÔLE, C'EST LUI QUI LE JOUERA ! Et toi, quand on veut ton idée mais pas toi, tu vends, ou tu tiens bon ? Écris-le en commentaire. Lui, il tient bon. Le studio accepte, avec un tout petit budget. Le film devient le plus gros succès de l'année. Dix nominations aux Oscars… et l'Oscar du meilleur film. Il raconte qu'il a ensuite racheté son chien. L'homme que tout le monde refusait… est devenu une légende du cinéma. Alors, réponds-moi : tu vends, ou tu tiens bon ? Mindset 24. Change ton mental. Change ta vie.",
  "scenes": [
   {
    "type": "hook",
@@ -96,7 +96,7 @@
    "type": "choix",
    "at": [
     "Et",
-    1
+    2
    ]
   },
   {
@@ -249,22 +249,6 @@
   ],
   "demain": [
    "Demain",
-   1
-  ],
-  "acteur": [
-   "l'acteur",
-   1
-  ],
-  "avenir": [
-   "avenir",
-   1
-  ],
-  "charp": [
-   "charpentier",
-   1
-  ],
-  "famille": [
-   "famille",
    1
   ],
   "ep": [
@@ -453,11 +437,23 @@
   ],
   "devenu2": [
    "devenu",
-   2
+   1
   ],
   "cinema2": [
    "cinéma",
    2
+  ],
+  "acteur": [
+   "légende",
+   2
+  ],
+  "avenir": [
+   "rejetée",
+   1
+  ],
+  "charp": [
+   "lâché",
+   1
   ]
  },
  "words3d": [],
@@ -477,7 +473,7 @@
   ],
   [
    "devenu",
-   2
+   1
   ]
  ],
  "keywords": [],
