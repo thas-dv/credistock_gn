@@ -1,0 +1,428 @@
+{
+ "date": "2026-12-26",
+ "style": "tesla45",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 45",
+ "episode": 45,
+ "perso": "pictogramme 3D orange, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 45 » (promesse de l'ép. 44 tenue : une légende que tout le monde avait rejetée) — « Chassé de ta propre entreprise ? » : l'histoire vraie de Nikola Tesla",
+ "voice_id": "OpenAI « Onyx » (gpt-4o-mini-tts) via Speko — choix utilisateur du 25/12 ; slogan généré à part (fin coupée par le modèle sinon)",
+ "voice_prompt": "Chassé de ta propre entreprise ? Lui, on l'a mis dehors, et il a dû creuser des fossés pour survivre… Aujourd'hui, son nom est une unité de mesure dans le monde entier. Abonne-toi : demain, l'acteur à qui on a demandé de changer de nom… et qui a gagné l'Oscar. Ils ont failli abandonner. Épisode 45. L'histoire vraie de Nikola Tesla. Il a une idée folle : un moteur à courant alternatif. À Paris, personne n'en veut. En mille huit cent quatre-vingt-quatre, il arrive à New York. Il crée son entreprise avec des investisseurs… qui le poussent dehors. Presque fauché, il creuse des fossés. Deux dollars par jour. Beaucoup auraient abandonné. ALORS IL VA ALLUMER LE MONDE QUAND MÊME ! Un grand industriel mise sur ses brevets. En mille huit cent quatre-vingt-treize, son système illumine une exposition universelle entière. Puis un incendie détruit son laboratoire : toutes ses notes, toutes ses machines. Et toi, quand tout part en fumée, tu abandonnes, ou tu reconstruis ? Écris-le en commentaire. Lui, il reconstruit. Un an plus tard, les chutes du Niagara envoient le courant jusqu'à la ville de Buffalo, avec des machines conçues d'après ses idées. L'homme qu'on avait mis dehors… a donné son nom à une unité de mesure : le tesla. Alors : tu abandonnes, ou tu reconstruis ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Chassé",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "idee",
+   "at": [
+    "Il",
+    2
+   ]
+  },
+  {
+   "type": "paris",
+   "at": [
+    "À",
+    3
+   ]
+  },
+  {
+   "type": "ny",
+   "at": [
+    "En",
+    1
+   ]
+  },
+  {
+   "type": "entreprise",
+   "at": [
+    "crée",
+    1
+   ]
+  },
+  {
+   "type": "fosses",
+   "at": [
+    "Presque",
+    1
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Beaucoup",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "industriel",
+   "at": [
+    "Un",
+    2
+   ]
+  },
+  {
+   "type": "expo",
+   "at": [
+    "En",
+    2
+   ]
+  },
+  {
+   "type": "incendie",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    3
+   ]
+  },
+  {
+   "type": "reconstruit",
+   "at": [
+    "Lui",
+    2
+   ]
+  },
+  {
+   "type": "niagara",
+   "at": [
+    "Un",
+    4
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "L'homme",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Chassé",
+   1
+  ],
+  "build_start": [
+   "Beaucoup",
+   1
+  ],
+  "build_end": [
+   "abandonné",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "reconstruit",
+   1
+  ],
+  "gate2": [
+   "Niagara",
+   1
+  ],
+  "sunrise": [
+   "L'homme",
+   1
+  ],
+  "arms_up": [
+   "tesla",
+   2
+  ],
+  "q_line1": [
+   "Alors",
+   2
+  ],
+  "q_line2": [
+   "abandonnes",
+   2
+  ],
+  "q_cta": [
+   "reconstruis",
+   2
+  ],
+  "q_end": [
+   "reconstruis",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "change",
+   1
+  ],
+  "slogan2": [
+   "change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "lui",
+   1
+  ],
+  "dehors0": [
+   "dehors",
+   1
+  ],
+  "fosses0": [
+   "fossés",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "nom0": [
+   "nom",
+   1
+  ],
+  "unite0": [
+   "unité",
+   1
+  ],
+  "monde0": [
+   "monde",
+   1
+  ],
+  "demain": [
+   "Demain",
+   1
+  ],
+  "acteur": [
+   "l'acteur",
+   1
+  ],
+  "changer": [
+   "changer",
+   1
+  ],
+  "oscar": [
+   "l'Oscar",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "l'histoire",
+   1
+  ],
+  "folle": [
+   "folle",
+   1
+  ],
+  "moteur": [
+   "moteur",
+   1
+  ],
+  "alternatif": [
+   "alternatif",
+   1
+  ],
+  "personne": [
+   "personne",
+   1
+  ],
+  "y1884": [
+   "1884",
+   1
+  ],
+  "newyork": [
+   "New",
+   1
+  ],
+  "invest": [
+   "investisseurs",
+   1
+  ],
+  "poussent": [
+   "poussent",
+   1
+  ],
+  "creuse": [
+   "creuse",
+   1
+  ],
+  "dollars": [
+   "dollars",
+   1
+  ],
+  "jour": [
+   "jour",
+   1
+  ],
+  "abandonne0": [
+   "abandonné",
+   1
+  ],
+  "allumer": [
+   "ALLUMER",
+   1
+  ],
+  "monde2": [
+   "MONDE",
+   2
+  ],
+  "meme": [
+   "MÊME",
+   1
+  ],
+  "brevets2": [
+   "brevets",
+   1
+  ],
+  "y1893": [
+   "1893",
+   1
+  ],
+  "illumine": [
+   "illumine",
+   1
+  ],
+  "universelle": [
+   "universelle",
+   1
+  ],
+  "detruit": [
+   "détruit",
+   1
+  ],
+  "notes": [
+   "notes",
+   1
+  ],
+  "machines": [
+   "machines",
+   1
+  ],
+  "abandonnes1": [
+   "abandonnes",
+   1
+  ],
+  "reconstruis1": [
+   "reconstruis",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "fumee": [
+   "fumée",
+   1
+  ],
+  "reconstruit2": [
+   "reconstruit",
+   1
+  ],
+  "niagara": [
+   "Niagara",
+   1
+  ],
+  "courant": [
+   "courant",
+   2
+  ],
+  "buffalo": [
+   "Buffalo",
+   1
+  ],
+  "idees2": [
+   "idées",
+   1
+  ],
+  "donne": [
+   "donné",
+   1
+  ],
+  "dehors3": [
+   "dehors",
+   3
+  ],
+  "tesla2": [
+   "tesla",
+   2
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "fossés",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "détruit",
+   1
+  ],
+  [
+   "donné",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "QUAND TOUT PART",
+   "EN FUMÉE :"
+  ],
+  "highlight": "ABANDONNE / RECONSTRUIS",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Chassé de ta propre entreprise ? Lui, ses investisseurs l'ont poussé dehors, et il a dû creuser des fossés pour survivre… Aujourd'hui, son nom est une unité de mesure dans le monde entier. ⚡🔥 Quand tout part en fumée : tu abandonnes ou tu reconstruis ? Écris ABANDONNE ou RECONSTRUIS 👇 Comment ne pas abandonner quand tout s'effondre : l'histoire vraie de Nikola Tesla — ILS ONT FAILLI ABANDONNER, épisode 45. Abonne-toi pour l'épisode de demain. #mindset #motivation #discipline #mindset24 #changetavie #reussite",
+ "pinned_comment": "RECONSTRUIS ⚡ Ce qui brûle, on le reconstruit plus solide. Et toi : ABANDONNE ou RECONSTRUIS ? 👇"
+}
