@@ -11089,7 +11089,7 @@ def arcs45(img, x0, y0, tg, n=5, r=260, a=1.0, col=(200, 225, 255)):
 
 def coil45(d, xw, z, hgt=620, a=255, k=1.0):
     """bobine haute tension en fil de fer : socle, cylindre spiralé, tore au sommet ; k = part construite (0..1)"""
-    b = proj(xw, z); s = 1 / z; top = b[1] - hgt * s * k
+    b = proj(xw, z); s = 1 / z; top = min(b[1] - hgt * s * k, b[1] - 42 * s)
     d.rectangle((b[0] - 90 * s, b[1] - 40 * s, b[0] + 90 * s, b[1]), outline=NE + (a,), width=max(2, int(5 * s)))
     d.rectangle((b[0] - 42 * s, top, b[0] + 42 * s, b[1] - 40 * s), outline=NE2 + (a,), width=max(2, int(5 * s)))
     yy = b[1] - 50 * s

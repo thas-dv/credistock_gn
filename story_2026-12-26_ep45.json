@@ -5,8 +5,8 @@
  "episode": 45,
  "perso": "pictogramme 3D orange, style néon définitif",
  "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 45 » (promesse de l'ép. 44 tenue : une légende que tout le monde avait rejetée) — « Chassé de ta propre entreprise ? » : l'histoire vraie de Nikola Tesla",
- "voice_id": "OpenAI « Onyx » (gpt-4o-mini-tts) via Speko — choix utilisateur du 25/12 ; slogan généré à part (fin coupée par le modèle sinon)",
- "voice_prompt": "Chassé de ta propre entreprise ? Lui, on l'a mis dehors, et il a dû creuser des fossés pour survivre… Aujourd'hui, son nom est une unité de mesure dans le monde entier. Abonne-toi : demain, l'acteur à qui on a demandé de changer de nom… et qui a gagné l'Oscar. Ils ont failli abandonner. Épisode 45. L'histoire vraie de Nikola Tesla. Il a une idée folle : un moteur à courant alternatif. À Paris, personne n'en veut. En mille huit cent quatre-vingt-quatre, il arrive à New York. Il crée son entreprise avec des investisseurs… qui le poussent dehors. Presque fauché, il creuse des fossés. Deux dollars par jour. Beaucoup auraient abandonné. ALORS IL VA ALLUMER LE MONDE QUAND MÊME ! Un grand industriel mise sur ses brevets. En mille huit cent quatre-vingt-treize, son système illumine une exposition universelle entière. Puis un incendie détruit son laboratoire : toutes ses notes, toutes ses machines. Et toi, quand tout part en fumée, tu abandonnes, ou tu reconstruis ? Écris-le en commentaire. Lui, il reconstruit. Un an plus tard, les chutes du Niagara envoient le courant jusqu'à la ville de Buffalo, avec des machines conçues d'après ses idées. L'homme qu'on avait mis dehors… a donné son nom à une unité de mesure : le tesla. Alors : tu abandonnes, ou tu reconstruis ? Mindset 24. Change ton mental. Change ta vie.",
+ "voice_id": "Smallest « Louis » (lightning_v3.1_pro) via Speko — choisie par l'utilisateur le 26/12 parmi 8 voix (Onyx rejetée : « comme si on l'avait pris à la gorge »)",
+ "voice_prompt": "Chassé de ta propre entreprise ? Lui, on l'a mis dehors, et il a dû creuser des fossés pour survivre… Aujourd'hui, son nom est une unité de mesure dans le monde entier. Abonne-toi : demain, l'acteur à qui on a demandé de changer de nom… et qui a gagné l'Oscar. Ils ont failli abandonner. Épisode 45. L'histoire vraie de Nikola Tesla. Il a une idée folle : un moteur à courant alternatif. À Paris, personne n'en veut. En mille huit cent quatre-vingt-quatre, il arrive à New York. Il crée son entreprise avec des investisseurs… qui le poussent dehors. Presque fauché, il creuse des fossés. Deux dollars par jour. Beaucoup auraient abandonné. ALORS IL VA ALLUMER LE MONDE QUAND MÊME ! Un grand industriel mise sur ses brevets. Quelques années plus tard, son système illumine une exposition universelle entière. Puis un incendie détruit son laboratoire : toutes ses notes, toutes ses machines. Et toi, quand tout part en fumée, tu abandonnes, ou tu reconstruis ? Écris-le en commentaire. Lui, il reconstruit. Un an plus tard, les chutes du Niagara envoient le courant jusqu'à la ville de Buffalo, avec des machines conçues d'après ses idées. L'homme qu'on avait mis dehors… a donné son nom à une unité de mesure : le tesla. Alors : tu abandonnes, ou tu reconstruis ? Mindset 24. Change ton mental. Change ta vie.",
  "scenes": [
   {
    "type": "hook",
@@ -88,8 +88,8 @@
   {
    "type": "expo",
    "at": [
-    "En",
-    2
+    "Quelques",
+    1
    ]
   },
   {
@@ -322,7 +322,7 @@
    1
   ],
   "y1893": [
-   "1893",
+   "Quelques",
    1
   ],
   "illumine": [

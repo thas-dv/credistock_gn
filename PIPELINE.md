@@ -436,3 +436,10 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - ATTENTION : sur un texte de ~1 460 caractères, gpt-4o-mini-tts a COUPÉ la fin (« change ta vie » manquant) : toujours vérifier la fin (énergie du signal + transcription) ; si coupé, régénérer « Mindset 24. Change ton mental. Change ta vie. » à part et le recoller (≈ 0,3 s de silence).
 - La transcription Speko entend « allait rejeter » pour « avait rejetée », « 100 $ » pour « cent six dollars », « Les » pour « Des » : construire w2 à partir du texte attendu + horodatages de la transcription.
 - Harrison Ford a déjà été l'ép. 30 (10/12) : vérifier HISTORIQUE.md avant chaque teasing pour ne jamais annoncer une personne déjà traitée.
+
+## 26/12/2026 — VOIX : Onyx REJETÉE, choix « Louis » (Smallest)
+- Retour utilisateur sur l'ép. 45 en Onyx : « Je n'aime pas cette voix. Il parle comme si on l'avait pris à la gorge. » (consigne « intense / percutant » + atempo ×1,12 = voix tendue). NE PLUS UTILISER Onyx avec ce ton.
+- 8 échantillons envoyés (A Onyx calme, B Azure Marc, C Inworld Mathieu, D Cartesia Etienne, E Soniox Daniel, F xAI Leo, G Smallest Louis, H xAI Cosmo) -> l'utilisateur choisit **G = Smallest « Louis »** : Speko audio_synthesize {voice "louis", constraints.allowedProviders.tts ["smallest"]} (modèle servi lightning_v3.1_pro), SANS instructions, SANS accélération (débit naturel ≈ 1 340 caractères = 75 s brut, pauses gardées).
+- (À CONFIRMER par l'utilisateur pour les épisodes suivants — question posée le 26/12.)
+- ATTENTION : Louis prononce mal les ANNÉES en lettres (« mille huit cent quatre-vingt-treize » transcrit « 1804 23 ») -> éviter les années à l'oral ou les vérifier ; phrase régénérée à part et recollée (« Quelques années plus tard… »). Le cri en majuscules n'est pas crié : ajouter ~0,7 s de silence après le cri pour laisser la scène respirer.
+- Sid (ElevenLabs) via Speko : refusé tant que le compte Speko n'a pas été rechargé une fois (≥ 5 $) ; voix ElevenLabs françaises vues aussi : « Michael » (parisien), « Richie Tekan ».
