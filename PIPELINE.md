@@ -449,3 +449,8 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - INSTAGRAM : Metricool createScheduledPost accepte `firstCommentText` -> le remplir avec le pinned_comment (reprise Metricool le 01/01). Buffer via Zapier N'A PAS de champ « premier commentaire » (vérifié le 27/12) : si un Reel doit encore passer par Buffer, le dire à l'utilisateur.
 - TIKTOK : l'API de publication TikTok ne permet pas de poster un commentaire ; Buffer/Zapier n'a pas le champ. Essayer `firstCommentText` dans Metricool à la reprise (01/01) et VÉRIFIER après publication s'il apparaît ; sinon prévenir l'utilisateur que le 1er commentaire TikTok reste à poster à la main.
 - Piste pour poster un commentaire Instagram après coup : connecteur Zapier « Instagram for Business » (non connecté au 27/12 ; lien envoyé à l'utilisateur) -> POST /{media-id}/comments.
+
+## 27/12/2026 — ép. 46 « dicaprio46 »
+- render_dicaprio46.py = render_tesla45.py (head -n 11561) + bloc : nametag46 (carte de nom barrée + « ??? »), photo46 (photo déchirée en deux qui tombe), nocards46, doors46, chairs46, n_la46, n_home46, n_hall46 ; n_casting/n_boulevard instanciés avec _palm37 redéfini (absent de tesla45). Rendu 2 parties parallèles (0–37, 37–fin) ≈ 8 min + encodage 3 min.
+- Voix Louis : un cri en MAJUSCULES commençant par « MAIS » est lu « maïs » -> écrire le cri en minuscules dans le texte envoyé à la voix (ou régénérer la phrase à part et la recoller), garder les majuscules seulement dans words.json / à l'écran.
+- Instagram : la file Buffer va jusqu'au 31/12 ; à partir du Reel du 01/01, programmation Metricool (firstCommentText). Prochain Reel = 02/01.
