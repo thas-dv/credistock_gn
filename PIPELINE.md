@@ -443,3 +443,9 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - (À CONFIRMER par l'utilisateur pour les épisodes suivants — question posée le 26/12.)
 - ATTENTION : Louis prononce mal les ANNÉES en lettres (« mille huit cent quatre-vingt-treize » transcrit « 1804 23 ») -> éviter les années à l'oral ou les vérifier ; phrase régénérée à part et recollée (« Quelques années plus tard… »). Le cri en majuscules n'est pas crié : ajouter ~0,7 s de silence après le cri pour laisser la scène respirer.
 - Sid (ElevenLabs) via Speko : refusé tant que le compte Speko n'a pas été rechargé une fois (≥ 5 $) ; voix ElevenLabs françaises vues aussi : « Michael » (parisien), « Richie Tekan ».
+
+## DÉCISION UTILISATEUR 27/12/2026 — 1er COMMENTAIRE POSTÉ AUTOMATIQUEMENT À LA PUBLICATION
+- « En publiant, mets en même temps le premier commentaire sur TikTok et Instagram. » -> à chaque programmation, joindre le 1er commentaire (pinned_comment de story.json) au post, pour qu'il parte avec la publication.
+- INSTAGRAM : Metricool createScheduledPost accepte `firstCommentText` -> le remplir avec le pinned_comment (reprise Metricool le 01/01). Buffer via Zapier N'A PAS de champ « premier commentaire » (vérifié le 27/12) : si un Reel doit encore passer par Buffer, le dire à l'utilisateur.
+- TIKTOK : l'API de publication TikTok ne permet pas de poster un commentaire ; Buffer/Zapier n'a pas le champ. Essayer `firstCommentText` dans Metricool à la reprise (01/01) et VÉRIFIER après publication s'il apparaît ; sinon prévenir l'utilisateur que le 1er commentaire TikTok reste à poster à la main.
+- Piste pour poster un commentaire Instagram après coup : connecteur Zapier « Instagram for Business » (non connecté au 27/12 ; lien envoyé à l'utilisateur) -> POST /{media-id}/comments.
