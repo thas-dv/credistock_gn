@@ -1,0 +1,421 @@
+{
+ "date": "2026-12-27",
+ "style": "dicaprio46",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 46",
+ "episode": 46,
+ "perso": "pictogramme 3D orange, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 46 » (promesse de l'ép. 45 tenue : l'acteur à qui on a demandé de changer de nom… et qui a gagné l'Oscar) — « On t'a dit de changer qui tu es ? » : l'histoire vraie de Leonardo DiCaprio",
+ "voice_id": "Smallest « Louis » (lightning_v3.1_pro) via Speko, sans accélération",
+ "voice_prompt": "On t'a dit de changer qui tu es ? Lui, à treize ans, un agent lui a dit que son nom ne passerait jamais… Aujourd'hui, il a l'Oscar du meilleur acteur. Abonne-toi : demain, le footballeur que son grand club n'a jamais fait jouer… devenu meilleur buteur d'un grand championnat. Ils ont failli abandonner. Épisode 46. L'histoire vraie de Leonardo DiCaprio. Il grandit à Los Angeles, avec très peu d'argent. Il rêve d'être acteur, mais pendant longtemps, aucun agent ne veut de lui. Puis un agent accepte… et lui propose un autre nom : Lenny Williams. Son père déchire la photo. Il garde son nom. Pendant un an et demi, il passe plus de cent auditions. Pas un seul rôle. Il est prêt à tout arrêter. MAIS IL RETOURNE À L'AUDITION SUIVANTE ! Un petit rôle dans une série télé. Puis le cinéma. À dix-neuf ans, sa première nomination aux Oscars. Et toi, quand on te demande de changer qui tu es, tu changes, ou tu restes toi ? Écris-le en commentaire. Lui, il reste lui. Quatre nominations. Quatre fois, il repart les mains vides. Vingt-deux ans après sa première nomination, il gagne l'Oscar du meilleur acteur. Avec le nom qu'on voulait lui enlever. Alors : tu changes, ou tu restes toi ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "On",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "enfance",
+   "at": [
+    "Il",
+    2
+   ]
+  },
+  {
+   "type": "agent",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "pere",
+   "at": [
+    "Son",
+    3
+   ]
+  },
+  {
+   "type": "auditions",
+   "at": [
+    "Pendant",
+    2
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Il",
+    6
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "MAIS",
+    2
+   ]
+  },
+  {
+   "type": "serie",
+   "at": [
+    "Un",
+    6
+   ]
+  },
+  {
+   "type": "nomination",
+   "at": [
+    "À",
+    5
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    3
+   ]
+  },
+  {
+   "type": "reste",
+   "at": [
+    "Lui",
+    5
+   ]
+  },
+  {
+   "type": "echecs",
+   "at": [
+    "Quatre",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Vingt-deux",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    1
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "On",
+   1
+  ],
+  "build_start": [
+   "Il",
+   6
+  ],
+  "build_end": [
+   "arrêter",
+   1
+  ],
+  "boom": [
+   "mais",
+   1
+  ],
+  "gate1": [
+   "reste",
+   1
+  ],
+  "gate2": [
+   "Quatre",
+   1
+  ],
+  "sunrise": [
+   "Vingt-deux",
+   1
+  ],
+  "arms_up": [
+   "gagne",
+   1
+  ],
+  "q_line1": [
+   "Alors",
+   1
+  ],
+  "q_line2": [
+   "changes",
+   2
+  ],
+  "q_cta": [
+   "restes",
+   2
+  ],
+  "q_end": [
+   "restes",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "Lui",
+   1
+  ],
+  "treize": [
+   "treize",
+   1
+  ],
+  "agent0": [
+   "agent",
+   1
+  ],
+  "nom0": [
+   "nom",
+   1
+  ],
+  "jamais0": [
+   "jamais",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "oscar0": [
+   "l'Oscar",
+   1
+  ],
+  "acteur0": [
+   "acteur",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "foot": [
+   "footballeur",
+   1
+  ],
+  "jamais1": [
+   "jamais",
+   2
+  ],
+  "jouer": [
+   "jouer",
+   1
+  ],
+  "buteur": [
+   "buteur",
+   1
+  ],
+  "championnat": [
+   "championnat",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "los": [
+   "Los",
+   1
+  ],
+  "argent": [
+   "d'argent",
+   1
+  ],
+  "reve": [
+   "rêve",
+   1
+  ],
+  "aucun": [
+   "aucun",
+   1
+  ],
+  "accepte": [
+   "accepte",
+   1
+  ],
+  "autre": [
+   "autre",
+   1
+  ],
+  "lenny": [
+   "Lenny",
+   1
+  ],
+  "pere": [
+   "père",
+   1
+  ],
+  "dechire": [
+   "déchire",
+   1
+  ],
+  "photo": [
+   "photo",
+   1
+  ],
+  "garde": [
+   "garde",
+   1
+  ],
+  "an": [
+   "an",
+   1
+  ],
+  "cent": [
+   "cent",
+   1
+  ],
+  "seul": [
+   "seul",
+   1
+  ],
+  "pret": [
+   "prêt",
+   1
+  ],
+  "retourne": [
+   "RETOURNE",
+   1
+  ],
+  "suivante": [
+   "SUIVANTE",
+   1
+  ],
+  "petit": [
+   "petit",
+   1
+  ],
+  "serie": [
+   "série",
+   1
+  ],
+  "cinema": [
+   "cinéma",
+   1
+  ],
+  "dixneuf": [
+   "dix-neuf",
+   1
+  ],
+  "nomin1": [
+   "nomination",
+   1
+  ],
+  "changes1": [
+   "changes",
+   1
+  ],
+  "restes1": [
+   "restes",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "reste2": [
+   "reste",
+   1
+  ],
+  "quatre2": [
+   "Quatre",
+   2
+  ],
+  "vides": [
+   "vides",
+   1
+  ],
+  "vingt": [
+   "Vingt-deux",
+   1
+  ],
+  "gagne": [
+   "gagne",
+   1
+  ],
+  "avec": [
+   "avec",
+   1
+  ],
+  "enlever": [
+   "enlever",
+   1
+  ],
+  "oscar3": [
+   "l'Oscar",
+   2
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "déchire",
+   1
+  ],
+  [
+   "mais",
+   1
+  ],
+  [
+   "vides",
+   1
+  ],
+  [
+   "gagne",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "ON VEUT TE CHANGER :"
+  ],
+  "highlight": "CHANGE / RESTE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "On t'a dit de changer qui tu es ? Lui, à 13 ans, un agent voulait lui faire changer de nom… Aujourd'hui, c'est l'un des plus grands acteurs du monde, récompensé comme meilleur acteur. 🎬🔥 Quand on te demande de changer qui tu es : tu changes ou tu restes toi ? Écris CHANGE ou RESTE 👇 Comment garder confiance en soi quand on veut te changer : l'histoire vraie de Leonardo DiCaprio — ILS ONT FAILLI ABANDONNER, épisode 46. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "RESTE 🎬 Mon nom, mon style, mon histoire : je ne change pas pour plaire. Et toi : CHANGE ou RESTE ? 👇"
+}
