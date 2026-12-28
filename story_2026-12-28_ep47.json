@@ -1,0 +1,429 @@
+{
+ "date": "2026-12-28",
+ "style": "aubameyang47",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 47",
+ "episode": 47,
+ "perso": "pictogramme 3D orange, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 47 » (épisode FOOTBALL de la semaine, promesse de l'ép. 46 tenue : le footballeur que son grand club n'a jamais fait jouer… devenu meilleur buteur d'un grand championnat) — « On t'a laissé sur le banc ? » : l'histoire vraie de Pierre-Emerick Aubameyang",
+ "voice_id": "Smallest « Louis » (lightning_v3.1_pro) via Speko, sans accélération",
+ "voice_prompt": "On t'a laissé sur le banc ? Lui, son grand club ne l'a jamais fait jouer. Pas un seul match. Aujourd'hui, il a été meilleur buteur en Allemagne… puis en Angleterre. Abonne-toi : demain, une star mondiale qui a grandi dans la misère… et qui n'a jamais lâché. Ils ont failli abandonner. Épisode 47. L'histoire vraie de Pierre-Emerick Aubameyang. Né en France, il choisira le Gabon. À dix-sept ans, il entre au centre de formation de l'AC Milan. Selon son agent de l'époque, on le laisse sur le banc. Alors on le prête. Dijon. Puis Lille : deux buts en quatorze matchs. Puis Monaco : deux buts. Au bout de six mois, il repart. À vingt et un ans, toujours aucun match avec son club. Même à Saint-Étienne, après des débuts difficiles, on se demande s'il faut le garder. ALORS IL VA MARQUER JUSQU'À CE QU'ON NE PUISSE PLUS L'IGNORER ! Dix-neuf buts en une saison. Un grand club allemand le recrute. Et toi, quand on te laisse sur le banc, tu attends, ou tu insistes ? Écris-le en commentaire. Lui, il insiste. Meilleur joueur africain de l'année : le premier Gabonais de l'histoire. Trente et un buts en une saison : meilleur buteur du championnat allemand. Puis meilleur buteur en Angleterre. Le joueur qu'on laissait sur le banc. Alors : tu attends, ou tu insistes ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "On",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "origine",
+   "at": [
+    "Né",
+    1
+   ]
+  },
+  {
+   "type": "formation",
+   "at": [
+    "À",
+    1
+   ]
+  },
+  {
+   "type": "banc",
+   "at": [
+    "Selon",
+    1
+   ]
+  },
+  {
+   "type": "prets",
+   "at": [
+    "Alors",
+    1
+   ]
+  },
+  {
+   "type": "zero",
+   "at": [
+    "À",
+    2
+   ]
+  },
+  {
+   "type": "doute",
+   "at": [
+    "Même",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    2
+   ]
+  },
+  {
+   "type": "buts",
+   "at": [
+    "Dix-neuf",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    3
+   ]
+  },
+  {
+   "type": "insiste",
+   "at": [
+    "Lui",
+    2
+   ]
+  },
+  {
+   "type": "afrique",
+   "at": [
+    "Meilleur",
+    2
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Trente",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    3
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "On",
+   1
+  ],
+  "build_start": [
+   "À",
+   2
+  ],
+  "build_end": [
+   "garder",
+   1
+  ],
+  "boom": [
+   "alors",
+   2
+  ],
+  "gate1": [
+   "insiste",
+   1
+  ],
+  "gate2": [
+   "Meilleur",
+   2
+  ],
+  "sunrise": [
+   "Trente",
+   1
+  ],
+  "arms_up": [
+   "Angleterre",
+   2
+  ],
+  "q_line1": [
+   "Alors",
+   3
+  ],
+  "q_line2": [
+   "attends",
+   2
+  ],
+  "q_cta": [
+   "insistes",
+   2
+  ],
+  "q_end": [
+   "insistes",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "Lui",
+   1
+  ],
+  "jamais0": [
+   "jamais",
+   1
+  ],
+  "pas0": [
+   "Pas",
+   1
+  ],
+  "match0": [
+   "match",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "buteur0": [
+   "buteur",
+   1
+  ],
+  "allemagne0": [
+   "Allemagne",
+   1
+  ],
+  "angleterre0": [
+   "Angleterre",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "acteur": [
+   "star",
+   1
+  ],
+  "famille": [
+   "misère",
+   1
+  ],
+  "droles": [
+   "lâché",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "france": [
+   "France",
+   1
+  ],
+  "gabon": [
+   "Gabon",
+   1
+  ],
+  "dixsept": [
+   "dix-sept",
+   1
+  ],
+  "centre": [
+   "centre",
+   1
+  ],
+  "milan": [
+   "Milan",
+   1
+  ],
+  "agent": [
+   "agent",
+   1
+  ],
+  "laisse": [
+   "laisse",
+   1
+  ],
+  "banc1": [
+   "banc",
+   2
+  ],
+  "prete": [
+   "prête",
+   1
+  ],
+  "dijon": [
+   "Dijon",
+   1
+  ],
+  "lille": [
+   "Lille",
+   1
+  ],
+  "quatorze": [
+   "quatorze",
+   1
+  ],
+  "monaco": [
+   "Monaco",
+   1
+  ],
+  "six": [
+   "six",
+   1
+  ],
+  "repart": [
+   "repart",
+   1
+  ],
+  "vingt": [
+   "vingt",
+   1
+  ],
+  "aucun": [
+   "aucun",
+   1
+  ],
+  "difficiles": [
+   "difficiles",
+   1
+  ],
+  "garder": [
+   "garder",
+   1
+  ],
+  "marquer": [
+   "MARQUER",
+   1
+  ],
+  "puisse": [
+   "PUISSE",
+   1
+  ],
+  "ignorer": [
+   "L'IGNORER",
+   1
+  ],
+  "dixneuf": [
+   "Dix-neuf",
+   1
+  ],
+  "allemand": [
+   "allemand",
+   1
+  ],
+  "recrute": [
+   "recrute",
+   1
+  ],
+  "attends1": [
+   "attends",
+   1
+  ],
+  "insistes1": [
+   "insistes",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "insiste2": [
+   "insiste",
+   1
+  ],
+  "africain": [
+   "africain",
+   1
+  ],
+  "premier": [
+   "premier",
+   1
+  ],
+  "gabonais": [
+   "Gabonais",
+   1
+  ],
+  "trente": [
+   "Trente",
+   1
+  ],
+  "championnat": [
+   "championnat",
+   1
+  ],
+  "angl2": [
+   "Angleterre",
+   2
+  ],
+  "joueur2": [
+   "joueur",
+   2
+  ],
+  "laissait": [
+   "laissait",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "Pas",
+   1
+  ],
+  [
+   "alors",
+   2
+  ],
+  [
+   "Gabonais",
+   1
+  ],
+  [
+   "Angleterre",
+   2
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "ON TE LAISSE SUR LE BANC :"
+  ],
+  "highlight": "ATTENDS / INSISTE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "On t'a laissé sur le banc ? Lui, son grand club ne l'a jamais fait jouer un seul match… Il est devenu meilleur buteur en Allemagne, puis en Angleterre. ⚽🔥 Quand on te laisse sur le banc : tu attends ou tu insistes ? Écris ATTENDS ou INSISTE 👇 Comment réussir au football quand on ne te fait pas jouer : l'histoire vraie de Pierre-Emerick Aubameyang — ILS ONT FAILLI ABANDONNER, épisode 47. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "INSISTE ⚽ Le banc, ce n'est pas la fin : c'est là que tu prépares ton entrée. Et toi : ATTENDS ou INSISTE ? 👇"
+}

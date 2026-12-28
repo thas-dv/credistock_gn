@@ -454,3 +454,8 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - render_dicaprio46.py = render_tesla45.py (head -n 11561) + bloc : nametag46 (carte de nom barrée + « ??? »), photo46 (photo déchirée en deux qui tombe), nocards46, doors46, chairs46, n_la46, n_home46, n_hall46 ; n_casting/n_boulevard instanciés avec _palm37 redéfini (absent de tesla45). Rendu 2 parties parallèles (0–37, 37–fin) ≈ 8 min + encodage 3 min.
 - Voix Louis : un cri en MAJUSCULES commençant par « MAIS » est lu « maïs » -> écrire le cri en minuscules dans le texte envoyé à la voix (ou régénérer la phrase à part et la recoller), garder les majuscules seulement dans words.json / à l'écran.
 - Instagram : la file Buffer va jusqu'au 31/12 ; à partir du Reel du 01/01, programmation Metricool (firstCommentText). Prochain Reel = 02/01.
+
+## 28/12/2026 — ép. 47 « aubameyang47 »
+- render_aubameyang47.py = render_dicaprio46.py (head -n 11935) + bloc : _H(..., shoot=True) = frappe en boucle cadencée (KT47 = 1,4 s, phase forcée pour la pose « kick ») + shot47() (ballon posé, frappé à u = 0,36, vol en cloche jusqu'au filet qui s'illumine) ; players47() (joueurs blancs qui courent au loin), signs47() (panneaux qui arrivent du fond, x = C ± 520 pour rester dans l'image), suitcase47(), benchx47() (banc vide barré). make_video.sh connaît « aubameyang47 ».
+- MÉMOIRE : DEUX rendus en parallèle ont été tués (OOM, ≈ 3,4 Go chacun) -> lancer les deux parties l'une après l'autre (≈ 10 s de calcul par seconde de vidéo).
+- Teasing : vérifier la personne AVANT de l'annoncer (Jim Carrey écarté le 28/12 : prises de position anti-vaccins = personne controversée) ; sinon teasing sans nom.
