@@ -1,0 +1,437 @@
+{
+ "date": "2026-12-29",
+ "style": "dion48",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 48",
+ "episode": 48,
+ "perso": "pictogramme 3D orange (héroïne), style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 48 » (promesse de l'ép. 47 tenue : une star mondiale qui a grandi dans la misère… et qui n'a jamais lâché) — « Pas d'argent ? Et en plus, on se moque de toi ? » : l'histoire vraie de Céline Dion",
+ "voice_id": "Smallest « Louis » (lightning_v3.1_pro) via Speko, atempo ×1,12",
+ "voice_prompt": "Pas d'argent ? Et en plus, on se moque de toi ? Elle, petite, il n'y avait parfois plus rien dans le frigo. Aujourd'hui, elle a vendu plus de deux cents millions d'albums. Abonne-toi : demain, un entrepreneur que tout le monde a refusé… et qui a fini par gagner. Ils ont failli abandonner. Épisode 48. L'histoire vraie de Céline Dion. Elle est née au Québec, la dernière de quatorze enfants. Une toute petite maison. Trois ou quatre dans le même lit. Elle le dira elle-même : on n'avait jamais d'argent. L'hiver, la maison est glacée, et elle marche vingt-cinq minutes pour aller à l'école. À douze ans, sa mère envoie un enregistrement de sa voix à un producteur. Pour payer son premier disque, il hypothèque sa propre maison. Mais on se moque de son physique. De ses dents. On la surnomme : vampire. Elle le dira : je n'étais pas belle. ALORS ELLE VA CHANTER PLUS FORT QUE LES MOQUERIES ! Elle travaille sa voix. Elle apprend l'anglais. Et toi, quand on se moque de toi, tu te caches, ou tu brilles ? Écris-le en commentaire. Elle, elle brille. À vingt ans, elle gagne un grand concours européen de la chanson. Puis deux de ses chansons sont récompensées aux Oscars. Plus de deux cents millions d'albums vendus. La petite fille qui dormait à quatre dans un lit. Alors : tu te caches, ou tu brilles ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Pas",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "origine",
+   "at": [
+    "née",
+    1
+   ]
+  },
+  {
+   "type": "maison",
+   "at": [
+    "Une",
+    1
+   ]
+  },
+  {
+   "type": "froid",
+   "at": [
+    "L'hiver",
+    1
+   ]
+  },
+  {
+   "type": "cassette",
+   "at": [
+    "douze",
+    1
+   ]
+  },
+  {
+   "type": "hypotheque",
+   "at": [
+    "payer",
+    1
+   ]
+  },
+  {
+   "type": "moqueries",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "travail",
+   "at": [
+    "travaille",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    4
+   ]
+  },
+  {
+   "type": "concours",
+   "at": [
+    "vingt",
+    1
+   ]
+  },
+  {
+   "type": "legende",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "fin",
+   "at": [
+    "dormait",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Pas",
+   1
+  ],
+  "build_start": [
+   "Mais",
+   1
+  ],
+  "build_end": [
+   "belle",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "brille",
+   1
+  ],
+  "gate2": [
+   "vingt",
+   1
+  ],
+  "sunrise": [
+   "Puis",
+   1
+  ],
+  "arms_up": [
+   "vendus",
+   1
+  ],
+  "q_line1": [
+   "Alors",
+   2
+  ],
+  "q_line2": [
+   "caches",
+   2
+  ],
+  "q_cta": [
+   "brilles",
+   2
+  ],
+  "q_end": [
+   "brilles",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "moque0": [
+   "moque",
+   1
+  ],
+  "elle0": [
+   "Elle",
+   1
+  ],
+  "rien0": [
+   "rien",
+   1
+  ],
+  "frigo": [
+   "frigo",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "millions0": [
+   "millions",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "entre": [
+   "entrepreneur",
+   1
+  ],
+  "refuse": [
+   "refusé",
+   1
+  ],
+  "gagner": [
+   "gagner",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "quebec": [
+   "Québec",
+   1
+  ],
+  "quatorze": [
+   "quatorze",
+   1
+  ],
+  "petite1": [
+   "petite",
+   2
+  ],
+  "trois": [
+   "Trois",
+   1
+  ],
+  "lit1": [
+   "lit",
+   1
+  ],
+  "jamais": [
+   "jamais",
+   1
+  ],
+  "argent2": [
+   "d'argent",
+   2
+  ],
+  "glacee": [
+   "glacée",
+   1
+  ],
+  "vingtcinq": [
+   "vingt-cinq",
+   1
+  ],
+  "ecole": [
+   "l'école",
+   1
+  ],
+  "douze": [
+   "douze",
+   1
+  ],
+  "mere": [
+   "mère",
+   1
+  ],
+  "enreg": [
+   "enregistrement",
+   1
+  ],
+  "producteur": [
+   "producteur",
+   1
+  ],
+  "payer": [
+   "payer",
+   1
+  ],
+  "hypo": [
+   "hypothèque",
+   1
+  ],
+  "propre": [
+   "propre",
+   1
+  ],
+  "physique": [
+   "physique",
+   1
+  ],
+  "dents": [
+   "dents",
+   1
+  ],
+  "vampire": [
+   "vampire",
+   1
+  ],
+  "belle": [
+   "belle",
+   1
+  ],
+  "chanter": [
+   "CHANTER",
+   1
+  ],
+  "fort": [
+   "FORT",
+   1
+  ],
+  "moqueries": [
+   "MOQUERIES",
+   1
+  ],
+  "voix2": [
+   "voix",
+   2
+  ],
+  "anglais": [
+   "l'anglais",
+   1
+  ],
+  "caches1": [
+   "caches",
+   1
+  ],
+  "brilles1": [
+   "brilles",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "brille1": [
+   "brille",
+   1
+  ],
+  "vingt": [
+   "vingt",
+   1
+  ],
+  "concours": [
+   "concours",
+   1
+  ],
+  "europeen": [
+   "européen",
+   1
+  ],
+  "chansons": [
+   "chansons",
+   1
+  ],
+  "oscars": [
+   "Oscars",
+   1
+  ],
+  "plus3": [
+   "Plus",
+   5
+  ],
+  "millions2": [
+   "millions",
+   2
+  ],
+  "vendus": [
+   "vendus",
+   1
+  ],
+  "fille": [
+   "fille",
+   1
+  ],
+  "dormait": [
+   "dormait",
+   1
+  ],
+  "quatre2": [
+   "quatre",
+   2
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "moque",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "brille",
+   1
+  ],
+  [
+   "vendus",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "ON SE MOQUE DE TOI :"
+  ],
+  "highlight": "CACHE / BRILLE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Pas d'argent ? Et en plus, on se moque de toi ? Elle, petite, il n'y avait parfois plus rien dans le frigo… Aujourd'hui, elle a vendu plus de 200 millions d'albums. 🎤🔥 Quand on se moque de toi : tu te caches ou tu brilles ? Écris CACHE ou BRILLE 👇 Comment réussir en partant de rien : l'histoire vraie de Céline Dion — ILS ONT FAILLI ABANDONNER, épisode 48. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "BRILLE 🎤 Les moqueries ne m'arrêtent pas : elles me donnent de la voix. Et toi : CACHE ou BRILLE ? 👇"
+}

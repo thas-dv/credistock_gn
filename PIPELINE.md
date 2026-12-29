@@ -461,3 +461,9 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - Teasing : vérifier la personne AVANT de l'annoncer (Jim Carrey écarté le 28/12 : prises de position anti-vaccins = personne controversée) ; sinon teasing sans nom.
 - RETOUR UTILISATEUR 28/12 : voix Louis « trop lente » -> v2 avec atempo ×1,12 (75 s -> 67 s, horodatages words.json divisés par 1,12), validée (« Publi »). Question posée : appliquer ×1,12 à toutes les prochaines vidéos ? (en attente de réponse).
 - Prochain Reel Instagram : 03/01/2027 (02/01 = Aubameyang, Metricool #490203131).
+
+## 29/12/2026 — ép. 48 « dion48 »
+- render_dion48.py = render_aubameyang47.py (head -n 11935) + bloc : héroïne (skirt=True) avec micro (pose « sing » + mic_), fridge48 (frigo vide qui s'ouvre), bed48 (lit à 4 enfants), kids48 (rangée de 14 enfants), cassette48 (vole vers le producteur), house48 (panneau « HYPOTHÉQUÉE ») + dollar48, abc48, laughs48 ; réutilise n_montreal + snow, n_bedroom, n_record, n_studio, MIR, TH_D/THG (reveal au cri), n_contest, n_arena(gold) + sea. make_video.sh connaît « dion48 ».
+- La caméra suit l'héroïne (_follow) : placer les objets en coordonnées écran en tenant compte du zoom (ils sortent vite à droite) ; dessiner le héros AVANT un objet qui doit passer devant lui.
+- Voix Louis : la transcription a entendu « 20 100 » pour « vingt-cinq » -> phrase régénérée à part, transcrite (OK) et recollée par l'énergie du signal ; words.json construit à partir du texte attendu (alignement difflib + horodatages Speko), ponctuation isolée (« ? », « : ») recollée au mot précédent pour les sous-titres.
+- Plafond Metricool de décembre : TikTok via Buffer jusqu'au 31/12 ; Instagram Metricool : 01/01 DiCaprio, 02/01 Aubameyang -> Dion 03/01.
