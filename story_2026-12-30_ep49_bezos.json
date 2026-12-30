@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-30",
+ "style": "bezos49",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 49",
+ "episode": 49,
+ "perso": "pictogramme 3D orange, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 49 » v2 (promesse de l'ép. 48 tenue : un entrepreneur que tout le monde a refusé… et qui a fini par gagner) — « Refusé par tout le monde ? » : l'histoire vraie de Jeff Bezos (v1 Jack Ma refusée : déjà traité le 26/10)",
+ "voice_id": "Smallest « Louis » (lightning_v3.1_pro) via Speko, atempo ×1,12",
+ "voice_prompt": "Refusé par tout le monde ? Lui, sur soixante investisseurs, quarante lui ont dit non. Aujourd'hui, son entreprise est l'une des plus grandes du monde. Abonne-toi : demain, l'épisode cinquante, une légende africaine que personne n'a vue venir. Ils ont failli abandonner. Épisode 49. L'histoire vraie de Jeff Bezos. Il a une idée : vendre des livres sur internet. Pour ça, il quitte une belle carrière à Wall Street. Et il démarre dans un garage. Pour trouver de l'argent, il enchaîne soixante rendez-vous. La première question, c'est : internet, c'est quoi ? Quarante investisseurs lui disent non. Il prévient même les autres : vous avez soixante-dix pour cent de chances de tout perdre. Puis un grand journal financier met son visage sur une bombe, en couverture. Le message : son entreprise va s'effondrer. Et quand la bulle internet éclate, son action perd presque toute sa valeur. Tout le monde l'enterre. Alors il va continuer, un colis après l'autre ! Et toi, quand tout le monde te dit non, tu lâches, ou tu continues ? Écris-le en commentaire. Lui, il continue. Aujourd'hui, son entreprise est numéro un du classement des plus grandes entreprises américaines. L'homme du garage à qui quarante investisseurs ont dit non. Alors : tu lâches, ou tu continues ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Refusé",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "idee",
+   "at": [
+    "Il",
+    1
+   ]
+  },
+  {
+   "type": "wall",
+   "at": [
+    "Pour",
+    1
+   ]
+  },
+  {
+   "type": "garage",
+   "at": [
+    "Et",
+    1
+   ]
+  },
+  {
+   "type": "rdv",
+   "at": [
+    "Pour",
+    2
+   ]
+  },
+  {
+   "type": "refus",
+   "at": [
+    "Quarante",
+    2
+   ]
+  },
+  {
+   "type": "risque",
+   "at": [
+    "prévient",
+    1
+   ]
+  },
+  {
+   "type": "journal",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "krach",
+   "at": [
+    "Et",
+    2
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    3
+   ]
+  },
+  {
+   "type": "top",
+   "at": [
+    "Aujourd'hui",
+    2
+   ]
+  },
+  {
+   "type": "fin",
+   "at": [
+    "L'homme",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Refusé",
+   1
+  ],
+  "build_start": [
+   "l'enterre",
+   1
+  ],
+  "build_end": [
+   "l'enterre",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "continue",
+   1
+  ],
+  "gate2": [
+   "Aujourd'hui",
+   2
+  ],
+  "sunrise": [
+   "numéro",
+   1
+  ],
+  "arms_up": [
+   "américaines",
+   1
+  ],
+  "q_line1": [
+   "Alors",
+   2
+  ],
+  "q_line2": [
+   "lâches",
+   2
+  ],
+  "q_cta": [
+   "continues",
+   2
+  ],
+  "q_end": [
+   "continues",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "soixante1": [
+   "soixante",
+   1
+  ],
+  "quarante1": [
+   "quarante",
+   1
+  ],
+  "non0": [
+   "non",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "grandes": [
+   "grandes",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "africaine": [
+   "africaine",
+   1
+  ],
+  "venir": [
+   "venir",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "livres": [
+   "livres",
+   1
+  ],
+  "internet1": [
+   "internet",
+   1
+  ],
+  "wall": [
+   "Wall",
+   1
+  ],
+  "garage": [
+   "garage",
+   1
+  ],
+  "soixante2": [
+   "soixante",
+   2
+  ],
+  "premiere": [
+   "première",
+   1
+  ],
+  "quoi": [
+   "quoi",
+   1
+  ],
+  "quarante2": [
+   "Quarante",
+   2
+  ],
+  "non2": [
+   "non",
+   2
+  ],
+  "sd": [
+   "soixante-dix",
+   1
+  ],
+  "perdre": [
+   "perdre",
+   1
+  ],
+  "visage": [
+   "visage",
+   1
+  ],
+  "bombe": [
+   "bombe",
+   1
+  ],
+  "effondrer": [
+   "s'effondrer",
+   1
+  ],
+  "bulle": [
+   "bulle",
+   1
+  ],
+  "valeur": [
+   "valeur",
+   1
+  ],
+  "enterre": [
+   "l'enterre",
+   1
+  ],
+  "continuer": [
+   "CONTINUER",
+   1
+  ],
+  "colis": [
+   "COLIS",
+   1
+  ],
+  "autre": [
+   "L'AUTRE",
+   1
+  ],
+  "lache1": [
+   "lâches",
+   1
+  ],
+  "continues1": [
+   "continues",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "continue": [
+   "continue",
+   1
+  ],
+  "numero": [
+   "numéro",
+   1
+  ],
+  "classement": [
+   "classement",
+   1
+  ],
+  "americaines": [
+   "américaines",
+   1
+  ],
+  "quarante3": [
+   "quarante",
+   3
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "non",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "continue",
+   1
+  ],
+  [
+   "numéro",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "TOUT LE MONDE TE DIT NON :"
+  ],
+  "highlight": "LÂCHE / CONTINUE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Refusé par tout le monde ? Lui, sur 60 investisseurs, 40 lui ont dit non… Un grand journal a même mis son visage sur une bombe. Aujourd'hui, son entreprise est l'une des plus grandes du monde. 📦🔥 Quand tout le monde te dit non : tu lâches ou tu continues ? Écris LÂCHE ou CONTINUE 👇 Comment ne pas abandonner quand personne ne croit en ton projet : l'histoire vraie de Jeff Bezos — ILS ONT FAILLI ABANDONNER, épisode 49. Abonne-toi pour l'épisode de demain. #mindset #motivation #reussite #ambition #mindset24 #changetavie",
+ "pinned_comment": "CONTINUE 📦 Chaque « non » me rapproche du « oui ». Et toi : LÂCHE ou CONTINUE ? 👇"
+}

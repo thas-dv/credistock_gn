@@ -475,3 +475,9 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - Pistes africaines à VÉRIFIER le jour même (jamais traitées) : Francis Ngannou (mines de sable au Cameroun, traversée vers l'Europe, sans-abri à Paris -> champion du monde poids lourds ; ne pas évoquer de détails violents de la traversée), Angélique Kidjo, Lupita Nyong'o, Joel Embiid, Pascal Siakam, Trevor Noah, Aliko Dangote (vérifier qu'il n'y a pas de controverse). Exclus : politiciens (George Weah, Youssou N'Dour ministre), personnes en litige/controversées (vérifier à chaque fois).
 - Déjà traités (ne pas refaire) : Drogba, Mané, Salah, Mahrez, Guirassy, Kanté, Mendy, Lookman, Keïta, Bounou, Koulibaly, Pépé, Semenyo, Ounahi, Mbeumo, En-Nesyri, Awoniyi, Olajuwon, Kipchoge, Osimhen, Aubameyang… (voir HISTORIQUE.md).
 - Ép. 50 (31/12, teasing « une légende que personne n'a vue venir ») : de préférence une légende AFRICAINE (piste n°1 : Francis Ngannou, à vérifier).
+
+## 30/12/2026 — ép. 49 « bezos49 » (Jeff Bezos)
+- v1 Jack Ma (render_ma49.py) REFUSÉE : « on a déjà fait une fois » (il était dans la compilation du 26/10) -> vérifier aussi la compilation du 26/10 et les récaps avant de choisir quelqu'un.
+- render_bezos49.py = render_dion48.py (head -n 11935) + bloc : investors49, books49, parcel49 / tower49 (colis génériques), gauge49, journal49, crash49, podium49 ; render_ma49.py a door49 (porte construite brique par brique), queue49 (file de candidats), exam49, friends49, screens49, chart49 réutilisables.
+- Voix Louis : « quatre-vingt-dix pour cent » transcrit « 4,90 % » -> formulation sans chiffre régénérée et recollée. Les foules de MAN/PIC (17–24 pictogrammes) ralentissent le rendu (~25 s par seconde de vidéo).
+- Instagram : Metricool 04/01 Bezos (#493914679) -> prochain Reel = 05/01.
