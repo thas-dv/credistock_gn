@@ -1,0 +1,448 @@
+{
+ "date": "2026-12-30",
+ "style": "ma49",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 49",
+ "episode": 49,
+ "perso": "pictogramme 3D orange, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 49 » (promesse de l'ép. 48 tenue : un entrepreneur que tout le monde a refusé… et qui a fini par gagner) — « Refusé partout ? » : l'histoire vraie de Jack Ma",
+ "voice_id": "Smallest « Louis » (lightning_v3.1_pro) via Speko, atempo ×1,12",
+ "voice_prompt": "Refusé partout ? Lui, on lui a dit non plus de quarante fois. Aujourd'hui, son entreprise est connue dans le monde entier. Abonne-toi : demain, l'épisode cinquante, une légende que personne n'a vue venir. Ils ont failli abandonner. Épisode 49. L'histoire vraie de Jack Ma. Il grandit en Chine, à Hangzhou. À l'examen d'entrée à l'université, il échoue. Deux fois. Il n'est accepté qu'à la troisième tentative. Ensuite, il postule partout. Une trentaine de candidatures. Trente refus. Dans un restaurant rapide de sa ville, ils sont vingt-quatre. Vingt-trois sont pris. Un seul est refusé : lui. Il le racontera lui-même à des étudiants, à Nairobi. Même la police ne veut pas de lui. Et il raconte qu'une grande université américaine l'a refusé dix fois. Il devient professeur d'anglais, avec un tout petit salaire. Toutes les portes se ferment. Alors il va construire sa propre porte ! Il réunit dix-sept amis dans son appartement. Ensemble, ils lancent une entreprise sur internet. Et toi, quand toutes les portes se ferment, tu attends, ou tu construis ? Écris-le en commentaire. Lui, il construit. Quinze ans plus tard, à New York, son entreprise entre en bourse : un record mondial, à l'époque. Le garçon que personne ne voulait prendre. Alors : tu attends, ou tu construis ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Refusé",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "chine",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "examen",
+   "at": [
+    "l'examen",
+    1
+   ]
+  },
+  {
+   "type": "postule",
+   "at": [
+    "Ensuite",
+    1
+   ]
+  },
+  {
+   "type": "resto",
+   "at": [
+    "Dans",
+    2
+   ]
+  },
+  {
+   "type": "police",
+   "at": [
+    "Même",
+    1
+   ]
+  },
+  {
+   "type": "univ",
+   "at": [
+    "Et",
+    1
+   ]
+  },
+  {
+   "type": "prof",
+   "at": [
+    "devient",
+    1
+   ]
+  },
+  {
+   "type": "portes",
+   "at": [
+    "Toutes",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "appart",
+   "at": [
+    "réunit",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    2
+   ]
+  },
+  {
+   "type": "bourse",
+   "at": [
+    "Quinze",
+    1
+   ]
+  },
+  {
+   "type": "fin",
+   "at": [
+    "garçon",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Refusé",
+   1
+  ],
+  "build_start": [
+   "Toutes",
+   1
+  ],
+  "build_end": [
+   "ferment",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "construit",
+   1
+  ],
+  "gate2": [
+   "Quinze",
+   1
+  ],
+  "sunrise": [
+   "bourse",
+   1
+  ],
+  "arms_up": [
+   "record",
+   1
+  ],
+  "q_line1": [
+   "Alors",
+   2
+  ],
+  "q_line2": [
+   "attends",
+   2
+  ],
+  "q_cta": [
+   "construis",
+   2
+  ],
+  "q_end": [
+   "construis",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "Lui",
+   1
+  ],
+  "non0": [
+   "non",
+   1
+  ],
+  "quarante": [
+   "quarante",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui",
+   1
+  ],
+  "connue": [
+   "connue",
+   1
+  ],
+  "monde": [
+   "monde",
+   1
+  ],
+  "demain": [
+   "demain",
+   1
+  ],
+  "cinquante": [
+   "cinquante",
+   1
+  ],
+  "legende": [
+   "légende",
+   1
+  ],
+  "venir": [
+   "venir",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "chine": [
+   "Chine",
+   1
+  ],
+  "hangzhou": [
+   "Hangzhou",
+   1
+  ],
+  "examen": [
+   "l'examen",
+   1
+  ],
+  "echoue": [
+   "échoue",
+   1
+  ],
+  "deux": [
+   "Deux",
+   1
+  ],
+  "troisieme": [
+   "troisième",
+   1
+  ],
+  "postule": [
+   "postule",
+   1
+  ],
+  "trentaine": [
+   "trentaine",
+   1
+  ],
+  "trente": [
+   "Trente",
+   1
+  ],
+  "restaurant": [
+   "restaurant",
+   1
+  ],
+  "vq": [
+   "vingt-quatre",
+   1
+  ],
+  "vt": [
+   "Vingt-trois",
+   1
+  ],
+  "pris": [
+   "pris",
+   1
+  ],
+  "seul": [
+   "seul",
+   1
+  ],
+  "refuse2": [
+   "refusé",
+   2
+  ],
+  "racontera": [
+   "racontera",
+   1
+  ],
+  "nairobi": [
+   "Nairobi",
+   1
+  ],
+  "police": [
+   "police",
+   1
+  ],
+  "univ": [
+   "université",
+   1
+  ],
+  "dix": [
+   "dix",
+   1
+  ],
+  "prof": [
+   "professeur",
+   1
+  ],
+  "salaire": [
+   "salaire",
+   1
+  ],
+  "portes": [
+   "portes",
+   1
+  ],
+  "ferment": [
+   "ferment",
+   1
+  ],
+  "construire": [
+   "CONSTRUIRE",
+   1
+  ],
+  "propre": [
+   "PROPRE",
+   1
+  ],
+  "porte": [
+   "PORTE",
+   1
+  ],
+  "dixsept": [
+   "dix-sept",
+   1
+  ],
+  "appartement": [
+   "appartement",
+   1
+  ],
+  "lancent": [
+   "lancent",
+   1
+  ],
+  "internet": [
+   "internet",
+   1
+  ],
+  "attends1": [
+   "attends",
+   1
+  ],
+  "construis1": [
+   "construis",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "construit": [
+   "construit",
+   1
+  ],
+  "quinze": [
+   "Quinze",
+   1
+  ],
+  "york": [
+   "York",
+   1
+  ],
+  "bourse": [
+   "bourse",
+   1
+  ],
+  "record": [
+   "record",
+   1
+  ],
+  "epoque": [
+   "l'époque",
+   1
+  ],
+  "garcon": [
+   "garçon",
+   1
+  ],
+  "prendre": [
+   "prendre",
+   1
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "non",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "construit",
+   1
+  ],
+  [
+   "record",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "LES PORTES SE FERMENT :"
+  ],
+  "highlight": "ATTENDS / CONSTRUIS",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Refusé partout ? Lui, on lui a dit non plus de 40 fois : à l'université, dans un fast-food, même la police… Aujourd'hui, son entreprise est connue dans le monde entier. 🚪🔥 Quand toutes les portes se ferment : tu attends ou tu construis ? Écris ATTENDS ou CONSTRUIS 👇 Comment réussir en partant de rien : l'histoire vraie de Jack Ma — ILS ONT FAILLI ABANDONNER, épisode 49. Abonne-toi pour l'épisode de demain. #mindset #motivation #reussite #ambition #mindset24 #changetavie",
+ "pinned_comment": "CONSTRUIS 🚪 Quand les portes se ferment, je fabrique la mienne. Et toi : ATTENDS ou CONSTRUIS ? 👇"
+}
