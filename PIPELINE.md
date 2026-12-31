@@ -481,3 +481,9 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - render_bezos49.py = render_dion48.py (head -n 11935) + bloc : investors49, books49, parcel49 / tower49 (colis génériques), gauge49, journal49, crash49, podium49 ; render_ma49.py a door49 (porte construite brique par brique), queue49 (file de candidats), exam49, friends49, screens49, chart49 réutilisables.
 - Voix Louis : « quatre-vingt-dix pour cent » transcrit « 4,90 % » -> formulation sans chiffre régénérée et recollée. Les foules de MAN/PIC (17–24 pictogrammes) ralentissent le rendu (~25 s par seconde de vidéo).
 - Instagram : Metricool 04/01 Bezos (#493914679) -> prochain Reel = 05/01.
+
+## 31/12/2026 — ép. 50 « siakam50 » (Pascal Siakam)
+- Ngannou ÉCARTÉ (accident mortel rapporté par ESPN 2025 + accusations d'altercations 11/2025) -> toujours chercher « <nom> controversy <année> » avant d'écrire.
+- render_siakam50.py = render_bezos49.py (head -n 11935) + bloc : n_seminary(gold, dark), LAG50 = n_lagos() construit avec _palm = _palm37 (sinon erreur de signature), brothers50, plane50, star50, shots50 ; _H avec shot/dribble recopié de l'ép. 42 (le _H de l'ép. 42 est écrasé plus loin). make_video.sh connaît « siakam50 ». Rendu complet ≈ 13 min + encodage ≈ 3 min.
+- PIÈGE build_timing : les marks sont comparées SANS casse ni ponctuation -> « commence. » 1 = « on commence » de l'abonnement ; « basket, » 1 = le 1er « basket ». Toujours compter les occurrences de la forme nue du mot.
+- TikTok du 01/01/2027 : reprise METRICOOL (plafond remis à zéro) avec firstCommentText à tester (voir 27/12). Instagram : prochain Reel = 06/01/2027.
