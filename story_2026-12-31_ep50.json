@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-31",
+ "style": "siakam50",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 50",
+ "episode": 50,
+ "perso": "pictogramme 3D orange, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 50 » (promesse de l'ép. 49 : une légende africaine que personne n'a vue venir) — « Trop tard pour commencer ? » : l'histoire vraie de Pascal Siakam (Cameroun)",
+ "voice_id": "Smallest « Louis » (lightning_v3.1_pro) via Speko, +0,6 s après le cri, atempo ×1,12",
+ "voice_prompt": "Trop tard pour commencer ? Lui, à dix-sept ans, il n'avait presque jamais touché un ballon de basket. Aujourd'hui, il est champion de la plus grande ligue de basket du monde. Abonne-toi : demain, on commence l'année avec une star mondiale partie de rien. Ils ont failli abandonner. Épisode cinquante. L'histoire vraie de Pascal Siakam. Il grandit au Cameroun, à Douala. C'est le petit dernier de quatre frères. À onze ans, son père l'envoie au séminaire, pour devenir prêtre. Lui, il préfère le football. Le basket, il ne le regarde même pas. À dix-sept ans, il va à un petit camp de basket, près du séminaire. Il n'a aucune expérience. Mais son énergie, tout le monde la remarque. À dix-huit ans, il quitte tout pour les États-Unis. Il travaille plus que tous les autres. Puis il perd son père, à des milliers de kilomètres. Il ne peut même pas aller lui dire adieu. Tout pourrait s'arrêter là. Alors il va jouer pour son père ! Et toi, quand on te dit qu'il est trop tard, tu renonces, ou tu commences ? Écris-le en commentaire. Lui, il commence. Choisi en vingt-septième position, envoyé en ligue de développement, il y est élu meilleur joueur de la finale. Puis, la même saison, il devient champion, et le joueur qui a le plus progressé. Le premier de l'histoire à faire les deux. Le garçon du séminaire qui ne jouait pas au basket. Alors : tu renonces, ou tu commences ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "Trop",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "douala",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "seminaire",
+   "at": [
+    "onze",
+    1
+   ]
+  },
+  {
+   "type": "foot",
+   "at": [
+    "préfère",
+    1
+   ]
+  },
+  {
+   "type": "camp",
+   "at": [
+    "dix-sept",
+    2
+   ]
+  },
+  {
+   "type": "usa",
+   "at": [
+    "dix-huit",
+    1
+   ]
+  },
+  {
+   "type": "travail",
+   "at": [
+    "travaille",
+    1
+   ]
+  },
+  {
+   "type": "perte",
+   "at": [
+    "perd",
+    1
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    1
+   ]
+  },
+  {
+   "type": "draft",
+   "at": [
+    "Choisi",
+    1
+   ]
+  },
+  {
+   "type": "titre",
+   "at": [
+    "saison",
+    1
+   ]
+  },
+  {
+   "type": "fin",
+   "at": [
+    "garçon",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "Trop",
+   1
+  ],
+  "build_start": [
+   "s'arrêter",
+   1
+  ],
+  "build_end": [
+   "s'arrêter",
+   1
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "commence.",
+   2
+  ],
+  "gate2": [
+   "Choisi",
+   1
+  ],
+  "sunrise": [
+   "champion,",
+   2
+  ],
+  "arms_up": [
+   "progressé.",
+   1
+  ],
+  "q_line1": [
+   "Alors",
+   2
+  ],
+  "q_line2": [
+   "renonces,",
+   2
+  ],
+  "q_cta": [
+   "commences",
+   2
+  ],
+  "q_end": [
+   "commences",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "Lui,",
+   1
+  ],
+  "dixsept1": [
+   "dix-sept",
+   1
+  ],
+  "jamais": [
+   "jamais",
+   1
+  ],
+  "ballon": [
+   "ballon",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui,",
+   1
+  ],
+  "champion0": [
+   "champion",
+   1
+  ],
+  "ligue0": [
+   "ligue",
+   1
+  ],
+  "monde0": [
+   "monde.",
+   1
+  ],
+  "demain": [
+   "demain,",
+   1
+  ],
+  "annee": [
+   "l'année",
+   1
+  ],
+  "star": [
+   "star",
+   1
+  ],
+  "rien": [
+   "rien.",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "siakam": [
+   "Siakam.",
+   1
+  ],
+  "cameroun": [
+   "Cameroun,",
+   1
+  ],
+  "douala": [
+   "Douala.",
+   1
+  ],
+  "dernier": [
+   "dernier",
+   1
+  ],
+  "quatre": [
+   "quatre",
+   1
+  ],
+  "onze": [
+   "onze",
+   1
+  ],
+  "seminaire1": [
+   "séminaire,",
+   1
+  ],
+  "pretre": [
+   "prêtre.",
+   1
+  ],
+  "football": [
+   "football.",
+   1
+  ],
+  "basket3": [
+   "basket,",
+   3
+  ],
+  "regarde": [
+   "regarde",
+   1
+  ],
+  "camp": [
+   "camp",
+   1
+  ],
+  "aucune": [
+   "aucune",
+   1
+  ],
+  "energie": [
+   "énergie,",
+   1
+  ],
+  "remarque": [
+   "remarque.",
+   1
+  ],
+  "dixhuit": [
+   "dix-huit",
+   1
+  ],
+  "etats": [
+   "États-Unis.",
+   1
+  ],
+  "travaille": [
+   "travaille",
+   1
+  ],
+  "autres": [
+   "autres.",
+   1
+  ],
+  "perd": [
+   "perd",
+   1
+  ],
+  "milliers": [
+   "milliers",
+   1
+  ],
+  "adieu": [
+   "adieu.",
+   1
+  ],
+  "arreter": [
+   "s'arrêter",
+   1
+  ],
+  "jouer": [
+   "JOUER",
+   1
+  ],
+  "pere": [
+   "PÈRE",
+   3
+  ],
+  "renonces1": [
+   "renonces,",
+   1
+  ],
+  "commences1": [
+   "commences",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "commence": [
+   "commence.",
+   2
+  ],
+  "vingt": [
+   "vingt-septième",
+   1
+  ],
+  "developpement": [
+   "développement,",
+   1
+  ],
+  "elu": [
+   "élu",
+   1
+  ],
+  "finale": [
+   "finale.",
+   1
+  ],
+  "saison": [
+   "saison,",
+   1
+  ],
+  "champion2": [
+   "champion,",
+   2
+  ],
+  "progresse": [
+   "progressé.",
+   1
+  ],
+  "premier": [
+   "premier",
+   1
+  ],
+  "deux": [
+   "deux.",
+   1
+  ],
+  "garcon": [
+   "garçon",
+   1
+  ],
+  "seminaire3": [
+   "séminaire",
+   3
+  ],
+  "basket6": [
+   "basket.",
+   5
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "aucune",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "élu",
+   1
+  ],
+  [
+   "champion,",
+   2
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "ON TE DIT QU'IL EST TROP TARD :"
+  ],
+  "highlight": "RENONCE / COMMENCE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "Trop tard pour commencer ? Lui, à 17 ans, il n'avait presque jamais touché un ballon de basket… Aujourd'hui, il est champion de la plus grande ligue de basket du monde. 🏀🔥 Quand on te dit qu'il est trop tard : tu renonces ou tu commences ? Écris RENONCE ou COMMENCE 👇 Comment réussir quand on commence tard : l'histoire vraie de Pascal Siakam — ILS ONT FAILLI ABANDONNER, épisode 50. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "COMMENCE 🏀 Il n'est jamais trop tard pour commencer. Et toi : RENONCE ou COMMENCE ? 👇"
+}
