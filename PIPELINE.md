@@ -487,3 +487,9 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - render_siakam50.py = render_bezos49.py (head -n 11935) + bloc : n_seminary(gold, dark), LAG50 = n_lagos() construit avec _palm = _palm37 (sinon erreur de signature), brothers50, plane50, star50, shots50 ; _H avec shot/dribble recopié de l'ép. 42 (le _H de l'ép. 42 est écrasé plus loin). make_video.sh connaît « siakam50 ». Rendu complet ≈ 13 min + encodage ≈ 3 min.
 - PIÈGE build_timing : les marks sont comparées SANS casse ni ponctuation -> « commence. » 1 = « on commence » de l'abonnement ; « basket, » 1 = le 1er « basket ». Toujours compter les occurrences de la forme nue du mot.
 - TikTok du 01/01/2027 : reprise METRICOOL (plafond remis à zéro) avec firstCommentText à tester (voir 27/12). Instagram : prochain Reel = 06/01/2027.
+
+## 01/01/2027 — ép. 51 « davis51 » (Viola Davis)
+- Pelé ÉCARTÉ : ancien ministre des Sports du Brésil (1995–1998) = politicien (CONFORMITE.md). Toujours vérifier les fonctions politiques passées, pas seulement les polémiques.
+- render_davis51.py = render_dion48.py (head -n 12284, sans le main de l'ép. 48) + bloc ép. 51 : trash51, rats51, planks51, roles51, phone51, bubble51 (bulle dessinée APRÈS topsh pour ne pas être coupée par le zoom caméra), trophies51 (x = 225 + 210·i, y = 1560, s = 0,72 pour rester dans l'image). make_video.sh connaît « davis51 ». Rendu complet ≈ 8 min + encodage ≈ 2 min.
+- Les objets dessinés AVANT topsh() sont zoomés / décalés par la caméra qui suit l'héroïne : les placer près d'elle (sinon coupés au bord gauche).
+- Metricool TikTok : reprise le 01/01 (plafond gratuit de 20 posts / mois remis à zéro) ; TikTok + Reel = 2 posts par jour -> plafond atteint vers le 10/01 : prévoir Buffer pour TikTok ensuite (voir « BUFFER »).

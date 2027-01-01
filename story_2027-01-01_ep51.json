@@ -1,0 +1,413 @@
+{
+ "date": "2027-01-01",
+ "style": "davis51",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 51",
+ "episode": 51,
+ "perso": "pictogramme 3D orange (héroïne), style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 51 » (promesse de l'ép. 50 : on commence l'année avec une star mondiale partie de rien) — « On t'a dit que tu étais remplaçable ? » : l'histoire vraie de Viola Davis",
+ "voice_id": "Smallest « Louis » (lightning_v3.1_pro) via Speko, +0,6 s après le cri, atempo ×1,12",
+ "voice_prompt": "On t'a dit que tu étais remplaçable ? Elle, petite, elle fouillait les poubelles pour manger. Aujourd'hui, elle fait partie des très rares artistes au monde qui ont gagné les quatre plus grands prix du spectacle américain. Abonne-toi : chaque soir, une légende qui a failli abandonner. Demain, un champion que tout le monde trouvait trop faible. Ils ont failli abandonner. Épisode cinquante et un. L'histoire vraie de Viola Davis. Elle grandit aux États-Unis, dans un immeuble condamné, envahi par les rats. Elle est la cinquième de six enfants. À la maison, il n'y a presque jamais assez à manger. À l'école, on se moque d'elle. Mais un jour, elle découvre le théâtre. Et là, elle s'accroche. Elle entre dans l'une des écoles d'art les plus prestigieuses du monde. Puis viennent les auditions. On lui propose presque toujours les mêmes rôles. Les rôles de jolie femme ? Presque jamais pour elle. Un jour, son agent lui répète le mot des directeurs de casting : interchangeable. Remplaçable. Alors elle va devenir inoubliable ! Et toi, quand on te dit que tu es remplaçable, tu te tais, ou tu le prouves ? Écris-le en commentaire. Elle, elle le prouve. Deux prix du théâtre. Un prix de la télévision. L'Oscar. Et enfin, le dernier grand prix qui lui manquait. La petite fille qui fouillait les poubelles. Alors : tu te tais, ou tu le prouves ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "On",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "origine",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "faim",
+   "at": [
+    "maison,",
+    1
+   ]
+  },
+  {
+   "type": "ecole",
+   "at": [
+    "l'école,",
+    1
+   ]
+  },
+  {
+   "type": "theatre",
+   "at": [
+    "Mais",
+    1
+   ]
+  },
+  {
+   "type": "art",
+   "at": [
+    "entre",
+    1
+   ]
+  },
+  {
+   "type": "auditions",
+   "at": [
+    "Puis",
+    1
+   ]
+  },
+  {
+   "type": "casting",
+   "at": [
+    "jour,",
+    2
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "ALORS",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    3
+   ]
+  },
+  {
+   "type": "prix",
+   "at": [
+    "Deux",
+    1
+   ]
+  },
+  {
+   "type": "dernier",
+   "at": [
+    "enfin,",
+    1
+   ]
+  },
+  {
+   "type": "fin",
+   "at": [
+    "petite",
+    2
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "On",
+   1
+  ],
+  "build_start": [
+   "Remplaçable.",
+   2
+  ],
+  "build_end": [
+   "Remplaçable.",
+   2
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "prouve.",
+   1
+  ],
+  "gate2": [
+   "Deux",
+   1
+  ],
+  "sunrise": [
+   "L'Oscar.",
+   1
+  ],
+  "arms_up": [
+   "manquait.",
+   1
+  ],
+  "q_line1": [
+   "Alors",
+   2
+  ],
+  "q_line2": [
+   "tais,",
+   2
+  ],
+  "q_cta": [
+   "prouves",
+   2
+  ],
+  "q_end": [
+   "prouves",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "rempl0": [
+   "remplaçable",
+   1
+  ],
+  "elle0": [
+   "Elle,",
+   1
+  ],
+  "poub": [
+   "poubelles",
+   1
+  ],
+  "manger1": [
+   "manger.",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui,",
+   1
+  ],
+  "rares": [
+   "rares",
+   1
+  ],
+  "quatre": [
+   "quatre",
+   1
+  ],
+  "prix0": [
+   "prix",
+   1
+  ],
+  "americain": [
+   "américain.",
+   1
+  ],
+  "soir": [
+   "soir,",
+   1
+  ],
+  "legende": [
+   "légende",
+   1
+  ],
+  "demain": [
+   "Demain,",
+   1
+  ],
+  "champion": [
+   "champion",
+   1
+  ],
+  "faible": [
+   "faible.",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "davis": [
+   "Davis.",
+   1
+  ],
+  "condamne": [
+   "condamné,",
+   1
+  ],
+  "rats": [
+   "rats.",
+   1
+  ],
+  "cinquieme": [
+   "cinquième",
+   1
+  ],
+  "six": [
+   "six",
+   1
+  ],
+  "maison": [
+   "maison,",
+   1
+  ],
+  "manger2": [
+   "manger.",
+   2
+  ],
+  "moque": [
+   "moque",
+   1
+  ],
+  "theatre": [
+   "théâtre.",
+   1
+  ],
+  "accroche": [
+   "s'accroche.",
+   1
+  ],
+  "ecoles": [
+   "écoles",
+   1
+  ],
+  "prestig": [
+   "prestigieuses",
+   1
+  ],
+  "auditions": [
+   "auditions.",
+   1
+  ],
+  "memes": [
+   "mêmes",
+   1
+  ],
+  "jolie": [
+   "jolie",
+   1
+  ],
+  "presque3": [
+   "Presque",
+   3
+  ],
+  "agent": [
+   "agent",
+   1
+  ],
+  "inter": [
+   "interchangeable.",
+   1
+  ],
+  "rempl2": [
+   "Remplaçable.",
+   2
+  ],
+  "inoub": [
+   "INOUBLIABLE",
+   1
+  ],
+  "tais1": [
+   "tais,",
+   1
+  ],
+  "prouves1": [
+   "prouves",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "prouve": [
+   "prouve.",
+   1
+  ],
+  "deux": [
+   "Deux",
+   1
+  ],
+  "tele": [
+   "télévision.",
+   1
+  ],
+  "oscar": [
+   "L'Oscar.",
+   1
+  ],
+  "enfin": [
+   "enfin,",
+   1
+  ],
+  "manquait": [
+   "manquait.",
+   1
+  ],
+  "fille": [
+   "fille",
+   1
+  ],
+  "poub2": [
+   "poubelles.",
+   2
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "interchangeable.",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "Deux",
+   1
+  ],
+  [
+   "L'Oscar.",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "ON TE DIT QUE TU ES REMPLAÇABLE :"
+  ],
+  "highlight": "TAIS / PROUVE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "On t'a dit que tu étais remplaçable ? Elle, petite, fouillait les poubelles pour manger… Aujourd'hui, elle fait partie des très rares artistes au monde qui ont gagné les 4 plus grands prix du spectacle américain. 🎭🔥 Quand on te dit que tu es remplaçable : tu te tais ou tu le prouves ? Écris TAIS ou PROUVE 👇 Comment ne pas abandonner quand on te sous-estime : l'histoire vraie de Viola Davis — ILS ONT FAILLI ABANDONNER, épisode 51. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #ambition #mindset24 #changetavie",
+ "pinned_comment": "PROUVE 🎭 Personne n'est remplaçable quand il refuse d'abandonner. Et toi : TAIS ou PROUVE ? 👇"
+}
