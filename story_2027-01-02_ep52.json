@@ -1,0 +1,418 @@
+{
+ "date": "2027-01-02",
+ "style": "dimaria52",
+ "series": "ILS ONT FAILLI ABANDONNER — Épisode 52",
+ "episode": 52,
+ "perso": "pictogramme 3D orange, style néon définitif",
+ "theme": "SÉRIE « ILS ONT FAILLI ABANDONNER — Épisode 52 » (promesse de l'ép. 51 : un champion que tout le monde trouvait trop faible) — « On t'a dit que tu étais trop faible ? » : l'histoire vraie d'Ángel Di María",
+ "voice_id": "Smallest « Louis » (lightning_v3.1_pro) via Speko, +0,6 s après le cri, atempo ×1,12",
+ "voice_prompt": "On t'a dit que tu étais trop faible ? Lui, enfant, il remplissait des sacs de charbon avant d'aller à l'école. Aujourd'hui, il a marqué dans les plus grandes finales du football. Abonne-toi : chaque soir, une légende qui a failli abandonner. Demain, une légende qui a tout perdu… et qui a tout reconstruit. Ils ont failli abandonner. Épisode cinquante-deux. L'histoire vraie d'Ángel Di María. Il grandit en Argentine, dans un quartier pauvre de Rosario. Derrière la maison, son père fabrique du charbon. Avant l'école, avec sa petite sœur, il remplit les sacs. Sur le terrain, il est tout petit, tout maigre. Son petit club le cède à un grand club de la ville… contre des ballons. À quinze ans, un entraîneur le traite de mou, et lui prédit l'échec. Ce jour-là, il veut tout arrêter. Sa mère refuse : elle le renvoie à l'entraînement. Trop faible ? ALORS IL VA DEVENIR INARRÊTABLE ! À dix-neuf ans, il part au Portugal. Pendant deux saisons, il ne joue presque pas. Il s'accroche. Et toi, quand on te dit que tu es trop faible, tu arrêtes, ou tu t'accroches ? Écris-le en commentaire. Lui, il s'accroche. À vingt ans, il marque le but de la médaille d'or olympique. Puis en finale de la Copa América. Puis en finale de la Coupe du monde. Le gamin qu'on disait trop faible. Alors : tu arrêtes, ou tu t'accroches ? Mindset 24. Change ton mental. Change ta vie.",
+ "scenes": [
+  {
+   "type": "hook",
+   "at": [
+    "On",
+    1
+   ]
+  },
+  {
+   "type": "abonne",
+   "at": [
+    "Abonne-toi",
+    1
+   ]
+  },
+  {
+   "type": "intro",
+   "at": [
+    "Ils",
+    1
+   ]
+  },
+  {
+   "type": "origine",
+   "at": [
+    "grandit",
+    1
+   ]
+  },
+  {
+   "type": "charbon",
+   "at": [
+    "Avant",
+    2
+   ]
+  },
+  {
+   "type": "maigre",
+   "at": [
+    "Sur",
+    1
+   ]
+  },
+  {
+   "type": "ballons",
+   "at": [
+    "Son",
+    2
+   ]
+  },
+  {
+   "type": "echec",
+   "at": [
+    "quinze",
+    1
+   ]
+  },
+  {
+   "type": "mere",
+   "at": [
+    "Sa",
+    2
+   ]
+  },
+  {
+   "type": "cri",
+   "at": [
+    "Trop",
+    2
+   ]
+  },
+  {
+   "type": "portugal",
+   "at": [
+    "dix-neuf",
+    1
+   ]
+  },
+  {
+   "type": "choix",
+   "at": [
+    "Et",
+    3
+   ]
+  },
+  {
+   "type": "finales",
+   "at": [
+    "vingt",
+    1
+   ]
+  },
+  {
+   "type": "fin",
+   "at": [
+    "gamin",
+    1
+   ]
+  },
+  {
+   "type": "question",
+   "at": [
+    "Alors",
+    2
+   ]
+  },
+  {
+   "type": "logo",
+   "at": [
+    "Mindset",
+    1
+   ]
+  }
+ ],
+ "roles": {
+  "hook": [
+   "On",
+   1
+  ],
+  "build_start": [
+   "faible",
+   2
+  ],
+  "build_end": [
+   "faible",
+   2
+  ],
+  "boom": [
+   "ALORS",
+   1
+  ],
+  "gate1": [
+   "s'accroche.",
+   2
+  ],
+  "gate2": [
+   "vingt",
+   1
+  ],
+  "sunrise": [
+   "Coupe",
+   1
+  ],
+  "arms_up": [
+   "gamin",
+   1
+  ],
+  "q_line1": [
+   "Alors",
+   2
+  ],
+  "q_line2": [
+   "arrêtes,",
+   2
+  ],
+  "q_cta": [
+   "t'accroches",
+   2
+  ],
+  "q_end": [
+   "t'accroches",
+   2
+  ],
+  "brand": [
+   "Mindset",
+   1
+  ],
+  "slogan1": [
+   "Change",
+   1
+  ],
+  "slogan2": [
+   "Change",
+   2
+  ]
+ },
+ "marks": {
+  "lui0": [
+   "Lui,",
+   1
+  ],
+  "charbon0": [
+   "charbon",
+   1
+  ],
+  "ecole0": [
+   "l'école.",
+   1
+  ],
+  "auj": [
+   "Aujourd'hui,",
+   1
+  ],
+  "finales0": [
+   "finales",
+   1
+  ],
+  "football0": [
+   "football.",
+   1
+  ],
+  "soir": [
+   "soir,",
+   1
+  ],
+  "legende": [
+   "légende",
+   1
+  ],
+  "demain": [
+   "Demain,",
+   1
+  ],
+  "perdu": [
+   "perdu",
+   1
+  ],
+  "reconstruit": [
+   "reconstruit.",
+   1
+  ],
+  "ep": [
+   "Épisode",
+   1
+  ],
+  "hist": [
+   "L'histoire",
+   1
+  ],
+  "dimaria": [
+   "María.",
+   1
+  ],
+  "argentine": [
+   "Argentine,",
+   1
+  ],
+  "pauvre": [
+   "pauvre",
+   1
+  ],
+  "rosario": [
+   "Rosario.",
+   1
+  ],
+  "derriere": [
+   "Derrière",
+   1
+  ],
+  "pere": [
+   "père",
+   1
+  ],
+  "charbon1": [
+   "charbon.",
+   2
+  ],
+  "soeur": [
+   "sœur,",
+   1
+  ],
+  "sacs": [
+   "sacs.",
+   2
+  ],
+  "petit": [
+   "petit,",
+   1
+  ],
+  "maigre": [
+   "maigre.",
+   1
+  ],
+  "cede": [
+   "cède",
+   1
+  ],
+  "ballons": [
+   "ballons.",
+   1
+  ],
+  "quinze": [
+   "quinze",
+   1
+  ],
+  "mou": [
+   "mou,",
+   1
+  ],
+  "echec": [
+   "l'échec.",
+   1
+  ],
+  "jour": [
+   "jour-là,",
+   1
+  ],
+  "arreter": [
+   "arrêter.",
+   1
+  ],
+  "refuse": [
+   "refuse",
+   1
+  ],
+  "renvoie": [
+   "renvoie",
+   1
+  ],
+  "inarr": [
+   "INARRÊTABLE",
+   1
+  ],
+  "dixneuf": [
+   "dix-neuf",
+   1
+  ],
+  "portugal": [
+   "Portugal.",
+   1
+  ],
+  "saisons": [
+   "saisons,",
+   1
+  ],
+  "presque": [
+   "presque",
+   1
+  ],
+  "accroche0": [
+   "s'accroche.",
+   1
+  ],
+  "arretes1": [
+   "arrêtes,",
+   1
+  ],
+  "accroches1": [
+   "t'accroches",
+   1
+  ],
+  "ecris": [
+   "Écris-le",
+   1
+  ],
+  "accroche2": [
+   "s'accroche.",
+   2
+  ],
+  "vingt": [
+   "vingt",
+   1
+  ],
+  "or": [
+   "d'or",
+   1
+  ],
+  "copa": [
+   "Copa",
+   1
+  ],
+  "coupe": [
+   "Coupe",
+   1
+  ],
+  "gamin": [
+   "gamin",
+   1
+  ],
+  "disait": [
+   "disait",
+   1
+  ],
+  "faible4": [
+   "faible.",
+   4
+  ]
+ },
+ "words3d": [],
+ "q_pulses": [],
+ "punches": [
+  [
+   "mou,",
+   1
+  ],
+  [
+   "ALORS",
+   1
+  ],
+  [
+   "d'or",
+   1
+  ],
+  [
+   "Coupe",
+   1
+  ]
+ ],
+ "keywords": [],
+ "question": {
+  "lines": [
+   "ON TE DIT QUE TU ES TROP FAIBLE :"
+  ],
+  "highlight": "ARRÊTE / ACCROCHE",
+  "cta": "ÉCRIS TA RÉPONSE"
+ },
+ "caption": "On t'a dit que tu étais trop faible ? Lui, enfant, remplissait des sacs de charbon avant l'école… Aujourd'hui, il a marqué dans les plus grandes finales du football. ⚽🔥 Quand on te dit que tu es trop faible : tu arrêtes ou tu t'accroches ? Écris ARRÊTE ou ACCROCHE 👇 Comment réussir au football quand on te trouve trop faible : l'histoire vraie d'Ángel Di María — ILS ONT FAILLI ABANDONNER, épisode 52. Abonne-toi pour l'épisode de demain. #mindset #motivation #confianceensoi #discipline #mindset24 #changetavie",
+ "pinned_comment": "ACCROCHE ⚽ Trop faible ? Alors je travaille deux fois plus. Et toi : ARRÊTE ou ACCROCHE ? 👇"
+}
