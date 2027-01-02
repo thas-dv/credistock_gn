@@ -494,3 +494,10 @@ Retour : « presque toutes nos vidéos portent cette animation-là » -> amélio
 - Les objets dessinés AVANT topsh() sont zoomés / décalés par la caméra qui suit l'héroïne : les placer près d'elle (sinon coupés au bord gauche).
 - Metricool TikTok : reprise le 01/01 (plafond gratuit de 20 posts / mois remis à zéro) ; TikTok + Reel = 2 posts par jour -> plafond atteint vers le 10/01 : prévoir Buffer pour TikTok ensuite (voir « BUFFER »).
 - Instagram : Metricool 06/01 Davis (#497523993) -> prochain Reel = 07/01/2027. TikTok du 01/01 via Metricool (#497523972) avec firstCommentText : vérifier le 02/01 si le 1er commentaire est bien apparu sur TikTok.
+
+## 02/01/2027 — ép. 52 « dimaria52 » (Ángel Di María)
+- Messi ÉCARTÉ (polémique politique 2026) et Modrić (poursuites pour faux témoignage) : toujours chercher « <nom> controversy 2026 » avant d'annoncer ou d'écrire.
+- render_dimaria52.py = render_aubameyang47.py (head -n 12013 : garde _H avec shoot, shot47, players47, suitcase47, benchx47) + bloc ép. 52 : coal52 (charbonnière qui fume), sack52/sacks52/shoulder_sack, giants52 (grands pictogrammes blancs), balls52, medal52, duo52. make_video.sh connaît « dimaria52 ». Rendu complet ≈ 13 min + encodage ≈ 3 min.
+- Les objets dessinés avant topsh() sont poussés vers la droite par le zoom : garder leur centre à x ≤ C + 230 et y ≤ 1450.
+- Voix Louis : préparer voix.mp3 + words.json avec un script d'alignement (texte attendu + horodatages Speko via difflib, +0,6 s de silence après le cri, atempo ×1,12).
+- Instagram : Metricool 07/01 Di María (#499195244) -> prochain Reel = 08/01/2027.
